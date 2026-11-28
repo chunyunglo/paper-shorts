@@ -1318,5 +1318,34 @@
     "cost_usd": 0.2075,
     "id": "17882750169635574",
     "url": "https://www.threads.com/@human__behavior__decode/post/DgQrP8HoGcY"
+  },
+  {
+    "posted": "2026-11-28T20:40:34+00:00",
+    "platform": "threads",
+    "lang": "zh",
+    "slot": "evening",
+    "kind": "question",
+    "text": "🌙 盤後研究室｜基金都在加碼的股票，後面表現會比較好嗎？\n\n研究用美國共同基金 1980–2007 年的季度持股資料發現：在大多數季度（100 季），持有基金數增加最多的一組，後續一季的調整後報酬比減少最多的一組高約 0.81%。但在市場情緒起伏最大的 11 季，方向反過來，差距約 -3.02%。\n\n作者認為，情緒平穩時，持有人數的變化較反映看法分歧與放空限制；情緒劇烈時，則更像整體偏樂觀或偏悲觀。\n\n這只是歷史平均，高情緒起伏的樣本只有 11 季，資料也僅限美國基金，不是進出場的訊號，也不代表未來。\n\n你怎麼看待「大家都在買」這件事？\n\n（研究分享，不是投資建議）",
+    "why": "近期貼文多用散戶交易與注意力研究，這篇談情緒與分歧如何改變「廣度」的意義，主題新鮮、貼近讀者自身解讀資訊的習慣，也避開今天與個股和政策高度相關的頭條。",
+    "news": null,
+    "paper": {
+      "id": "doi:10.1287/mnsc.1120.1633",
+      "title": "Investor Sentiment, Disagreement, and the Breadth–Return Relationship",
+      "abstract": "We study the cross-sectional breadth–return relation by assuming that investors subject to market sentiment hold a biased belief in the aggregate. With a dynamic multiasset model, we predict that the breadth–return relationship can be either positive or negative depending on the relative strength of two offsetting forces—disagreement and sentiment. We find evidence consistent with our predictions. The breadth–return relationship is positive when the sentiment effect is small. However, the relationship becomes negative when (i) the time-series variation of market-wide sentiment is high and (ii) the cross-sectional dispersion of firm-specific exposure to market-wide sentiment variation is large. Our unified framework reconciles a few seemingly inconsistent empirical studies in this literature and explains puzzling cross-sectional return patterns observed during the Internet bubble and the subprime crisis periods. This paper was accepted by Brad Barber, finance.",
+      "authors": [
+        "Ling Cen",
+        "Hai Lu",
+        "Liyan Yang"
+      ],
+      "venue": "Management Science",
+      "url": "https://doi.org/10.1287/mnsc.1120.1633",
+      "pdf_url": "https://utoronto.scholaris.ca/bitstreams/adb53c46-ff33-4741-8bc1-15244882dd2f/download",
+      "doi": "10.1287/mnsc.1120.1633",
+      "published": "2013",
+      "source": "journal"
+    },
+    "cost_usd": 0.2997,
+    "id": "17922619422464929",
+    "url": "https://www.threads.com/@human__behavior__decode/post/DgTIoamGAsq"
   }
 ]

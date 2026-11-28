@@ -7,6 +7,11 @@ Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the we
 
 ## 2026-11-28
 
+- **股市篇 Stock series** · evening · question · [link](https://www.threads.com/@human__behavior__decode/post/DgTIoamGAsq)
+  - 內容 Text: 🌙 盤後研究室｜基金都在加碼的股票，後面表現會比較好嗎？ 研究用美國共同基金 1980–2007 年的季度持股資料發現：在大多數季度（100 季），持有基金數增加最多的一組，後續一季的調整後報酬比減少最多的一組高約 0.81%。但在市場情緒…
+  - 論文 Paper: [Investor Sentiment, Disagreement, and the Breadth–Return Relationship](https://doi.org/10.1287/mnsc.1120.1633) (Management Science)
+  - 為什麼 Why: 近期貼文多用散戶交易與注意力研究，這篇談情緒與分歧如何改變「廣度」的意義，主題新鮮、貼近讀者自身解讀資訊的習慣，也避開今天與個股和政策高度相關的頭條。
+  - 花費 Claude cost: US$0.300
 - **短影音 Short** · [被標成AI，你分到的比較少？ / Seen as AI, You Get a Smaller Share](https://youtube.com/shorts/c9S6CDi9wTY)
   - 論文 Paper: [The cost of being seen as AI in group bargaining](https://arxiv.org/abs/2611.34322) (arXiv cs.CY)
   - 為什麼 Why: A large preregistered bargaining experiment (2,234 participants) shows people are treated worse when labeled as AI, a concrete and surprising behavioral finding that is easy to explain in 3-4 visual steps (label opponents, play rounds, compare offers and payoffs). Signals: Notes favor concrete, everyday-style findings with clear comparisons and caution against over-reading trends; this paper has a clean human-vs-AI label comparison and is not too close to recent episodes.
