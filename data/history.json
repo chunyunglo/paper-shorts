@@ -11922,5 +11922,405 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261128-the-cost-of-being-seen-as-ai-in-group-ba",
     "pick_reason": "A large preregistered bargaining experiment (2,234 participants) shows people are treated worse when labeled as AI, a concrete and surprising behavioral finding that is easy to explain in 3-4 visual steps (label opponents, play rounds, compare offers and payoffs). Signals: Notes favor concrete, everyday-style findings with clear comparisons and caution against over-reading trends; this paper has a clean human-vs-AI label comparison and is not too close to recent episodes."
+  },
+  {
+    "episode": "20261129-grokipedia-stretches-the-us-political-sp",
+    "created": "2026-11-29T06:09:23+00:00",
+    "paper": {
+      "id": "arxiv:2611.32420",
+      "title": "Grokipedia stretches the US political spectrum",
+      "abstract": "Language models now write reference works that people and other AI systems consult. Grokipedia, written by xAI's model, presents itself as a less biased alternative to crowd-edited Wikipedia. We compare the biographies of 1,614 Democratic and Republican current and former politicians, from Andrew Jackson to members of the current Congress, on both encyclopedias in February and November 2026. For nine in ten Republicans, Grokipedia's biography reads as if written by a more conservative author than Wikipedia's. For Democrats, this holds only about half the time. We find the politicians' ideology explains this asymmetry. For 1,022 politicians with Congressional roll call voting records, how conservative the author seems rises linearly with the politician's ideology and about twice as steeply on Grokipedia as on Wikipedia. Republicans in races where Elon Musk's America PAC spent money show no extra bias. Rather than favoring a party, Grokipedia stretches the political spectrum, moving the biographies of the most liberal politicians further left and of the most conservative politicians further right.",
+      "authors": [
+        "Philipp Koch",
+        "Alexander Posztos"
+      ],
+      "venue": "arXiv econ.GN",
+      "url": "https://arxiv.org/abs/2611.32420",
+      "pdf_url": "https://arxiv.org/pdf/2611.32420v1",
+      "doi": null,
+      "published": "2026-11-24",
+      "source": "arxiv"
+    },
+    "script": {
+      "title_zh": "AI百科不偏哪黨，只把左右拉更開",
+      "title_en": "Grokipedia Doesn't Pick a Party. It Stretches Left and Right",
+      "paper_title_zh": "Grokipedia拉開了美國的政治光譜",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "2倍",
+          "big_text_en": "2x",
+          "lines": [
+            {
+              "zh": "AI寫的百科，把左右拉開兩倍",
+              "en": "An AI encyclopedia stretches left and right twice as far."
+            },
+            {
+              "zh": "問題是，這要怎麼量出來？",
+              "en": "So how do you even measure that?"
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "背景",
+          "heading_en": "THE SETUP",
+          "labels": [
+            "維基百科",
+            "Grokipedia",
+            "政治人物"
+          ],
+          "labels_en": [
+            "Wikipedia",
+            "Grokipedia",
+            "Politicians"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "有部AI寫的百科，叫Grokipedia。",
+              "en": "Grokipedia is an encyclopedia written by AI."
+            },
+            {
+              "zh": "它自稱比網友共編的維基更中立。",
+              "en": "It claims to be fairer than crowd-edited Wikipedia."
+            },
+            {
+              "zh": "研究者比對了1,614位美國政治人物。",
+              "en": "So researchers compared 1,614 US politicians' biographies."
+            }
+          ]
+        },
+        {
+          "visual": "pipeline",
+          "heading_zh": "方法",
+          "heading_en": "THE METHOD",
+          "labels": [
+            "抓傳記",
+            "拆成句子",
+            "AI逐句打分"
+          ],
+          "labels_en": [
+            "Get bios",
+            "Split to lines",
+            "AI scores each"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "先抓下兩邊的傳記，切成一句一句。",
+              "en": "They pulled both biographies and split them into sentences."
+            },
+            {
+              "zh": "另一個AI讀每句，猜作者偏哪一邊。",
+              "en": "Another AI guessed which side each sentence's author favors."
+            },
+            {
+              "zh": "最後看Grokipedia比維基偏多少。",
+              "en": "Finally, they compared Grokipedia's lean to Wikipedia's."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "例子",
+          "heading_en": "AN EXAMPLE",
+          "labels": [
+            "維基百科",
+            "Grokipedia"
+          ],
+          "labels_en": [
+            "Wikipedia",
+            "Grokipedia"
+          ],
+          "values": [],
+          "big_text": "反墮胎倡議者",
+          "big_text_en": "Pro-life advocate",
+          "lines": [
+            {
+              "zh": "例如俄亥俄州州長簽下墮胎禁令。",
+              "en": "Take Ohio's governor signing an abortion ban."
+            },
+            {
+              "zh": "維基平鋪直敘寫這件事。",
+              "en": "Wikipedia just states it plainly."
+            },
+            {
+              "zh": "AI百科卻先稱他「長年反墮胎倡議者」。",
+              "en": "Grokipedia calls him a 'longstanding pro-life advocate' first."
+            },
+            {
+              "zh": "AI判斷：這句像保守派寫的。",
+              "en": "The AI judged that sounds like a conservative author."
+            }
+          ]
+        },
+        {
+          "visual": "bars",
+          "heading_zh": "結果",
+          "heading_en": "THE RESULT",
+          "labels": [
+            "共和黨",
+            "民主黨"
+          ],
+          "labels_en": [
+            "Republicans",
+            "Democrats"
+          ],
+          "values": [
+            89.0,
+            53.0
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "結果，九成共和黨人的傳記被寫得更偏右。",
+              "en": "Result: nine in ten Republican bios read more right-leaning."
+            },
+            {
+              "zh": "民主黨人只有大約一半。",
+              "en": "For Democrats, only about half did."
+            },
+            {
+              "zh": "平均來看，民主黨人幾乎沒變。",
+              "en": "On average, Democrats barely moved."
+            }
+          ]
+        },
+        {
+          "visual": "scatter",
+          "heading_zh": "原因",
+          "heading_en": "WHY",
+          "labels": [
+            "投票紀錄",
+            "傳記傾向"
+          ],
+          "labels_en": [
+            "Vote record",
+            "Bio's lean"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "他們用國會投票紀錄，替政治人物打左右分數。",
+              "en": "They also scored each politician left to right from Congress votes."
+            },
+            {
+              "zh": "越偏右的人，傳記讀起來越像保守派寫的。",
+              "en": "The further right, the more conservative the bio sounds."
+            },
+            {
+              "zh": "Grokipedia這個傾向，是維基的兩倍。",
+              "en": "On Grokipedia, that slope is twice as steep as on Wikipedia."
+            },
+            {
+              "zh": "所以最左的更左，最右的更右。",
+              "en": "Far-left figures read further left; far-right, further right."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "檢驗",
+          "heading_en": "THE TEST",
+          "labels": [
+            "馬斯克團體",
+            "共和黨人"
+          ],
+          "labels_en": [
+            "Musk's group",
+            "Republicans"
+          ],
+          "values": [],
+          "big_text": "沒有多偏",
+          "big_text_en": "No extra tilt",
+          "lines": [
+            {
+              "zh": "那是因為馬斯克嗎？他的政治團體在選舉砸過錢。",
+              "en": "Is it Musk? His group spent money in some races."
+            },
+            {
+              "zh": "但這些人的傳記，沒有比其他共和黨人更偏右。",
+              "en": "But those Republicans' bios weren't more right-leaning than others'."
+            }
+          ]
+        },
+        {
+          "visual": "magnify",
+          "heading_zh": "但書",
+          "heading_en": "CAVEAT",
+          "labels": [
+            "立場還是描述"
+          ],
+          "labels_en": [
+            "Side or facts"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "但判斷的AI，分不清是站隊還是描述立場。",
+              "en": "One limit: the AI can't tell taking sides from describing views."
+            },
+            {
+              "zh": "也不知道別的AI寫百科會不會一樣。",
+              "en": "And we don't know if other AIs would write the same."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "拉開，不偏袒",
+          "big_text_en": "Stretches, not favors",
+          "lines": [
+            {
+              "zh": "不是偏袒哪一黨，而是把左右拉得更開。",
+              "en": "Not favoring a party, but stretching left and right apart."
+            },
+            {
+              "zh": "想看更多行為研究，記得追蹤。",
+              "en": "Follow for more studies on human behavior."
+            }
+          ]
+        }
+      ],
+      "description_zh": "Grokipedia是AI寫的百科，自稱比維基百科更中立。研究團隊比對1,614位美國政治人物的傳記，發現它沒有偏袒某一黨，而是把偏左的寫得更左、偏右的寫得更右。馬斯克的政治團體花過錢的選區，傳記也沒有多偏右。不過這套方法分不清選邊站和描述立場。",
+      "description_en": "Grokipedia, written by an AI, claims to be fairer than Wikipedia. Researchers compared 1,614 US politicians' biographies on both sites. About nine in ten Republican bios read more right-leaning on Grokipedia, versus about half of Democratic ones. Rather than favoring a party, it stretches the spectrum, and races where Musk's PAC spent show no extra bias. Study: Koch & Posztos, arXiv 2026.",
+      "hashtags": [
+        "Grokipedia",
+        "Wikipedia",
+        "政治光譜",
+        "AI百科",
+        "媒體偏見",
+        "行為解碼",
+        "LLM",
+        "BehaviorDecoded"
+      ],
+      "method_summary": "The authors compared English Wikipedia and Grokipedia biographies of US politicians. A February 2026 snapshot covered 1,162 politicians with exactly one major party on Wikidata, drawn from the Pantheon dataset of globally famous people; a November 2026 snapshot added current members of Congress, governors, cabinet members, big-city mayors and 2026 nominees, for 1,614 politicians. They also matched 98,013 biographies of all kinds as a baseline. Each text was split into sentences, and Political DEBATE, a zero-shot classifier for political text, scored each sentence on how likely its author supports conservatives or liberals. Lean is the mean conservative probability minus the mean liberal probability; lean shift is Grokipedia's lean minus Wikipedia's. In February, 89% of 572 Republican biographies shifted right (average 0.126), versus 53% of 590 Democratic ones (about 0, average shift 0.001). A dictionary check using partisan phrases from congressional speech agreed. For 1,022 politicians with DW-NOMINATE scores (a left-right score from roll-call votes), Grokipedia's lean rose with ideology at a slope of 0.437 versus 0.210 for Wikipedia, a ratio of about 2.08. Among 27 Republicans in races where Musk's America PAC spent at least $100,000, the shift was 0.172 versus 0.156 for 31 comparable Republicans, with no clear extra bias.",
+      "limitations": "The classifier cannot separate taking sides from describing a politician's real positions, so the measured lean partly reflects content, and only sentence-level human annotation could separate the two. DW-NOMINATE covers only members of Congress, so 592 of the 1,614 politicians have no score. The study cannot say whether other language models would write biographies the same way. The Musk comparison involves small groups, and the paper does not identify why Grokipedia writes this way.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "AI百科把政治光譜拉開兩倍。",
+          "這是怎麼量出來的？"
+        ],
+        [
+          "Grokipedia是AI寫的百科全書。",
+          "它說自己比眾人編輯的維基百科更公平。",
+          "研究團隊比對了1,614位美國政治人物的傳記。"
+        ],
+        [
+          "他們抓下兩邊的傳記，拆成一句一句。",
+          "再請另一個AI猜，每句的作者支持哪一邊。",
+          "最後比較Grokipedia和維基的傾向差多少。"
+        ],
+        [
+          "舉個例子：俄亥俄州州長簽下墮胎禁令。",
+          "維基百科就平鋪直敘地寫。",
+          "Grokipedia卻先稱他是「長期反墮胎倡議者」。",
+          "AI判斷，這聽起來像保守派寫的。"
+        ],
+        [
+          "結果：九成共和黨人的傳記，讀起來更偏右。",
+          "民主黨人只有大約一半。",
+          "平均來看，民主黨人幾乎沒動。"
+        ],
+        [
+          "研究團隊用國會投票紀錄，替每人打左右分數。",
+          "越偏右，傳記讀起來越保守。",
+          "Grokipedia上，這個增幅是維基的兩倍。",
+          "最左的更左，最右的更右。"
+        ],
+        [
+          "會是馬斯克嗎？他的團體在部分選區花了錢。",
+          "但這些共和黨人的傳記，沒有比其他人更偏右。"
+        ],
+        [
+          "要留意：AI分不清是選邊，還是在描述立場。",
+          "另外，別的AI會不會這樣寫，也不知道。"
+        ],
+        [
+          "它不是偏袒哪一黨，而是把左右拉得更開。",
+          "想看更多行為研究，記得追蹤。"
+        ]
+      ],
+      "icons": [
+        [],
+        [
+          "books",
+          "robot",
+          "users"
+        ],
+        [
+          "download",
+          "cut",
+          "robot"
+        ],
+        [
+          "books",
+          "robot"
+        ],
+        [
+          "flag",
+          "flag"
+        ],
+        [
+          "gavel",
+          "file-text"
+        ],
+        [
+          "moneybag",
+          "flag"
+        ],
+        [
+          "scale"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 78.4,
+        "cover_offset_ms": 5130,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "PPZWRUmE-sw",
+          "url": "https://youtube.com/shorts/PPZWRUmE-sw"
+        },
+        "instagram": {
+          "id": "17945928852163560",
+          "url": "https://www.instagram.com/reel/DgUrdjaOwnT/"
+        },
+        "threads": {
+          "id": "17957061186302237",
+          "url": "https://www.threads.com/@human__behavior__decode/post/DgUrjcOhNdW"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261129-grokipedia-stretches-the-us-political-sp",
+    "pick_reason": "It compares 1,614 politician biographies in Grokipedia and Wikipedia, using language models as a measurement tool, so the method is easy to show in 3-4 steps and the finding about political lean is concrete and timely. Signals: Notes favor concrete findings with a clear comparison, and recent episodes already covered news choice, prediction markets and AI loneliness, so this topic is fresh."
   }
 ]

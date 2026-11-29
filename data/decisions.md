@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-11-29
+
+- **短影音 Short** · [AI百科不偏哪黨，只把左右拉更開 / Grokipedia Doesn't Pick a Party. It Stretches Left and Right](https://youtube.com/shorts/PPZWRUmE-sw)
+  - 論文 Paper: [Grokipedia stretches the US political spectrum](https://arxiv.org/abs/2611.32420) (arXiv econ.GN)
+  - 為什麼 Why: It compares 1,614 politician biographies in Grokipedia and Wikipedia, using language models as a measurement tool, so the method is easy to show in 3-4 steps and the finding about political lean is concrete and timely. Signals: Notes favor concrete findings with a clear comparison, and recent episodes already covered news choice, prediction markets and AI loneliness, so this topic is fresh.
+
 ## 2026-11-28
 
 - **股市篇 Stock series** · evening · question · [link](https://www.threads.com/@human__behavior__decode/post/DgTIoamGAsq)
