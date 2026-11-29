@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-11-28T09:19:38+00:00",
+ "collected_at": "2026-11-29T09:15:43+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 5,
-   "viewCount": 3161,
-   "videoCount": 68
+   "viewCount": 3223,
+   "videoCount": 69
   }
  },
  "notes": [],
@@ -387,7 +387,7 @@
    "paper": "Decredentialed jobs and upward mobility among non-college workers in the USA",
    "created": "2026-10-27T08:26:36+00:00",
    "metrics": {
-    "views": 113,
+    "views": 116,
     "likes": 0,
     "comments": 0,
     "duration": "PT52S",
@@ -395,7 +395,7 @@
     "published": "2026-10-27T11:04:42Z",
     "estimatedMinutesWatched": 12,
     "averageViewDuration": 22,
-    "averageViewPercentage": 43.21,
+    "averageViewPercentage": 42.52,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -3515,7 +3515,7 @@
    "paper": "Asymmetric rhetorical strategies drive partisanship in television news",
    "created": "2026-11-20T06:22:22+00:00",
    "metrics": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -3865,7 +3865,7 @@
    "paper": "The Times They Are A-Changin': Tracking Global Trends through the Lens of Web Search",
    "created": "2026-11-23T06:18:51+00:00",
    "metrics": {
-    "views": 302,
+    "views": 300,
     "likes": 2,
     "comments": 1,
     "duration": "PT46S",
@@ -3997,15 +3997,15 @@
    "paper": "Physical co-presence of workers is linked with the evolution of interfirm networks",
    "created": "2026-11-24T06:13:13+00:00",
    "metrics": {
-    "views": 38,
+    "views": 41,
     "likes": 0,
     "comments": 2,
     "duration": "PT47S",
     "privacy": "public",
     "published": "2026-11-24T11:03:50Z",
     "estimatedMinutesWatched": 4,
-    "averageViewDuration": 25,
-    "averageViewPercentage": 54.79999999999999,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 51.93,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4129,15 +4129,15 @@
    "paper": "Political Orientation and Participation in Prediction Markets: Large Stakes Converge, Small Stakes Diverge",
    "created": "2026-11-25T06:07:52+00:00",
    "metrics": {
-    "views": 35,
+    "views": 43,
     "likes": 0,
     "comments": 1,
     "duration": "PT32S",
     "privacy": "public",
     "published": "2026-11-25T11:04:03Z",
     "estimatedMinutesWatched": 1,
-    "averageViewDuration": 17,
-    "averageViewPercentage": 53.94,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 53.09,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4261,12 +4261,17 @@
    "paper": "Before They Were Cool: Do Early Fans Abandon Artists Who Suddenly Become Popular? Evidence from Online Music Listening",
    "created": "2026-11-26T06:07:57+00:00",
    "metrics": {
-    "views": 19,
+    "views": 8,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M14S",
     "privacy": "public",
-    "published": "2026-11-26T11:04:15Z"
+    "published": "2026-11-26T11:04:15Z",
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 25,
+    "averageViewPercentage": 35.07,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4322,7 +4327,7 @@
    "paper": "Proverbs As A Window On Collective Prescriptions",
    "created": "2026-11-27T06:10:15+00:00",
    "metrics": {
-    "views": 24,
+    "views": 32,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M19S",
@@ -4364,6 +4369,67 @@
    "created": "2026-11-27T06:10:15+00:00",
    "metrics": {
     "views": 5,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261128-the-cost-of-being-seen-as-ai-in-group-ba",
+   "title": "Seen as AI, You Get a Smaller Share",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "youtube",
+   "id": "c9S6CDi9wTY",
+   "url": "https://youtube.com/shorts/c9S6CDi9wTY",
+   "paper": "The cost of being seen as AI in group bargaining",
+   "created": "2026-11-28T06:08:32+00:00",
+   "metrics": {
+    "views": 55,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT1M10S",
+    "privacy": "public",
+    "published": "2026-11-28T11:03:38Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261128-the-cost-of-being-seen-as-ai-in-group-ba",
+   "title": "Seen as AI, You Get a Smaller Share",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "instagram",
+   "id": "18659004940046719",
+   "url": "https://www.instagram.com/reel/DgSGn60q-Sm/",
+   "paper": "The cost of being seen as AI in group bargaining",
+   "created": "2026-11-28T06:08:32+00:00",
+   "metrics": {
+    "views": 31,
+    "reach": 28,
+    "likes": 0,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261128-the-cost-of-being-seen-as-ai-in-group-ba",
+   "title": "Seen as AI, You Get a Smaller Share",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "threads",
+   "id": "17997580014064726",
+   "url": "https://www.threads.com/@human__behavior__decode/post/DgSGvDeTqYy",
+   "paper": "The cost of being seen as AI in group bargaining",
+   "created": "2026-11-28T06:08:32+00:00",
+   "metrics": {
+    "views": 3,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -4714,7 +4780,7 @@
    "paper": "20261025-petition-style-changes-with-ai-writing-s-r0206",
    "created": "2026-11-04T11:24:30+00:00",
    "metrics": {
-    "views": 20,
+    "views": 21,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -5493,7 +5559,7 @@
    "paper": "Multilevel AlScN Ferroelectric Diode Crossbar Arrays with Sub-200 nm Cells for Selector-Free Nonvolatile Memory",
    "created": "2026-11-17T12:43:59+00:00",
    "metrics": {
-    "views": 20,
+    "views": 21,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5588,7 +5654,7 @@
    "paper": "The Impact of Salience on Investor Behavior: Evidence from a Natural Experiment",
    "created": "2026-11-19T06:45:13+00:00",
    "metrics": {
-    "views": 46,
+    "views": 47,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5816,7 +5882,7 @@
    "paper": "Alphabetic Bias, Investor Recognition, and Trading Behavior",
    "created": "2026-11-23T06:43:59+00:00",
    "metrics": {
-    "views": 20,
+    "views": 21,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5892,7 +5958,7 @@
    "paper": "Altermagnetism of MnSiN2 and MnGeN2 in a wurtzite-based crystal structure",
    "created": "2026-11-24T14:32:32+00:00",
    "metrics": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5969,6 +6035,25 @@
    "created": "2026-11-27T21:45:19+00:00",
    "metrics": {
     "views": 1,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "stock",
+   "episode": "stock-45",
+   "title": "🌙 盤後研究室｜基金都在加碼的股票，後面表現會比較好嗎？\n\n研究用美國共同基金 1980–2007 年的季度持股資料發現：在大多數季度（100 季），持有基金數",
+   "lang": "zh",
+   "platform": "threads",
+   "id": "17922619422464929",
+   "url": "https://www.threads.com/@human__behavior__decode/post/DgTIoamGAsq",
+   "paper": "Investor Sentiment, Disagreement, and the Breadth–Return Relationship",
+   "created": "2026-11-28T20:40:34+00:00",
+   "metrics": {
+    "views": 11,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
