@@ -1347,5 +1347,33 @@
     "cost_usd": 0.2997,
     "id": "17922619422464929",
     "url": "https://www.threads.com/@human__behavior__decode/post/DgTIoamGAsq"
+  },
+  {
+    "posted": "2026-11-29T21:03:08+00:00",
+    "platform": "threads",
+    "lang": "zh",
+    "slot": "evening",
+    "kind": "question",
+    "text": "🌙 盤後研究室｜基金的 alpha 是正的，是不是就代表每個人都會想買？\n\nFerson 與 Lin 的研究指出，文獻上並沒有確立「傳統方法算出的正 alpha，等於投資人會想買這檔基金」。如果改用客戶自己的效用函數來定義 alpha，正 alpha 通常才表示該客戶會想買。\n\n他們也提到，當市場不完全時，投資人對同一檔基金的吸引力看法會不一致。研究推導出傳統 alpha 下預期分歧的界限，並檢視分歧與投資人異質性，如何與資金對過去 alpha 的反應有關。摘要說，這些影響在經濟上與統計上都顯著。\n\n這不代表 alpha 沒用，也不是在教你怎麼選基金。比較貼近的讀法是：同一個績效數字，在不同人眼裡，可能是不同的答案。🙂\n\n（研究分享，不是投資建議）",
+    "why": "近期盤後貼文多是散戶交易行為與情緒，這篇《The Journal of Finance》（2014）以投資人看法分歧切入基金績效，角度新、尚未用過，也避開今天的頭條與個股。",
+    "news": null,
+    "paper": {
+      "id": "doi:10.1111/jofi.12165",
+      "title": "Alpha and Performance Measurement: The Effects of Investor Disagreement and Heterogeneity",
+      "abstract": "The literature has not established that a positive alpha, as traditionally measured, means that an investor would want to buy a fund. When alpha is defined using the client's utility function, a positive alpha generally means the client would want to buy. When markets are incomplete, investors will disagree about the attractiveness of a fund. We provide bounds on the expected disagreement with a traditional alpha and study the cross‐sectional relation of disagreement and investor heterogeneity with the flow response to past fund alphas. The effects are both economically and statistically significant.",
+      "authors": [
+        "WAYNE FERSON",
+        "JERCHERN LIN"
+      ],
+      "venue": "The Journal of Finance",
+      "url": "https://doi.org/10.1111/jofi.12165",
+      "pdf_url": null,
+      "doi": "10.1111/jofi.12165",
+      "published": "2014",
+      "source": "journal"
+    },
+    "cost_usd": 0.0784,
+    "id": "17988363756104089",
+    "url": "https://www.threads.com/@human__behavior__decode/post/DgVwAtxGLiM"
   }
 ]

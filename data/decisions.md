@@ -7,6 +7,11 @@ Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the we
 
 ## 2026-11-29
 
+- **股市篇 Stock series** · evening · question · [link](https://www.threads.com/@human__behavior__decode/post/DgVwAtxGLiM)
+  - 內容 Text: 🌙 盤後研究室｜基金的 alpha 是正的，是不是就代表每個人都會想買？ Ferson 與 Lin 的研究指出，文獻上並沒有確立「傳統方法算出的正 alpha，等於投資人會想買這檔基金」。如果改用客戶自己的效用函數來定義 alpha，正 a…
+  - 論文 Paper: [Alpha and Performance Measurement: The Effects of Investor Disagreement and Heterogeneity](https://doi.org/10.1111/jofi.12165) (The Journal of Finance)
+  - 為什麼 Why: 近期盤後貼文多是散戶交易行為與情緒，這篇《The Journal of Finance》（2014）以投資人看法分歧切入基金績效，角度新、尚未用過，也避開今天的頭條與個股。
+  - 花費 Claude cost: US$0.078
 - **短影音 Short** · [AI百科不偏哪黨，只把左右拉更開 / Grokipedia Doesn't Pick a Party. It Stretches Left and Right](https://youtube.com/shorts/PPZWRUmE-sw)
   - 論文 Paper: [Grokipedia stretches the US political spectrum](https://arxiv.org/abs/2611.32420) (arXiv econ.GN)
   - 為什麼 Why: It compares 1,614 politician biographies in Grokipedia and Wikipedia, using language models as a measurement tool, so the method is easy to show in 3-4 steps and the finding about political lean is concrete and timely. Signals: Notes favor concrete findings with a clear comparison, and recent episodes already covered news choice, prediction markets and AI loneliness, so this topic is fresh.
