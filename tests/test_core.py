@@ -760,3 +760,14 @@ def test_two_line_headline_stays_on_the_canvas():
     y = visuals._bottom_safe(650, ["More meetings,", "more trade"], 72)
     assert y + 72 * 1.25 + 72 * 1.1 + 20 <= visuals.VH - 30
     assert visuals._bottom_safe(650, ["Short"], 50) == 650
+
+
+def test_counter_without_values_draws_its_first_frame():
+    from types import SimpleNamespace
+    from shorts import visuals
+
+    # Nov 30: a counter scene with only big text popped in from size 0 and crashed the render
+    sc = SimpleNamespace(visual="counter", icons=[], values=[], big_text="三萬句", labels=[], labels_en=[],
+                         big_text_en="", heading_zh="", heading_en="", lines=[])
+    for p in (0.0, 0.01, 0.5):
+        visuals.draw(sc, p, {"seed": 1})
