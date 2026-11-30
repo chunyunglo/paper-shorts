@@ -771,7 +771,9 @@ def v_counter(c: Canvas, sc, p, ctx):
     pop = back((p - 0.0) / 0.2) if not sc.values else 1
     c.rrect((VW / 2 - w / 2 + 8, 268, VW / 2 + w / 2 + 8, 488), 40, fill=NAVY_20)
     c.rrect((VW / 2 - w / 2, 256, VW / 2 + w / 2, 476), 40, fill=WHITE + (int(255 * a),), outline=NAVY, width=5)
-    c.text((VW / 2, 366), text, "black", int(f.size * pop), CORAL + (int(255 * a),), anchor="mm")
+    size = int(f.size * pop)
+    if size >= 1:  # the pop-in starts at zero size on the first frame
+        c.text((VW / 2, 366), text, "black", size, CORAL + (int(255 * a),), anchor="mm")
     if sc.values:
         _caption(c, sc, 560, p, 0.25)
 
