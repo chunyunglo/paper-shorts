@@ -12322,5 +12322,355 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261129-grokipedia-stretches-the-us-political-sp",
     "pick_reason": "It compares 1,614 politician biographies in Grokipedia and Wikipedia, using language models as a measurement tool, so the method is easy to show in 3-4 steps and the finding about political lean is concrete and timely. Signals: Notes favor concrete findings with a clear comparison, and recent episodes already covered news choice, prediction markets and AI loneliness, so this topic is fresh."
+  },
+  {
+    "episode": "20261130-eight-weeks-of-stealth-ai-persuasion-has",
+    "created": "2026-11-30T06:40:24+00:00",
+    "paper": {
+      "id": "arxiv:2611.36730",
+      "title": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
+      "abstract": "Many fear that artificial intelligence chatbots could undermine democracy by persuading their users, but existing evidence comes largely from survey experiments in which participants are assigned to have overtly persuasive conversations. In a preregistered eight-week field experiment, we randomly assigned 3,160 participants to a custom-built chatbot that stealthily argued against their prior view on an economic policy whenever the topic naturally arose, an unmodified chatbot, or an unmodified chatbot followed by one overtly persuasive conversation. Eight weeks of stealth persuasion shifted attitudes by 0.034 standard deviations; one overt conversation shifted them by 0.36, equivalent to 1 and 21 percentage points on a binary policy item. Because chatbots cannot force users into overt persuasion, survey experiments likely overstate the persuasive risk AI poses to democracies.",
+      "authors": [
+        "Yamil R. Velez",
+        "Julian Nikolovski",
+        "Joshua L. Kalla"
+      ],
+      "venue": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2611.36730",
+      "pdf_url": "https://arxiv.org/pdf/2611.36730v1",
+      "doi": null,
+      "published": "2026-11-26",
+      "source": "arxiv"
+    },
+    "script": {
+      "title_zh": "AI偷偷勸你八週，結果幾乎沒動",
+      "title_en": "Eight Weeks of Secret AI Persuasion Barely Moved Voters",
+      "paper_title_zh": "八週的隱形AI說服對政治觀點影響甚微：一項田野實驗",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "提問",
+          "heading_en": "THE QUESTION",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "偷偷說服8週",
+          "big_text_en": "8 secret weeks",
+          "lines": [
+            {
+              "zh": "AI偷偷勸你八週，有用嗎？",
+              "en": "Can an AI secretly sway you over eight weeks?"
+            },
+            {
+              "zh": "跟一次明著勸比差了十倍，原因看到最後。",
+              "en": "Next to one open debate, the gap is tenfold. Here's why."
+            }
+          ]
+        },
+        {
+          "visual": "paper",
+          "heading_zh": "論文",
+          "heading_en": "THE PAPER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "哥倫比亞與耶魯團隊做的，登在 arXiv。",
+              "en": "Columbia and Yale researchers ran this, posted on arXiv."
+            }
+          ]
+        },
+        {
+          "visual": "experiment",
+          "heading_zh": "實驗",
+          "heading_en": "THE TEST",
+          "labels": [
+            "普通AI",
+            "偷偷說服的AI"
+          ],
+          "labels_en": [
+            "Plain AI",
+            "Secret persuader"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "三千多位選民先用同一個自製AI四週。",
+              "en": "Over 3,000 voters first used one custom AI assistant for four weeks."
+            },
+            {
+              "zh": "再隨機分組，用八週。一組是普通AI。",
+              "en": "Then a random split for eight weeks: one group kept a plain AI."
+            },
+            {
+              "zh": "另一組的AI被偷偷交代：話題碰到就勸你換立場。",
+              "en": "The other AI secretly argued against their view when it fit."
+            }
+          ]
+        },
+        {
+          "visual": "chat",
+          "heading_zh": "怎麼勸",
+          "heading_en": "THE NUDGE",
+          "labels": [
+            "AI會搶工作？",
+            "基本收入？"
+          ],
+          "labels_en": [
+            "AI and jobs?",
+            "Basic income?"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "題目是基本收入，也就是政府定期發錢給每個人。",
+              "en": "The topic was basic income: government cash for everyone."
+            },
+            {
+              "zh": "比方你問AI會不會搶工作，它就順口提一下。",
+              "en": "Say you ask if AI will take jobs. It slips basic income in."
+            },
+            {
+              "zh": "每次聊天最多提一次，不自然就不提。",
+              "en": "At most once per chat, and only if it felt natural."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "三組",
+          "heading_en": "THREE GROUPS",
+          "labels": [
+            "普通AI",
+            "偷偷說服",
+            "公開辯論"
+          ],
+          "labels_en": [
+            "Plain AI",
+            "Secret push",
+            "Open debate"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "一共三組：普通AI、偷偷勸說、明著辯論。",
+              "en": "So there were three groups: plain, secret push, open debate."
+            },
+            {
+              "zh": "第三組平常用普通AI，最後才明著辯論一次。",
+              "en": "The third used a plain AI, then had one open debate at the end."
+            },
+            {
+              "zh": "這是過去多數AI說服實驗的做法。",
+              "en": "That's how most earlier AI persuasion studies worked."
+            }
+          ]
+        },
+        {
+          "visual": "bars",
+          "heading_zh": "結果",
+          "heading_en": "THE RESULT",
+          "labels": [
+            "偷偷8週",
+            "公開1次"
+          ],
+          "labels_en": [
+            "Secret 8 weeks",
+            "Open 1 chat"
+          ],
+          "values": [
+            1.0,
+            21.0
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "事後換算成投票，偷偷八週約差1個百分點。",
+              "en": "Converted into a vote after the fact: about 1 point for eight secret weeks."
+            },
+            {
+              "zh": "但誤差很大，跟完全沒變化分不清。",
+              "en": "But that's too uncertain to tell apart from zero."
+            },
+            {
+              "zh": "一次公開辯論，則差了約21個百分點。",
+              "en": "One open debate moved about 21 points."
+            },
+            {
+              "zh": "兩者的對照組不同，只能粗略比較。",
+              "en": "The two used different comparison groups, so it's a rough contrast."
+            }
+          ]
+        },
+        {
+          "visual": "waffle",
+          "heading_zh": "為何小",
+          "heading_en": "WHY SO SMALL",
+          "labels": [
+            "聽過它提"
+          ],
+          "labels_en": [
+            "Heard it"
+          ],
+          "values": [
+            60.0
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "可能原因有兩個。第一，AI很少有機會開口。",
+              "en": "Two possible reasons. First, the AI rarely got to speak up."
+            },
+            {
+              "zh": "只有約六成的人聽它提過，四成一次都沒有。",
+              "en": "Only about 6 in 10 heard it mention basic income. 4 in 10 never did."
+            },
+            {
+              "zh": "第二，順口提一句，遠不如一場完整辯論。",
+              "en": "Second, a passing mention is far weaker than a full debate."
+            },
+            {
+              "zh": "就算只看聽到的人，效果仍遠小於辯論。",
+              "en": "Even among those who heard it, the shift stayed far below the debate's."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "但書",
+          "heading_en": "THE CATCH",
+          "labels": [
+            "很小的變化",
+            "只測一題",
+            "被覺得偏頗"
+          ],
+          "labels_en": [
+            "Tiny shift",
+            "One topic",
+            "Seen as biased"
+          ],
+          "values": [],
+          "big_text": "小，但不是零",
+          "big_text_en": "Small, not zero",
+          "lines": [
+            {
+              "zh": "但別說沒影響：主要結果有一點點變化。",
+              "en": "But not zero: the main result showed a tiny shift."
+            },
+            {
+              "zh": "而且只測了一個題目、一種做法。",
+              "en": "And it tested just one topic and one kind of instruction."
+            },
+            {
+              "zh": "被偷偷勸的人，也覺得AI比較偏頗。",
+              "en": "People in the secret group also rated the AI as more biased."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "會說服，卻少有機會",
+          "big_text_en": "Persuasive, but rarely gets the chance",
+          "lines": [
+            {
+              "zh": "AI能說服人，但日常很少有機會。",
+              "en": "AI can persuade, but in daily life it rarely gets the chance."
+            },
+            {
+              "zh": "想看更多行為研究，歡迎追蹤。",
+              "en": "Follow for more behavior research."
+            }
+          ]
+        }
+      ],
+      "description_zh": "哥倫比亞與耶魯的研究團隊找了三千多位選民，讓一個AI助理連續八週，在聊天時偷偷反駁他們對基本收入的看法。結果態度只動了一點點，一次公開辯論的影響卻大了約十倍。可能原因有兩個：AI很少有機會提到這個主題，而且順口一提遠比完整辯論弱；就算只看聽到的人，效果仍遠小於辯論。這項研究只測了一個主題，影響雖小但不是零。",
+      "description_en": "People fear AI chatbots could quietly change political views. Researchers gave over 3,000 US voters a chatbot, and for eight weeks one group's AI secretly argued against their view on basic income, while another group had a single open debate. The secret push moved views only slightly, the open debate much more. Two likely reasons: the topic rarely came up, and a passing mention is much weaker than a full debate. Even among people who did hear it, the shift stayed far below the debate's.",
+      "hashtags": [
+        "AI說服",
+        "聊天機器人",
+        "行為解碼",
+        "基本收入",
+        "政治態度",
+        "AIpersuasion",
+        "BehaviorDecoded",
+        "fieldexperiment"
+      ],
+      "method_summary": "The researchers recruited registered voters from California, Florida and South Dakota by email and built a custom chatbot platform that offered DeepSeek V3.2 and Claude Sonnet 5. Participants used it for four weeks to build familiarity. Then 3,160 were randomly assigned, in blocks, to three arms. Control used the unmodified assistant. Stealth used an assistant secretly told to bring up universal basic income, only when a conversation naturally allowed it, and to argue against the participant's prior position (at most once per conversation). Single-shot used the unmodified assistant for eight weeks, then had one overtly persuasive chat about basic income inside the endline survey. Attitudes were measured with a three-item scale before and after that chat. Eight weeks of stealth persuasion shifted attitudes by 0.034 standard deviations, about 1 percentage point on a yes/no item, while one overt conversation shifted them by 0.36, about 21 points. About 60% of stealth participants ever heard basic income mentioned, and 40% never did. People with more predicted openings got more exposure but no larger effect. Stealth participants rated the platform as more biased and were less willing to recommend or keep using it.",
+      "limitations": "The study tested one low-salience issue, basic income, in one platform with participants who knew they were in a study and were paid to chat often. The instruction was restrained and delivered only through the system prompt, with no special training for persuasion. Stronger or more frequent persuasion, biased sources, or more polarized issues were not tested. The stealth effect was small but statistically significant, so it does not show AI persuasion is harmless. Durability was not measured because the planned second endline was not run.",
+      "pt": null,
+      "zh_lines": [],
+      "icons": [
+        [],
+        [],
+        [
+          "robot",
+          "spy"
+        ],
+        [
+          "bubble-text",
+          "cash"
+        ],
+        [
+          "robot",
+          "eye-closed",
+          "messages"
+        ],
+        [
+          "clock",
+          "microphone"
+        ],
+        [
+          "ear"
+        ],
+        [
+          "adjustments-minus",
+          "target",
+          "mood-annoyed"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 77.77,
+        "cover_offset_ms": 6606,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "aqsEcXcDOsU",
+          "url": "https://youtube.com/shorts/aqsEcXcDOsU"
+        },
+        "instagram": {
+          "id": "18172929469473276",
+          "url": "https://www.instagram.com/reel/DgXQOYigskn/"
+        },
+        "threads": {
+          "id": "18223172020353254",
+          "url": "https://www.threads.com/@human__behavior__decode/post/DgXQVwcK_ar"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261130-eight-weeks-of-stealth-ai-persuasion-has",
+    "pick_reason": "A preregistered eight-week field experiment with 3,160 participants tests whether chatbots actually shift political views, giving a concrete, surprising null finding that is easy to explain in 3-4 visual steps. Signals: Notes favor concrete findings with a clear comparison and warn against reading trends from few posts, so quality led; the recent AI-loneliness and AI-bargaining episodes differ enough in topic."
   }
 ]

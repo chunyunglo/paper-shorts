@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-11-30
+
+- **短影音 Short** · [AI偷偷勸你八週，結果幾乎沒動 / Eight Weeks of Secret AI Persuasion Barely Moved Voters](https://youtube.com/shorts/aqsEcXcDOsU)
+  - 論文 Paper: [Eight weeks of stealth AI persuasion has little effect on political views: A field experiment](https://arxiv.org/abs/2611.36730) (arXiv cs.CL)
+  - 為什麼 Why: A preregistered eight-week field experiment with 3,160 participants tests whether chatbots actually shift political views, giving a concrete, surprising null finding that is easy to explain in 3-4 visual steps. Signals: Notes favor concrete findings with a clear comparison and warn against reading trends from few posts, so quality led; the recent AI-loneliness and AI-bargaining episodes differ enough in topic.
+
 ## 2026-11-29
 
 - **股市篇 Stock series** · evening · question · [link](https://www.threads.com/@human__behavior__decode/post/DgVwAtxGLiM)
