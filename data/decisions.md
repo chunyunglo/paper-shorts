@@ -5,6 +5,14 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-01
+
+- **股市篇 Stock series** · evening · finding · [link](https://www.threads.com/@human__behavior__decode/post/DgZAO9MANdO)
+  - 內容 Text: 🌙 盤後研究室｜同樣押注2024年美國大選，大額和小額的錢包，在選舉之外的下注習慣會一樣嗎？ 一項研究分析某預測市場平台約11.4億筆交易。研究者把2024年9月只買川普勝、或只買哈里斯勝的錢包，依買進金額分組，觀察10月在選舉以外主題的資…
+  - 論文 Paper: [Political Orientation and Participation in Prediction Markets: Large Stakes Converge, Small Stakes Diverge](https://arxiv.org/abs/2611.29576) (arXiv physics.soc-ph)
+  - 為什麼 Why: 近期盤後貼文多是基金、情緒與財報主題，這篇是用真實交易紀錄的新資料，帶出「錢押多少」這個新角度，也避開今天的漲跌頭條，不碰個股。
+  - 花費 Claude cost: US$0.197
+
 ## 2026-11-30
 
 - **短影音 Short** · [AI偷偷勸你八週，結果幾乎沒動 / Eight Weeks of Secret AI Persuasion Barely Moved Voters](https://youtube.com/shorts/aqsEcXcDOsU)

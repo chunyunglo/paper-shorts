@@ -1375,5 +1375,34 @@
     "cost_usd": 0.0784,
     "id": "17988363756104089",
     "url": "https://www.threads.com/@human__behavior__decode/post/DgVwAtxGLiM"
+  },
+  {
+    "posted": "2026-12-01T03:22:37+00:00",
+    "platform": "threads",
+    "lang": "zh",
+    "slot": "evening",
+    "kind": "finding",
+    "text": "🌙 盤後研究室｜同樣押注2024年美國大選，大額和小額的錢包，在選舉之外的下注習慣會一樣嗎？\n\n一項研究分析某預測市場平台約11.4億筆交易。研究者把2024年9月只買川普勝、或只買哈里斯勝的錢包，依買進金額分組，觀察10月在選舉以外主題的資金分配。\n\n研究發現：買進金額前5%的兩派，分配比後5%的兩派更相似。六種比較方式的方向都如此，但校正多重檢定後，只有四種有統計支持，以金額加權的兩種沒有。\n\n限制不少：10月只觀察到每組135至360個錢包，只涵蓋一個月，檢定屬事後的敏感度分析。錢包不等於個人，買單也不代表政治立場，或資訊較準。\n\n（研究分享，不是投資建議）",
+    "why": "近期盤後貼文多是基金、情緒與財報主題，這篇是用真實交易紀錄的新資料，帶出「錢押多少」這個新角度，也避開今天的漲跌頭條，不碰個股。",
+    "news": null,
+    "paper": {
+      "id": "arxiv:2611.29576",
+      "title": "Political Orientation and Participation in Prediction Markets: Large Stakes Converge, Small Stakes Diverge",
+      "abstract": "Prediction markets offer a way to study collective expectations and beliefs: people express their views on various events and, by putting money behind their predictions, take on the risks of their judgments. As a result, the scale of investment can reveal additional dimensions of individual behavior and beliefs. In this study, we use a complex network approach to examine the structure of user participation, drawing on roughly 1.14 billion transaction records from the Polymarket platform, covering more than 3.1 million wallet addresses and 764,000 prediction events. To do this, we build a bipartite network of users and events and analyze patterns of investment concentration, connections between topics, and the network's community structure. Our findings show a highly skewed distribution of financial participation: 1\\% of events account for 64\\% of total transaction volume, while 1\\% of wallets account for 79.2\\% of total financial participation. We also examine how investment scale and political orientation shape user participation patterns. Focusing on the 2024 U.S. presidential election, we compare users who invested exclusively in a Trump victory or exclusively in a Harris victory, grouping wallets by purchase size rather than by retail or institutional status. The results show that among large-scale investors, capital allocation patterns across topics are more similar between the two political groups; in contrast, these patterns diverge more and vary more among small-scale investors. This result holds across six different ways of representing and comparing the networks, and four of these differences are also statistically supported.",
+      "authors": [
+        "Ali Hosseinzadeh",
+        "Ali Hosseiny",
+        "Reza Jafari"
+      ],
+      "venue": "arXiv physics.soc-ph",
+      "url": "https://arxiv.org/abs/2611.29576",
+      "pdf_url": "https://arxiv.org/pdf/2611.29576v1",
+      "doi": null,
+      "published": "2026-11-22",
+      "source": "arxiv"
+    },
+    "cost_usd": 0.1968,
+    "id": "17955274113357449",
+    "url": "https://www.threads.com/@human__behavior__decode/post/DgZAO9MANdO"
   }
 ]
