@@ -12672,5 +12672,375 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261130-eight-weeks-of-stealth-ai-persuasion-has",
     "pick_reason": "A preregistered eight-week field experiment with 3,160 participants tests whether chatbots actually shift political views, giving a concrete, surprising null finding that is easy to explain in 3-4 visual steps. Signals: Notes favor concrete findings with a clear comparison and warn against reading trends from few posts, so quality led; the recent AI-loneliness and AI-bargaining episodes differ enough in topic."
+  },
+  {
+    "episode": "20261201-climate-change-in-the-european-political",
+    "created": "2026-12-01T06:13:18+00:00",
+    "paper": {
+      "id": "arxiv:2611.37596",
+      "title": "Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement",
+      "abstract": "Climate change ranks among European citizens' major concerns, but how strongly is this concern reflected in political debate? We examine online political communication surrounding the 2024 European Parliament elections across seven countries, analysing 27,650 Facebook posts from 64 political parties. We perform multilingual classification combining an agentic AI pipeline with network-based topic modelling to investigate two dimensions of climate communication. First, we compare the prevalence of posts on climate and environmental issues with that of posts on the economy, migration, civil rights, and security and defence. Climate and environmental issues appear in 11.7% of classifiable posts, making them the least frequently addressed of the five categories. Coverage is substantially higher among left and centre-left parties than among centre-right and right-wing parties. Second, we test for incongruence between elite agendas and audience engagement by comparing the parties' thematic coverage with the distribution of engagement across topical clusters of posts. The resulting differences vary across parties and themes, thus showing the presence of an incongruence that, however, shows no clear ideological gradient.",
+      "authors": [
+        "Irene Scalco",
+        "Matteo Cinelli"
+      ],
+      "venue": "arXiv cs.SI",
+      "url": "https://arxiv.org/abs/2611.37596",
+      "pdf_url": "https://arxiv.org/pdf/2611.37596v1",
+      "doi": null,
+      "published": "2026-11-27",
+      "source": "arxiv"
+    },
+    "script": {
+      "title_zh": "七國政黨貼文，氣候在五大議題墊底",
+      "title_en": "In Seven Countries, Climate Ranked Last of Five Issues",
+      "paper_title_zh": "歐洲政治辯論中的氣候變遷：檢驗菁英議程與受眾參與之間的不一致",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "",
+          "heading_en": "",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "只有11.7%",
+          "big_text_en": "Only 11.7%",
+          "lines": [
+            {
+              "zh": "五大議題裡，政黨最少談氣候",
+              "en": "Of five issues, parties posted climate least."
+            },
+            {
+              "zh": "問題是，這要怎麼算出來？",
+              "en": "So how do you even count that?"
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "64個政黨",
+            "貼文",
+            "網友反應"
+          ],
+          "labels_en": [
+            "Parties",
+            "Posts",
+            "Users"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "歐洲人說，氣候是第二大擔憂",
+              "en": "Europeans rank climate their second-biggest worry."
+            },
+            {
+              "zh": "團隊看七國、64個政黨的臉書貼文",
+              "en": "So the team read Facebook posts from 64 parties in seven countries."
+            },
+            {
+              "zh": "共兩萬七千多則，都在歐洲議會選舉前",
+              "en": "That's 27,650 posts, from before the 2024 EU election."
+            },
+            {
+              "zh": "其中2,464則沒有文字，先排除不算",
+              "en": "2,464 had no text, so they were left out."
+            }
+          ]
+        },
+        {
+          "visual": "feed",
+          "heading_zh": "AI讀手",
+          "heading_en": "AI READERS",
+          "labels": [
+            "氣候",
+            "經濟"
+          ],
+          "labels_en": [
+            "Climate",
+            "Economy"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "他們用五個AI，每個只管一個主題",
+              "en": "They used five AI readers, each tracking one topic."
+            },
+            {
+              "zh": "氣候、經濟、移民、權利、安全",
+              "en": "Climate, economy, migration, rights, security."
+            },
+            {
+              "zh": "每個AI讀完貼文，只回答有或沒有",
+              "en": "Each AI read a post and answered just yes or no."
+            }
+          ]
+        },
+        {
+          "visual": "funnel",
+          "heading_zh": "找主題",
+          "heading_en": "FINDING THEMES",
+          "labels": [
+            "氣候貼文",
+            "21個主題"
+          ],
+          "labels_en": [
+            "Climate posts",
+            "21 themes"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "再挑出談氣候的2949則貼文",
+              "en": "Next, they pulled out the 2,949 climate posts."
+            },
+            {
+              "zh": "這占了有文字貼文的11.7%",
+              "en": "That's 11.7% of the posts that had text."
+            },
+            {
+              "zh": "AI替每則貼文抓出三、四個關鍵字",
+              "en": "The AI picked three or four keywords per post."
+            },
+            {
+              "zh": "演算法再把常一起出現的字分成21組",
+              "en": "An algorithm grouped words that appear together into 21 themes."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "比對",
+          "heading_en": "COMPARE",
+          "labels": [
+            "政黨發文",
+            "網友反應"
+          ],
+          "labels_en": [
+            "Party posts",
+            "Reactions"
+          ],
+          "values": [],
+          "big_text": "發文 vs 反應",
+          "big_text_en": "Posts vs reactions",
+          "lines": [
+            {
+              "zh": "最後比較：政黨愛談的，網友愛回應嗎？",
+              "en": "Last, do fans react most to what parties post most?"
+            },
+            {
+              "zh": "他們比各主題的貼文占比，和讚、留言占比",
+              "en": "Each theme's share of posts versus its share of likes and comments."
+            }
+          ]
+        },
+        {
+          "visual": "bars",
+          "heading_zh": "誰在談",
+          "heading_en": "WHO TALKS",
+          "labels": [
+            "中間偏左",
+            "左派",
+            "右派",
+            "中間偏右"
+          ],
+          "labels_en": [
+            "Center-left",
+            "Left",
+            "Right",
+            "Center-right"
+          ],
+          "values": [
+            22.0,
+            16.6,
+            7.9,
+            5.3
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "先看誰談氣候：中左政黨有22%的貼文",
+              "en": "Who talks climate? Center-left parties: 22% of posts."
+            },
+            {
+              "zh": "左派約16.6%，中右只有5.3%",
+              "en": "Left parties about 16.6%. Center-right just 5.3%."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "結果",
+          "heading_en": "THE RESULT",
+          "labels": [
+            "政黨重點",
+            "網友反應"
+          ],
+          "labels_en": [
+            "Party focus",
+            "Reactions"
+          ],
+          "values": [],
+          "big_text": "落差不大",
+          "big_text_en": "Mostly aligned",
+          "lines": [
+            {
+              "zh": "整體落差不大，只有少數政黨和主題明顯不同",
+              "en": "Overall, gaps were small, with clear ones in only a few cases."
+            },
+            {
+              "zh": "各派內部差異很大，也沒有明確的左右走向",
+              "en": "Gaps varied a lot within each side, with no clear left-right trend."
+            },
+            {
+              "zh": "但只看臉書，按讚留言也不代表全民",
+              "en": "But it's Facebook only, and reactors aren't all citizens."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "五題之中，氣候最少",
+          "big_text_en": "Climate: least of five",
+          "lines": [
+            {
+              "zh": "在這五大主題裡，氣候是政黨最少談的",
+              "en": "Of the five topics studied, climate was posted about least."
+            },
+            {
+              "zh": "想看更多行為研究，歡迎追蹤我們。",
+              "en": "Follow for more studies on human behavior."
+            }
+          ]
+        }
+      ],
+      "description_zh": "歐洲人很在意氣候，但政黨在臉書上談得多嗎？研究團隊分析七國64個政黨、2024年歐洲議會選舉前的27,650則臉書貼文，發現氣候是五大議題裡最少被談的。中間偏左和左派談得較多，中間偏右最少。至於網友反應跟政黨重點的落差，整體不大，也沒有清楚的左右走向。",
+      "description_en": "Europeans call climate their second-biggest worry, but do parties talk about it? A study of 27,650 Facebook posts from 64 parties in seven countries (2,464 had no text and were excluded) found climate was the least-posted of five chosen topics, at 11.7% of posts with text. Center-left and left parties posted about it most. What parties posted and what fans reacted to were mostly close, with clear gaps in only a few cases and no clear left-right trend.",
+      "hashtags": [
+        "氣候變遷",
+        "歐洲議會選舉",
+        "政治傳播",
+        "臉書",
+        "AI研究",
+        "ClimateChange",
+        "EUElections",
+        "PoliticalCommunication",
+        "BehaviorDecoded"
+      ],
+      "method_summary": "The study collected 27,650 Facebook posts from 64 political parties (plus 133 news outlets) in Austria, Denmark, France, Germany, Italy, Spain and Sweden, published between September 2023 and May 2024, ahead of the 2024 European Parliament elections. Data came from CrowdTangle and include reactions and comments per post. Party leaning was labelled manually from Wikipedia. 2,464 posts had no text and were excluded; percentages refer to the classifiable posts (those with text). Five zero-shot LLM agents (Gemma 3 4B), one per topic (climate and environment, economy, migration, civil rights, security and defence), each answered yes/no for every post, so a post could carry several topics. Climate appeared in 11.7% of classifiable posts, the lowest of these five categories, and also lowest among news outlets. Center-left parties devoted 22% of posts to climate, left 16.6%, centrist 8.3%, right-wing 7.9%, center-right 5.3%. For the 2,949 climate posts, the LLM extracted three to four keywords per post; a hierarchical stochastic block model on the party-keyword network produced 21 keyword-based topic clusters. For each party and cluster, elite focus (average topic share of its posts) was compared with mass attention (engagement-weighted topic share) using a log ratio and total variation distance. Gaps were generally limited and statistically significant in a relatively small number of party-topic cases. Distances differed across orientations (median highest for center-right, lowest for center-left) without a clear linear ideological gradient, and there was substantial variation within each group.",
+      "limitations": "The study covers only Facebook, only seven countries and a selected set of party pages, and only about eight months before the 2024 election, so results may not hold elsewhere or later, and the authors say they cannot be assumed to represent the whole European political landscape. Climate was compared only with four chosen topics, not with all political topics. Engagement is a measure of what Facebook users reacted to, not of what citizens in general prefer. Classification relied on a small AI model, and topics came from keywords, so they are only approximations. The study is descriptive and does not show why parties or audiences behave this way.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "五個議題裡，政黨最少發氣候。",
+          "這數字是怎麼算出來的？"
+        ],
+        [
+          "歐洲人把氣候排成第二大煩惱。",
+          "研究團隊讀了七國64個政黨的臉書貼文。",
+          "共27,650則，都是歐洲議會選舉前發的。",
+          "其中2,464則沒有文字，就不算進去。"
+        ],
+        [
+          "他們用了五個AI，各管一個主題。",
+          "氣候、經濟、移民、公民權利、安全國防。",
+          "每個AI看完一則貼文，只回答有或沒有。"
+        ],
+        [
+          "接著挑出2,949則談氣候的貼文。",
+          "占有文字貼文的11.7%。",
+          "AI替每則貼文挑三、四個關鍵字。",
+          "再用演算法，把常一起出現的字分成21個主題。"
+        ],
+        [
+          "最後一步：政黨發得多的，粉絲就回應得多嗎？",
+          "把每個主題的發文比例，跟讚和留言的比例對照。"
+        ],
+        [
+          "誰最常談氣候？中間偏左政黨，22%的貼文。",
+          "左派政黨約16.6%，中間偏右只有5.3%。"
+        ],
+        [
+          "整體來看，落差不大，明顯的只有少數幾個。",
+          "每一派內部差很多，但沒有清楚的左右走向。",
+          "不過只有臉書資料，有反應的人也不代表一般民眾。"
+        ],
+        [
+          "這五個主題裡，氣候是政黨最少發的。",
+          "想看更多行為研究，記得追蹤。"
+        ]
+      ],
+      "icons": [
+        [],
+        [
+          "flag",
+          "message",
+          "users"
+        ],
+        [
+          "leaf",
+          "chart-line"
+        ],
+        [
+          "file-text",
+          "category"
+        ],
+        [
+          "flag",
+          "thumb-up"
+        ],
+        [
+          "users",
+          "users",
+          "users",
+          "users"
+        ],
+        [
+          "flag",
+          "thumb-up"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 74.88,
+        "cover_offset_ms": 6103,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "u38JL2Esn20",
+          "url": "https://youtube.com/shorts/u38JL2Esn20"
+        },
+        "instagram": {
+          "id": "18237887788322197",
+          "url": "https://www.instagram.com/reel/DgZ0_gjSZw2/"
+        },
+        "threads": {
+          "id": "17932570164430915",
+          "url": "https://www.threads.com/@human__behavior__decode/post/DgZ1G9Tq2MR"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261201-climate-change-in-the-european-political",
+    "pick_reason": "A large-scale analysis of 27,650 Facebook posts from 64 parties across seven countries compares what politicians talk about with what audiences engage with on climate change, which is a clear, visual comparison of two behaviors. Signals: Notes favor concrete findings with a clear comparison, and recent episodes already covered AI persuasion, prediction markets and search trends, so this avoids repeating them."
   }
 ]

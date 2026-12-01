@@ -7,6 +7,9 @@ Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the we
 
 ## 2026-12-01
 
+- **短影音 Short** · [七國政黨貼文，氣候在五大議題墊底 / In Seven Countries, Climate Ranked Last of Five Issues](https://youtube.com/shorts/u38JL2Esn20)
+  - 論文 Paper: [Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement](https://arxiv.org/abs/2611.37596) (arXiv cs.SI)
+  - 為什麼 Why: A large-scale analysis of 27,650 Facebook posts from 64 parties across seven countries compares what politicians talk about with what audiences engage with on climate change, which is a clear, visual comparison of two behaviors. Signals: Notes favor concrete findings with a clear comparison, and recent episodes already covered AI persuasion, prediction markets and search trends, so this avoids repeating them.
 - **股市篇 Stock series** · evening · finding · [link](https://www.threads.com/@human__behavior__decode/post/DgZAO9MANdO)
   - 內容 Text: 🌙 盤後研究室｜同樣押注2024年美國大選，大額和小額的錢包，在選舉之外的下注習慣會一樣嗎？ 一項研究分析某預測市場平台約11.4億筆交易。研究者把2024年9月只買川普勝、或只買哈里斯勝的錢包，依買進金額分組，觀察10月在選舉以外主題的資…
   - 論文 Paper: [Political Orientation and Participation in Prediction Markets: Large Stakes Converge, Small Stakes Diverge](https://arxiv.org/abs/2611.29576) (arXiv physics.soc-ph)
