@@ -1,38 +1,38 @@
 # Channel analytics 頻道數據
 
-Updated 2026-11-30T10:27:27+00:00
+Updated 2026-12-01T17:59:21+00:00
 
 ```
-Collected 2026-11-30T10:27:27+00:00
-YouTube channel: 5 subscribers, 3294 total views, 70 videos
+Collected 2026-12-01T17:59:21+00:00
+YouTube channel: 5 subscribers, 3371 total views, 72 videos
 Note: every short and talk show has one comment from us (the paper citation), and our replies to viewers count too, so comment counts overstate viewer comments; likes may include our own.
 
-short on youtube: 69 posts, average 48 views
-  by language: zh 79, en 17, pt 10
+short on youtube: 71 posts, average 46 views
+  by language: zh 74, en 17, pt 10
   - 385 views, 0 likes, 1 comments, avg watched 36%, +1 subs | zh | Talking Someone Out of a Conspiracy: Facts or Feelings?
   - 320 views, 0 likes, 0 comments, avg watched 60%, +0 subs | zh | Higher Speeding Fines: Would You Actually Slow Down?
   - 302 views, 2 likes, 1 comments, avg watched 36%, +0 subs | zh | Same Kinds of Celebrities, Different Names Worldwide
   - 182 views, 0 likes, 1 comments, avg watched 29%, +0 subs | zh | Skating Judges: Taste or Strategy?
   - 152 views, 0 likes, 1 comments, avg watched 31%, +0 subs | zh | Does Seeing the Other Side Make You More Moderate?
-  - 1 views, 0 likes, 1 comments, avg watched 0%, +0 subs | en | Same Groceries, Different Combos: A Health Clue
   - 0 views, 0 likes, 1 comments | zh | It's Packed. Why Do You Still Take That Train?
   - 0 views, 0 likes, 1 comments, avg watched 0%, +0 subs | zh | ChatGPT-Style Words Rose Unevenly Across Q&A Sites
+  - 0 views, 0 likes, 1 comments | zh | In Seven Countries, Climate Ranked Last of Five Issues
 
-short on instagram: 66 posts, average 164 views
-  by language: zh 249, en 68
+short on instagram: 68 posts, average 162 views
+  by language: zh 241, en 68
   - 1795 views, 21 likes, 1 comments | zh | It's Packed. Why Do You Still Take That Train?
   - 1379 views, 22 likes, 1 comments | zh | Your Favorite Picture: Are You Sure a Human Made It?
-  - 1292 views, 24 likes, 1 comments | zh | Grokipedia Doesn't Pick a Party. It Stretches Left and Right
+  - 1333 views, 24 likes, 1 comments | zh | Grokipedia Doesn't Pick a Party. It Stretches Left and Right
   - 1149 views, 11 likes, 1 comments | zh | Same Kinds of Celebrities, Different Names Worldwide
   - 559 views, 4 likes, 1 comments | zh | ChatGPT-Style Words Rose Unevenly Across Q&A Sites
-  - 5 views, 1 likes, 1 comments | en | AI at Work Didn't Isolate People. It Rewired Their Teams
   - 5 views, 1 likes, 1 comments | zh | Strangers Bet on Your Goals, a Bit Too Hopefully
+  - 5 views, 0 likes, 1 comments | zh | In Seven Countries, Climate Ranked Last of Five Issues
   - 2 views, 1 likes, 1 comments | en | Same Kinds of Celebrities, Different Names Worldwide
 
-short on threads: 66 posts, average 10 views
+short on threads: 68 posts, average 9 views
   by language: zh 13, en 5
   - 39 views, 0 likes, 1 comments | zh | ChatGPT-Style Words Rose Unevenly Across Q&A Sites
-  - 34 views, 0 likes, 1 comments | zh | AI at Work Didn't Isolate People. It Rewired Their Teams
+  - 35 views, 0 likes, 1 comments | zh | AI at Work Didn't Isolate People. It Rewired Their Teams
   - 34 views, 0 likes, 1 comments | zh | Skating Judges: Taste or Strategy?
   - 31 views, 0 likes, 1 comments | zh | Talking Someone Out of a Conspiracy: Facts or Feelings?
   - 23 views, 0 likes, 1 comments | zh | Why AI-Related Freelance Jobs Come With Bigger Budgets
@@ -84,7 +84,7 @@ social on threads: 34 posts, average 21 views
 
 我們介紹過的一篇研究（arXiv, 2026）蒐集了1988到2025年約11,500篇路透社報導。研究者讓三個開源
 
-stock on threads: 47 posts, average 25 views
+stock on threads: 48 posts, average 25 views
   - 68 views, 0 likes, 1 comments | zh | 🌙 盤後研究室｜如果把三萬五千多戶家庭的股票帳戶攤開來看，會發現什麼？
 
 Barber 與 Odean 分析一家大型折扣券商 1991 年 2 月到 1997 
@@ -100,7 +100,7 @@ Barber 與 Odean 分析一家大型折扣券商 1991 年 2 月到 1997
   - 42 views, 0 likes, 1 comments | zh | 🌙 盤後研究室｜同一個盈餘數字,其實要回答兩個問題:這消息有多好?以及這個數字值多少錢?
 
 研究者請約900位有交易帳戶的美國成人,預測財報公布當天的股價反應(
-  - 5 views, 0 likes, 1 comments | zh | 🌙 盤後研究室｜基金的 alpha 是正的，是不是就代表每個人都會想買？
+  - 6 views, 0 likes, 1 comments | zh | 🌙 盤後研究室｜基金的 alpha 是正的，是不是就代表每個人都會想買？
 
 Ferson 與 Lin 的研究指出，文獻上並沒有確立「傳統方法算出的正 alpha
   - 2 views, 0 likes, 1 comments | zh | 🌙 盤後研究室｜住在一個房價連漲好幾年的城市，你會覺得接下來房價會怎麼走？
@@ -177,7 +177,7 @@ Written 2026-11-26
 |---|---|---|---|---|---|---|
 | short | instagram | zh | 1795 | 21 | 1 | [It's Packed. Why Do You Still Take That Train?](https://www.instagram.com/reel/DfenSBFj5HY/) |
 | short | instagram | zh | 1379 | 22 | 1 | [Your Favorite Picture: Are You Sure a Human Made It?](https://www.instagram.com/reel/DfKAYT6jTDG/) |
-| short | instagram | zh | 1292 | 24 | 1 | [Grokipedia Doesn't Pick a Party. It Stretches Left and Right](https://www.instagram.com/reel/DgUrdjaOwnT/) |
+| short | instagram | zh | 1333 | 24 | 1 | [Grokipedia Doesn't Pick a Party. It Stretches Left and Right](https://www.instagram.com/reel/DgUrdjaOwnT/) |
 | short | instagram | zh | 1149 | 11 | 1 | [Same Kinds of Celebrities, Different Names Worldwide](https://www.instagram.com/reel/DgFOrqOHFwI/) |
 | short | instagram | zh | 559 | 4 | 1 | [ChatGPT-Style Words Rose Unevenly Across Q&A Sites](https://www.instagram.com/reel/DfuDf_BEauE/) |
 | short | youtube | zh | 385 | 0 | 1 | [Talking Someone Out of a Conspiracy: Facts or Feelings?](https://youtube.com/shorts/mNU27zRj9dE) |
@@ -187,6 +187,7 @@ Written 2026-11-26
 
 我們昨天介紹的研究（Nature Human Behaviour, 2026）把美國職缺資料和人口普查局](https://www.threads.com/@human__behavior__decode/post/DfB0x5FGwYc) |
 | short | youtube | zh | 182 | 0 | 1 | [Skating Judges: Taste or Strategy?](https://youtube.com/shorts/o4YTFOy84dc) |
+| short | instagram | zh | 156 | 1 | 1 | [Eight Weeks of Secret AI Persuasion Barely Moved Voters](https://www.instagram.com/reel/DgXQOYigskn/) |
 | short | instagram | en | 153 | 2 | 1 | [It's Packed. Why Do You Still Take That Train?](https://www.instagram.com/reel/Dfem7NjiBb_/) |
 | short | youtube | zh | 152 | 0 | 1 | [Does Seeing the Other Side Make You More Moderate?](https://youtube.com/shorts/YpHckZ_TXxU) |
 | short | instagram | zh | 152 | 1 | 1 | [Does Seeing the Other Side Make You More Moderate?](https://www.instagram.com/reel/DfmV2F2AXVP/) |
@@ -196,7 +197,6 @@ Written 2026-11-26
 | short | youtube | zh | 135 | 1 | 1 | [Why AI-Related Freelance Jobs Come With Bigger Budgets](https://youtube.com/shorts/fXQwLOq2XKo) |
 | short | instagram | zh | 135 | 1 | 1 | [Fox Attacks Most, Yet Praises Its Own Even More](https://www.instagram.com/reel/Df9gSbUjam1/) |
 | short | instagram | zh | 131 | 1 | 1 | [Where Workers Overlap, Firms Trade More](https://www.instagram.com/reel/DgHzcHujtU5/) |
-| short | youtube | zh | 128 | 1 | 1 | [Seen as AI, You Get a Smaller Share](https://youtube.com/shorts/c9S6CDi9wTY) |
 | short | instagram | zh | 122 | 3 | 1 | [50,000 Proverbs Analyzed: Advice Leans Careful, Honest](https://www.instagram.com/reel/DgPh0D7hUic/) |
 | short | instagram | en | 121 | 2 | 1 | [People Prefer AI Advice, But Donations Didn't Change](https://www.instagram.com/reel/Df1yMxWDx23/) |
 | short | instagram | zh | 119 | 1 | 1 | [People Prefer AI Advice, But Donations Didn't Change](https://www.instagram.com/reel/Df1x83aDuEr/) |
@@ -246,6 +246,7 @@ Barber 與 Odean 分析一家大型折扣券商 1991 年 2 月到 1997 ](https:/
 
 我們今天介紹的研究（arXiv, 2026）用了澳洲昆士蘭州2022年全部測速照相的行政資料（743,539筆），每位](https://www.threads.com/@human__behavior__decode/post/DfhRnlMG1s-) |
 | short | instagram | en | 56 | 1 | 1 | [Opposite Bets, Similar Big Bettors](https://www.instagram.com/reel/DgKYf0mB3kt/) |
+| short | youtube | zh | 56 | 0 | 1 | [Seen as AI, You Get a Smaller Share](https://youtube.com/shorts/c9S6CDi9wTY) |
 | short | instagram | zh | 55 | 1 | 1 | [AI Wrote the Petitions. Did They Win More?](https://www.instagram.com/reel/De5nfn9gNEp/) |
 | short | youtube | zh | 55 | 1 | 0 | [When Politicians Lean on the Fed, Do Markets Listen?](https://youtube.com/shorts/dLVVioAFTVQ) |
 | short | instagram | zh | 55 | 2 | 1 | [Could a Heat Wave Change Your Vote?](https://www.instagram.com/reel/DfZdNtOAvU0/) |
@@ -261,7 +262,6 @@ Barber 與 Odean 分析一家大型折扣券商 1991 年 2 月到 1997 ](https:/
 《The Journal of Finance》2019 年的一項研究，用中國券商的投資人層級資](https://www.threads.com/@human__behavior__decode/post/Df6d4XgnEbu) |
 | short | youtube | en | 46 | 0 | 1 | [ChatGPT-Style Words Rose Unevenly Across Q&A Sites](https://youtube.com/shorts/9YqlSgSTGSs) |
 | short | instagram | en | 45 | 1 | 1 | [Near Cram Schools: Paying for Now or Betting on Later?](https://www.instagram.com/reel/DfcCR1-HNIH/) |
-| short | youtube | zh | 42 | 0 | 2 | [Where Workers Overlap, Firms Trade More](https://youtube.com/shorts/GfaUa2x3cvU) |
 | short | youtube | zh | 42 | 0 | 1 | [Opposite Bets, Similar Big Bettors](https://youtube.com/shorts/jzh8LyDv9IU) |
 | social | threads | zh | 42 | 0 | 0 | [花式滑冰的裁判，會偏心自己國家的選手嗎？
 
@@ -272,6 +272,7 @@ Barber 與 Odean 分析一家大型折扣券商 1991 年 2 月到 1997 ](https:/
 | stock | threads | zh | 41 | 0 | 1 | [📈 盤前心理學｜買加密貨幣的人，平常在股市裡是什麼樣子？
 
 這篇研究用行政資料，看的是透過結構型零售商品間接投資加密貨幣的個人。研究發現，這群人是積極的交易者，](https://www.threads.com/@human__behavior__decode/post/DgHmoGbG-xk) |
+| short | youtube | zh | 40 | 0 | 2 | [Where Workers Overlap, Firms Trade More](https://youtube.com/shorts/GfaUa2x3cvU) |
 | social | threads | zh | 40 | 1 | 0 | [接案平台上「跟AI有關」的案子，預算為什麼比較高？
 
 我們今天介紹的研究（arXiv, 2026）用了兩份資料：約3.69萬則ChatGPT對話樣本，以及接案平](https://www.threads.com/@human__behavior__decode/post/DfwqV1bmz6E) |
@@ -284,11 +285,12 @@ Barber 與 Odean 分析一家大型折扣券商 1991 年 2 月到 1997 ](https:/
 | stock | threads | zh | 36 | 0 | 1 | [🏭 產業前沿｜AI資料中心選電源，關鍵可能不是電價，而是「多久才有電」。
 
 這篇美國研究用模型比較四種供電方式：交流或直流耦合的太陽能+儲能、離網天然氣、併聯電](https://www.threads.com/@human__behavior__decode/post/DfuEUd7lV_T) |
+| short | threads | zh | 35 | 0 | 1 | [AI at Work Didn't Isolate People. It Rewired Their Teams](https://www.threads.com/@human__behavior__decode/post/DfCSn8jD3NY) |
 | short | instagram | zh | 35 | 2 | 1 | [Opposite Bets, Similar Big Bettors](https://www.instagram.com/reel/DgKYQiLq54l/) |
+| short | youtube | zh | 35 | 0 | 1 | [Eight Weeks of Secret AI Persuasion Barely Moved Voters](https://youtube.com/shorts/aqsEcXcDOsU) |
 | stock | threads | zh | 35 | 0 | 1 | [🏭 產業前沿｜8萬顆AI加速器，每一顆都在自己的高頻寬記憶體（HBM）裡存一份一模一樣的模型權重，有必要嗎？
 
 瑞典烏普薩拉大學團隊提議：權重是唯讀的，改由一台](https://www.threads.com/@human__behavior__decode/post/Dfrj5JMoJPd) |
-| short | threads | zh | 34 | 0 | 1 | [AI at Work Didn't Isolate People. It Rewired Their Teams](https://www.threads.com/@human__behavior__decode/post/DfCSn8jD3NY) |
 | short | youtube | zh | 34 | 1 | 0 | [Your Chatbot Questions May Already Pick a Side](https://youtube.com/shorts/Ojva2O77_q0) |
 | short | threads | zh | 34 | 0 | 1 | [Skating Judges: Taste or Strategy?](https://www.threads.com/@human__behavior__decode/post/Dfre5KelY1j) |
 | stock | threads | zh | 34 | 0 | 1 | [🌙 盤後研究室｜單一股票的槓桿型 ETF，都選在什麼樣的股票上推出？
@@ -307,6 +309,7 @@ Barber 與 Odean 分析一家大型折扣券商 1991 年 2 月到 1997 ](https:/
 | stock | threads | zh | 33 | 0 | 1 | [📈 盤前心理學｜散戶在網路上聊股票時，到底在聊什麼？
 
 有位研究者分析了大量網路股票留言板和投資社群的貼文，想直接看投資人對會計資訊的關注。研究發現，大家特別盯](https://www.threads.com/@human__behavior__decode/post/DgCGgukgI_M) |
+| short | youtube | zh | 32 | 0 | 1 | [50,000 Proverbs Analyzed: Advice Leans Careful, Honest](https://youtube.com/shorts/HzKX0d7_aTw) |
 | short | threads | zh | 31 | 0 | 1 | [Talking Someone Out of a Conspiracy: Facts or Feelings?](https://www.threads.com/@human__behavior__decode/post/DfiR0fpsGrD) |
 | short | youtube | zh | 31 | 0 | 1 | [Fox Attacks Most, Yet Praises Its Own Even More](https://youtube.com/shorts/lVgjo-hfeVU) |
 | short | instagram | zh | 31 | 0 | 1 | [Seen as AI, You Get a Smaller Share](https://www.instagram.com/reel/DgSGn60q-Sm/) |
@@ -323,6 +326,9 @@ Barber 與 Odean 分析一家大型折扣券商 1991 年 2 月到 1997 ](https:/
 | stock | threads | zh | 29 | 0 | 1 | [🌙 盤後研究室｜如果手上有一個股市每一筆交易、每一張委託單的完整紀錄，會看到什麼？
 
 研究者取得台灣證交所 1995 至 1999 年所有投資人的交易資料。當時](https://www.threads.com/@human__behavior__decode/post/DfnSE_xGHgw) |
+| stock | threads | zh | 29 | 0 | 1 | [🏭 產業前沿｜輸入有一半是零，算得反而更慢？
+
+這篇 FPGA 論文的作者就遇到：跳過零值後，他們原本的引擎在 50% 稀疏度時，整張影像比密集輸入慢了 2.7](https://www.threads.com/@human__behavior__decode/post/DfpBOnzG2Ar) |
 | stock | threads | zh | 29 | 0 | 1 | [📈 盤前心理學｜11.4% 對 17.9%。
 
 這是一項研究裡，交易最頻繁的家庭，和同期整體市場的年報酬差距。
@@ -333,9 +339,6 @@ Barber 與 Odean 分析一家大型折扣券商 1991 年 2 月到 1997 ](https:/
 在作者部署的「每段對話一個](https://www.threads.com/@human__behavior__decode/post/Df9p5vzGxzK) |
 | short | instagram | zh | 28 | 1 | 1 | [When Politicians Lean on the Fed, Do Markets Listen?](https://www.instagram.com/reel/DfE24wVFD3J/) |
 | short | youtube | en | 28 | 0 | 1 | [Why AI-Related Freelance Jobs Come With Bigger Budgets](https://youtube.com/shorts/JEuV5Sitkos) |
-| stock | threads | zh | 28 | 0 | 1 | [🏭 產業前沿｜輸入有一半是零，算得反而更慢？
-
-這篇 FPGA 論文的作者就遇到：跳過零值後，他們原本的引擎在 50% 稀疏度時，整張影像比密集輸入慢了 2.7](https://www.threads.com/@human__behavior__decode/post/DfpBOnzG2Ar) |
 | stock | threads | zh | 28 | 0 | 1 | [🏭 產業前沿｜每秒 12.8 億個取樣，延遲約 40 奈秒：這是一篇論文替 320 MHz 的 Wi-Fi 7 訊號設定的處理規格。
 
 論文做到的是：數位預失真](https://www.threads.com/@human__behavior__decode/post/Df4hNAyEX3M) |
@@ -343,6 +346,12 @@ Barber 與 Odean 分析一家大型折扣券商 1991 年 2 月到 1997 ](https:/
 | social | threads | zh | 27 | 0 | 0 | [過去一年特別熱，會改變你怎麼看氣候、甚至投給誰嗎？
 
 我們今天介紹的研究（PNAS, 2026）用了歐洲社會調查2012到2022年的資料：25國、151,36](https://www.threads.com/@human__behavior__decode/post/DfZe294lcNu) |
+| stock | threads | zh | 26 | 0 | 1 | [🏭 產業前沿｜一個通用的 AI 原子模型，在鈉離子電池的硬碳上，連「兩個鈉原子會不會靠在一起」都算錯，你會怎麼辦？
+
+這篇論文測了多個預訓練模型，發現它們在鈉簇](https://www.threads.com/@human__behavior__decode/post/DfzWQEGoHVD) |
+| stock | threads | zh | 26 | 0 | 1 | [🏭 產業前沿｜光電二極體平常只回答一個問題：光有多強。這篇論文問：只改變供電方式，它能不能也分辨光的「顏色」？
+
+論文做到的是：一顆未改裝的商用 InGaAs ](https://www.threads.com/@human__behavior__decode/post/DgALq0YkRcP) |
 | short | youtube | zh | 25 | 0 | 0 | [You vs. the Algorithm: Who Knows Your Taste Better?](https://youtube.com/shorts/gV6yitxMhIE) |
 | social | threads | zh | 25 | 0 | 0 | [在一個實驗裡，受試者跟AI來回聊三輪後，對一個陰謀論的相信程度（0到100分）平均降了14.6分。聊無關話題的對照組只降1.4分。
 
@@ -350,33 +359,30 @@ Barber 與 Odean 分析一家大型折扣券商 1991 年 2 月到 1997 ](https:/
 | social | threads | zh | 25 | 0 | 0 | [3.8分 vs 10.9分。
 
 我們介紹過的一篇研究（arXiv, 2026）請美國線上受試者寫下一個自己覺得可信的陰謀論，跟GPT-4聊三輪，再重新為相信程度](https://www.threads.com/@human__behavior__decode/post/DfuBjo5lWnk) |
-| stock | threads | zh | 25 | 0 | 1 | [🏭 產業前沿｜一個通用的 AI 原子模型，在鈉離子電池的硬碳上，連「兩個鈉原子會不會靠在一起」都算錯，你會怎麼辦？
-
-這篇論文測了多個預訓練模型，發現它們在鈉簇](https://www.threads.com/@human__behavior__decode/post/DfzWQEGoHVD) |
 | short | youtube | zh | 24 | 0 | 0 | [Strangers Bet on Your Goals, a Bit Too Hopefully](https://youtube.com/shorts/rM83WVFkW5U) |
-| short | youtube | zh | 24 | 0 | 1 | [50,000 Proverbs Analyzed: Advice Leans Careful, Honest](https://youtube.com/shorts/HzKX0d7_aTw) |
+| short | youtube | zh | 24 | 0 | 1 | [Grokipedia Doesn't Pick a Party. It Stretches Left and Right](https://youtube.com/shorts/PPZWRUmE-sw) |
 | stock | threads | zh | 24 | 0 | 1 | [📈 盤前心理學｜打開看盤軟體，上千檔股票，你會從哪一檔開始看？
 
 Barber 與 Odean 在 2008 年發表的研究，檢驗並證實一個假說：個人投資者整體而](https://www.threads.com/@human__behavior__decode/post/DfobDFCkWA_) |
 | stock | threads | zh | 24 | 0 | 1 | [📈 盤前心理學｜同一個股票話題，在三個社群平台上，「大家」的看法會一樣嗎？
 
 Cookson 等人比較了 Twitter、StockTwits 與 Seekin](https://www.threads.com/@human__behavior__decode/post/Df35OHtFSTi) |
-| stock | threads | zh | 24 | 0 | 1 | [🏭 產業前沿｜光電二極體平常只回答一個問題：光有多強。這篇論文問：只改變供電方式，它能不能也分辨光的「顏色」？
-
-論文做到的是：一顆未改裝的商用 InGaAs ](https://www.threads.com/@human__behavior__decode/post/DgALq0YkRcP) |
 | stock | threads | zh | 24 | 0 | 1 | [🌙 盤後研究室｜留言很多，真的代表很多人在關注嗎？
 
 一項研究分析了 2024 年 1 月到 2026 年 4 月，某加密代幣發行平台上的 996,834 個代](https://www.threads.com/@human__behavior__decode/post/DgDnpfmCY0H) |
 | short | youtube | zh | 23 | 0 | 0 | [Can a Time-Ordered Feed Break Echo Chambers?](https://youtube.com/shorts/RVl_p7qwrP8) |
 | short | threads | zh | 23 | 0 | 1 | [Why AI-Related Freelance Jobs Come With Bigger Budgets](https://www.threads.com/@human__behavior__decode/post/Dfwofk0Nc3D) |
+| stock | threads | zh | 23 | 0 | 1 | [🏭 產業前沿｜240 倍:一篇預印本在模擬測試中宣稱,新解碼器的邏輯錯誤率比現有即時硬體解碼器低這麼多。
+
+量子電腦糾錯,需要傳統晶片即時讀取錯誤線索,還得跟上](https://www.threads.com/@human__behavior__decode/post/DgCyDpAFmMq) |
 | short | threads | zh | 22 | 0 | 1 | [Jobs Dropped the Degree. So Who Got Hired?](https://www.threads.com/@human__behavior__decode/post/De_tTNLFJVR) |
 | short | youtube | zh | 22 | 0 | 0 | [Near Cram Schools: Paying for Now or Betting on Later?](https://youtube.com/shorts/2EEhYenOyx4) |
 | short | threads | zh | 22 | 0 | 1 | [Near Cram Schools: Paying for Now or Betting on Later?](https://www.threads.com/@human__behavior__decode/post/DfcCEwsTmgD) |
 | short | threads | zh | 22 | 0 | 1 | [It's Packed. Why Do You Still Take That Train?](https://www.threads.com/@human__behavior__decode/post/DfemxxYhRvD) |
 | short | youtube | zh | 22 | 0 | 1 | [People Prefer AI Advice, But Donations Didn't Change](https://youtube.com/shorts/gDJVKOM4Hkc) |
-| stock | threads | zh | 22 | 0 | 1 | [🏭 產業前沿｜240 倍:一篇預印本在模擬測試中宣稱,新解碼器的邏輯錯誤率比現有即時硬體解碼器低這麼多。
+| stock | threads | zh | 22 | 0 | 1 | [🏭 產業前沿｜把一個記憶體單元的面積縮小約625倍，代價是什麼？
 
-量子電腦糾錯,需要傳統晶片即時讀取錯誤線索,還得跟上](https://www.threads.com/@human__behavior__decode/post/DgCyDpAFmMq) |
+這篇論文把鋁鈧氮（AlScN）鐵電層薄到10奈米，在2KB（128×128）的無選擇器交叉陣](https://www.threads.com/@human__behavior__decode/post/Df19WQwlh1L) |
 | short | youtube | pt | 21 | 0 | 0 | [Jobs Dropped the Degree. So Who Got Hired?](https://youtube.com/shorts/I5rjoNK0K8g) |
 | short | instagram | zh | 21 | 1 | 1 | [AI at Work Didn't Isolate People. It Rewired Their Teams](https://www.instagram.com/reel/DfCSh6jjrjG/) |
 | short | threads | zh | 21 | 0 | 1 | [When Politicians Lean on the Fed, Do Markets Listen?](https://www.threads.com/@human__behavior__decode/post/DfE3AwDj6lb) |
@@ -387,9 +393,6 @@ Cookson 等人比較了 Twitter、StockTwits 與 Seekin](https://www.threads.com
 | stock | threads | zh | 21 | 0 | 1 | [🌙 盤後研究室｜經濟不景氣時，樂透的需求會上升；股票市場裡，有沒有類似的模式？
 
 Alok Kumar 發表於《Journal of Finance》（2009](https://www.threads.com/@human__behavior__decode/post/DfxgN-rI66k) |
-| stock | threads | zh | 21 | 0 | 1 | [🏭 產業前沿｜把一個記憶體單元的面積縮小約625倍，代價是什麼？
-
-這篇論文把鋁鈧氮（AlScN）鐵電層薄到10奈米，在2KB（128×128）的無選擇器交叉陣](https://www.threads.com/@human__behavior__decode/post/Df19WQwlh1L) |
 | stock | threads | zh | 21 | 0 | 1 | [📈 盤前心理學｜你在看股票清單時，會從第一個往下滑，還是從最後一個往上看？
 
 研究者 Jacobs 與 Hillert 想知道，字母排序這件小事，會不會也出現在](https://www.threads.com/@human__behavior__decode/post/DgEw615kUAa) |
@@ -420,12 +423,14 @@ Alok Kumar 發表於《Journal of Finance》（2009](https://www.threads.com/@hu
 | stock | threads | zh | 18 | 0 | 1 | [📈 盤前心理學｜8 百萬筆交易、87,373 位投資人：跟著大家做，是一時興起，還是一種習慣？
 
 一項研究分析某家歐洲大型券商的法國散戶交易紀錄（1999 至 ](https://www.threads.com/@human__behavior__decode/post/Df_lEmYEbNo) |
+| stock | threads | zh | 17 | 0 | 1 | [🏭 產業前沿｜一次「讀入資料」要花多少電？
+
+量子演算法常假設，把傳統資料讀進量子電腦幾乎免費。這篇論文改把它當成硬體耗能來算：以超導量子處理器上、12個位址量](https://www.threads.com/@human__behavior__decode/post/DfmZUUPoJBB) |
 | short | youtube | en | 16 | 2 | 0 | [Jobs Dropped the Degree. So Who Got Hired?](https://youtube.com/shorts/IEalILCeCbs) |
 | short | threads | zh | 16 | 0 | 1 | [Strangers Bet on Your Goals, a Bit Too Hopefully](https://www.threads.com/@human__behavior__decode/post/DfHbuBGEfnt) |
 | short | instagram | zh | 16 | 1 | 1 | [Your Chatbot Questions May Already Pick a Side](https://www.instagram.com/reel/DfVGZnpgXw1/) |
 | short | instagram | zh | 16 | 0 | 1 | [Talking Someone Out of a Conspiracy: Facts or Feelings?](https://www.instagram.com/reel/DfiRvuio9d4/) |
 | short | threads | zh | 16 | 0 | 1 | [Do You Trust the CDC? It Tracked Who Wore Masks](https://www.threads.com/@human__behavior__decode/post/DfzNPzDhxym) |
-| short | youtube | zh | 16 | 0 | 1 | [Grokipedia Doesn't Pick a Party. It Stretches Left and Right](https://youtube.com/shorts/PPZWRUmE-sw) |
 | social | threads | zh | 16 | 0 | 0 | [看醫生前先跟AI聊聊，會比較有準備嗎？
 
 我們昨天介紹的研究（arXiv, 2026）由Google Research在美國的Google Health app](https://www.threads.com/@human__behavior__decode/post/DfRvyCMIIl_) |
@@ -435,6 +440,9 @@ Alok Kumar 發表於《Journal of Finance》（2009](https://www.threads.com/@hu
 | stock | threads | zh | 16 | 0 | 1 | [📈 盤前心理學｜如果你想知道大家最近在關注哪支股票，最直接的辦法可能是看他們在 Google 搜尋什麼。
 
 Da、Engelberg 與 Gao 就這樣做了。他](https://www.threads.com/@human__behavior__decode/post/DfyoJT8EVAW) |
+| stock | threads | zh | 16 | 0 | 1 | [🌙 盤後研究室｜財報越寫越厚，讀的人會不會越來越少？
+
+一項發表於《The Accounting Review》（2010）的研究，作者 Miller 檢視財報](https://www.threads.com/@human__behavior__decode/post/DgGq0VWmszO) |
 | stock | threads | zh | 16 | 0 | 1 | [🌙 盤後研究室｜「大多數人可以信任嗎？」一個問卷題目，竟然和股票的「彩券效應」扯上關係。
 
 研究用 1996–2018 年在那斯達克上市、總部位於美國 49 州](https://www.threads.com/@human__behavior__decode/post/DgJEeMAG3eH) |
@@ -458,9 +466,6 @@ Zhang 等人（2021）用中國投資人社群的文章做文字分析。研究�
 | stock | threads | zh | 14 | 0 | 1 | [🏭 產業前沿｜一個 70 億參數的模型，用 16 位元存要約 14 GB，比多數邊緣模組的記憶體還大。
 
 論文指出，現行量化格式對每個編碼都花一樣多位元，但實際](https://www.threads.com/@human__behavior__decode/post/Dfws70JIEKE) |
-| stock | threads | zh | 14 | 0 | 1 | [🌙 盤後研究室｜財報越寫越厚，讀的人會不會越來越少？
-
-一項發表於《The Accounting Review》（2010）的研究，作者 Miller 檢視財報](https://www.threads.com/@human__behavior__decode/post/DgGq0VWmszO) |
 | short | youtube | en | 13 | 0 | 0 | [When Politicians Lean on the Fed, Do Markets Listen?](https://youtube.com/shorts/nHROFRQuyuY) |
 | short | youtube | en | 13 | 0 | 0 | [Chat With AI Before You Argue? The Debate Got Better](https://youtube.com/shorts/8hR_5Y3olQk) |
 | short | instagram | en | 13 | 0 | 1 | [Talking Someone Out of a Conspiracy: Facts or Feelings?](https://www.instagram.com/reel/DfiR7grmTOB/) |
@@ -471,9 +476,6 @@ Zhang 等人（2021）用中國投資人社群的文章做文字分析。研究�
 | social | threads | zh | 13 | 0 | 0 | [同一個首爾學區裡，附近500公尺有50家考試補習班的公寓社區，比只有6家（中位數）的社區，售價約高11.8%。
 
 我們昨天介紹的研究（arXiv, 2026）分](https://www.threads.com/@human__behavior__decode/post/DfekEaOHECS) |
-| stock | threads | zh | 13 | 0 | 1 | [🏭 產業前沿｜一次「讀入資料」要花多少電？
-
-量子演算法常假設，把傳統資料讀進量子電腦幾乎免費。這篇論文改把它當成硬體耗能來算：以超導量子處理器上、12個位址量](https://www.threads.com/@human__behavior__decode/post/DfmZUUPoJBB) |
 | stock | threads | zh | 13 | 0 | 1 | [📈 盤前心理學｜62.5%——這是近千人看無聲短影片，猜「AI 生成還是真人拍攝」的平均正確率。
 
 這項線上實驗收了 973 位美國成人的資料（2025 年 1](https://www.threads.com/@human__behavior__decode/post/Df9BOy8kWJW) |
@@ -482,11 +484,11 @@ Zhang 等人（2021）用中國投資人社群的文章做文字分析。研究�
 | social | threads | zh | 12 | 0 | 0 | [69.8% 和 61.6%。
 
 這是福斯新聞（Fox News）的片段中，「強化共和黨觀點」和「對民主黨帶負面情緒」各自的比例。MSNBC剛好倒過來：對共和黨帶](https://www.threads.com/@human__behavior__decode/post/Df9mwDdmxJR) |
-| short | threads | en | 11 | 0 | 1 | [Higher Speeding Fines: Would You Actually Slow Down?](https://www.threads.com/@human__behavior__decode/post/DfhMNxDBkxK) |
-| short | threads | en | 11 | 0 | 1 | [People Prefer AI Advice, But Donations Didn't Change](https://www.threads.com/@human__behavior__decode/post/Df1yURHT8oZ) |
-| stock | threads | zh | 11 | 0 | 1 | [🌙 盤後研究室｜基金都在加碼的股票，後面表現會比較好嗎？
+| stock | threads | zh | 12 | 0 | 1 | [🌙 盤後研究室｜基金都在加碼的股票，後面表現會比較好嗎？
 
 研究用美國共同基金 1980–2007 年的季度持股資料發現：在大多數季度（100 季），持有基金數](https://www.threads.com/@human__behavior__decode/post/DgTIoamGAsq) |
+| short | threads | en | 11 | 0 | 1 | [Higher Speeding Fines: Would You Actually Slow Down?](https://www.threads.com/@human__behavior__decode/post/DfhMNxDBkxK) |
+| short | threads | en | 11 | 0 | 1 | [People Prefer AI Advice, But Donations Didn't Change](https://www.threads.com/@human__behavior__decode/post/Df1yURHT8oZ) |
 | short | threads | en | 10 | 1 | 1 | [Caught Using Slave Labor: Do Ranches Really Stop?](https://www.threads.com/@human__behavior__decode/post/De9Mny4jig5) |
 | short | threads | zh | 10 | 0 | 1 | [Can a Time-Ordered Feed Break Echo Chambers?](https://www.threads.com/@human__behavior__decode/post/DfPKUC_AvcU) |
 | short | youtube | en | 10 | 0 | 0 | [Could a Heat Wave Change Your Vote?](https://youtube.com/shorts/dSoqOfinKmw) |
@@ -501,10 +503,14 @@ Zhang 等人（2021）用中國投資人社群的文章做文字分析。研究�
 
 有研究從三個角度檢查：誰持有這類股票、股價、以](https://www.threads.com/@human__behavior__decode/post/DgLjwtGFu-U) |
 | short | threads | en | 9 | 0 | 1 | [Ask AI Who to Vote For? Helpful, but Biased](https://www.threads.com/@human__behavior__decode/post/Df670mnqInU) |
+| stock | threads | zh | 9 | 0 | 1 | [🌙 盤後研究室｜同樣押注2024年美國大選，大額和小額的錢包，在選舉之外的下注習慣會一樣嗎？
+
+一項研究分析某預測市場平台約11.4億筆交易。研究者把2024年](https://www.threads.com/@human__behavior__decode/post/DgZAO9MANdO) |
 | short | instagram | en | 8 | 1 | 1 | [When Politicians Lean on the Fed, Do Markets Listen?](https://www.instagram.com/reel/DfE3H1dDZhs/) |
 | short | instagram | en | 8 | 1 | 1 | [Strangers Bet on Your Goals, a Bit Too Hopefully](https://www.instagram.com/reel/DfHb30UEx6g/) |
 | short | threads | en | 8 | 0 | 1 | [Does Seeing the Other Side Make You More Moderate?](https://www.threads.com/@human__behavior__decode/post/DfmWJQdy-Aa) |
 | short | threads | en | 8 | 0 | 1 | [ChatGPT-Style Words Rose Unevenly Across Q&A Sites](https://www.threads.com/@human__behavior__decode/post/DfuD2B0IOzG) |
+| short | threads | en | 8 | 0 | 1 | [Why AI-Related Freelance Jobs Come With Bigger Budgets](https://www.threads.com/@human__behavior__decode/post/DfwotprIGCB) |
 | social | threads | en | 8 | 0 | 0 | [In the news: Apple is adding an AI chatbot to Pages, Keynote, and Numbers.
 
 A st](https://www.threads.com/@human__behavior__decode/post/DfB1KvJFpvO) |
@@ -522,7 +528,6 @@ Bogan（2008）用家戶的追蹤資料，](https://www.threads.com/@human__beha
 | short | threads | en | 7 | 0 | 1 | [When Politicians Lean on the Fed, Do Markets Listen?](https://www.threads.com/@human__behavior__decode/post/DfE3OQtio9x) |
 | short | youtube | en | 7 | 0 | 0 | [Asking AI Before a Doctor Visit: Does It Help?](https://youtube.com/shorts/QyuzKp_UWgQ) |
 | short | youtube | en | 7 | 0 | 0 | [Near Cram Schools: Paying for Now or Betting on Later?](https://youtube.com/shorts/jUkMRmeQZaQ) |
-| short | threads | en | 7 | 0 | 1 | [Why AI-Related Freelance Jobs Come With Bigger Budgets](https://www.threads.com/@human__behavior__decode/post/DfwotprIGCB) |
 | short | youtube | en | 7 | 0 | 1 | [Ask AI Who to Vote For? Helpful, but Biased](https://youtube.com/shorts/FJ8h6qcuHi4) |
 | short | threads | zh | 7 | 0 | 1 | [Fox Attacks Most, Yet Praises Its Own Even More](https://www.threads.com/@human__behavior__decode/post/Df9gWCwsxvy) |
 | short | threads | zh | 7 | 0 | 1 | [Same Kinds of Celebrities, Different Names Worldwide](https://www.threads.com/@human__behavior__decode/post/DgFOw5XT2DR) |
@@ -537,10 +542,14 @@ Bogan（2008）用家戶的追蹤資料，](https://www.threads.com/@human__beha
 | short | threads | zh | 6 | 0 | 1 | [Could a Heat Wave Change Your Vote?](https://www.threads.com/@human__behavior__decode/post/DfZdTDgqW8s) |
 | short | threads | zh | 6 | 0 | 1 | [Same Groceries, Different Combos: A Health Clue](https://www.threads.com/@human__behavior__decode/post/Df4W1NdsiWH) |
 | short | threads | zh | 6 | 0 | 1 | [Likes, Rank or Politics: What Makes You Click the News?](https://www.threads.com/@human__behavior__decode/post/DgAFIDchhxg) |
+| short | threads | zh | 6 | 0 | 1 | [Eight Weeks of Secret AI Persuasion Barely Moved Voters](https://www.threads.com/@human__behavior__decode/post/DgXQVwcK_ar) |
 | social | threads | en | 6 | 0 | 0 | [Adam Mosseri says negativity around AI is 'going to get worse.' One common fear:](https://www.threads.com/@human__behavior__decode/post/DfExv4EICQ4) |
 | social | threads | zh | 6 | 0 | 0 | [先跟AI聊過再決定要捐多少錢，你會捐得不一樣嗎？
 
 我們今天介紹的研究（arXiv, 2026，預印本）透過Prolific找線上受試者。決策者參加一個97英鎊](https://www.threads.com/@human__behavior__decode/post/Df16LI4kQoF) |
+| stock | threads | zh | 6 | 0 | 1 | [🌙 盤後研究室｜基金的 alpha 是正的，是不是就代表每個人都會想買？
+
+Ferson 與 Lin 的研究指出，文獻上並沒有確立「傳統方法算出的正 alpha](https://www.threads.com/@human__behavior__decode/post/DgVwAtxGLiM) |
 | short | threads | en | 5 | 1 | 1 | [AI Wrote the Petitions. Did They Win More?](https://www.threads.com/@human__behavior__decode/post/De5nxS2DZN6) |
 | short | instagram | en | 5 | 1 | 1 | [AI at Work Didn't Isolate People. It Rewired Their Teams](https://www.instagram.com/reel/DfCStp0EasQ/) |
 | short | instagram | zh | 5 | 1 | 1 | [Strangers Bet on Your Goals, a Bit Too Hopefully](https://www.instagram.com/reel/DfHbmtGDgCS/) |
@@ -550,6 +559,7 @@ Bogan（2008）用家戶的追蹤資料，](https://www.threads.com/@human__beha
 | short | threads | en | 5 | 0 | 1 | [Same Kinds of Celebrities, Different Names Worldwide](https://www.threads.com/@human__behavior__decode/post/DgFO8gJBJ1K) |
 | short | threads | zh | 5 | 0 | 1 | [50,000 Proverbs Analyzed: Advice Leans Careful, Honest](https://www.threads.com/@human__behavior__decode/post/DgPh7bhOMGX) |
 | short | threads | zh | 5 | 0 | 1 | [Seen as AI, You Get a Smaller Share](https://www.threads.com/@human__behavior__decode/post/DgSGvDeTqYy) |
+| short | instagram | zh | 5 | 0 | 1 | [In Seven Countries, Climate Ranked Last of Five Issues](https://www.instagram.com/reel/DgZ0_gjSZw2/) |
 | social | threads | zh | 5 | 0 | 0 | [ChatGPT 要進到 iMessage 和 RCS 了。聊天機器人離我們越來越近，那它對「學會」有幫助嗎？
 
 我們英文 podcast 介紹過一篇研究（arX](https://www.threads.com/@human__behavior__decode/post/DfExt8eoOGz) |
@@ -561,9 +571,6 @@ Bogan（2008）用家戶的追蹤資料，](https://www.threads.com/@human__beha
 1️⃣ 討論前先跟AI聊7分鐘（arXiv）：立場不同的小組，討論品質提升最明顯（d=0.38）。
 
 2️⃣ 動態照時間排](https://www.threads.com/@human__behavior__decode/post/Dfb-emYFd69) |
-| stock | threads | zh | 5 | 0 | 1 | [🌙 盤後研究室｜基金的 alpha 是正的，是不是就代表每個人都會想買？
-
-Ferson 與 Lin 的研究指出，文獻上並沒有確立「傳統方法算出的正 alpha](https://www.threads.com/@human__behavior__decode/post/DgVwAtxGLiM) |
 | short | youtube | pt | 4 | 0 | 0 | [Caught Using Slave Labor: Do Ranches Really Stop?](https://youtube.com/shorts/4kqijXYKbUc) |
 | short | threads | en | 4 | 0 | 1 | [Talking Someone Out of a Conspiracy: Facts or Feelings?](https://www.threads.com/@human__behavior__decode/post/DfiSCu5gAQu) |
 | short | youtube | en | 4 | 0 | 1 | [Likes, Rank or Politics: What Makes You Click the News?](https://youtube.com/shorts/c4ddkzDxMvc) |
@@ -572,6 +579,7 @@ Ferson 與 Lin 的研究指出，文獻上並沒有確立「傳統方法算出�
 | short | youtube | en | 4 | 0 | 1 | [Where Workers Overlap, Firms Trade More](https://youtube.com/shorts/AZZZvqqKcvQ) |
 | short | threads | en | 4 | 0 | 1 | [Where Workers Overlap, Firms Trade More](https://www.threads.com/@human__behavior__decode/post/DgHzs6FqPpX) |
 | short | threads | en | 4 | 0 | 1 | [Opposite Bets, Similar Big Bettors](https://www.threads.com/@human__behavior__decode/post/DgKYjn4hKAy) |
+| short | threads | zh | 4 | 0 | 1 | [In Seven Countries, Climate Ranked Last of Five Issues](https://www.threads.com/@human__behavior__decode/post/DgZ1G9Tq2MR) |
 | podcast | youtube | en | 4 | 1 | 0 | [AI Helped With Homework. Did It Help on the Exam?](https://www.youtube.com/watch?v=5z3lpCLmj6M) |
 | social | instagram | zh | 4 | 1 | 0 | [你最喜歡的那張圖，你確定是人畫的嗎？
 
@@ -630,6 +638,7 @@ Change.o](https://www.instagram.com/p/DfB1Nj-luRP/) |
 | short | youtube | zh | 0 | 0 | 1 | [It's Packed. Why Do You Still Take That Train?](https://youtube.com/shorts/FzQa6ofOyII) |
 | short | youtube | zh | 0 | 0 | 1 | [ChatGPT-Style Words Rose Unevenly Across Q&A Sites](https://youtube.com/shorts/hdFiqU1_80M) |
 | short | threads | en | 0 | 0 | 1 | [Fox Attacks Most, Yet Praises Its Own Even More](https://www.threads.com/@human__behavior__decode/post/Df9gh2QuamJ) |
+| short | youtube | zh | 0 | 0 | 1 | [In Seven Countries, Climate Ranked Last of Five Issues](https://youtube.com/shorts/u38JL2Esn20) |
 | social | threads | zh | 0 | 0 | 0 | [政治人物公開喊話要降息，市場真的會聽嗎？
 
 我們介紹過的一篇研究（arXiv, 2026）蒐集了1988到2025年約11,500篇路透社報導。研究者讓三個開源](https://www.threads.com/@human__behavior__decode/post/DfHXtIcEYrZ) |

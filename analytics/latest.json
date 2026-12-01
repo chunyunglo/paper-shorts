@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-11-30T10:27:27+00:00",
+ "collected_at": "2026-12-01T17:59:21+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 5,
-   "viewCount": 3294,
-   "videoCount": 70
+   "viewCount": 3371,
+   "videoCount": 72
   }
  },
  "notes": [],
@@ -616,7 +616,7 @@
    "paper": "The Effects of Generative AI on Collaboration and Social Networks Among Knowledge Workers",
    "created": "2026-10-28T06:13:33+00:00",
    "metrics": {
-    "views": 34,
+    "views": 35,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -2921,7 +2921,7 @@
    "paper": "The Rebundling of Freelance Work in the AI Age",
    "created": "2026-11-15T06:13:01+00:00",
    "metrics": {
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -3997,15 +3997,15 @@
    "paper": "Physical co-presence of workers is linked with the evolution of interfirm networks",
    "created": "2026-11-24T06:13:13+00:00",
    "metrics": {
-    "views": 42,
+    "views": 40,
     "likes": 0,
     "comments": 2,
     "duration": "PT47S",
     "privacy": "public",
     "published": "2026-11-24T11:03:50Z",
     "estimatedMinutesWatched": 4,
-    "averageViewDuration": 22,
-    "averageViewPercentage": 48.21,
+    "averageViewDuration": 23,
+    "averageViewPercentage": 49.94,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4327,15 +4327,15 @@
    "paper": "Proverbs As A Window On Collective Prescriptions",
    "created": "2026-11-27T06:10:15+00:00",
    "metrics": {
-    "views": 24,
+    "views": 32,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M19S",
     "privacy": "public",
     "published": "2026-11-27T11:03:45Z",
     "estimatedMinutesWatched": 16,
-    "averageViewDuration": 198,
-    "averageViewPercentage": 250.96000000000004,
+    "averageViewDuration": 166,
+    "averageViewPercentage": 210.71,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4393,12 +4393,17 @@
    "paper": "The cost of being seen as AI in group bargaining",
    "created": "2026-11-28T06:08:32+00:00",
    "metrics": {
-    "views": 128,
-    "likes": 1,
+    "views": 56,
+    "likes": 0,
     "comments": 1,
     "duration": "PT1M10S",
     "privacy": "public",
-    "published": "2026-11-28T11:03:38Z"
+    "published": "2026-11-28T11:03:38Z",
+    "estimatedMinutesWatched": 11,
+    "averageViewDuration": 23,
+    "averageViewPercentage": 33.57,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4454,7 +4459,7 @@
    "paper": "Grokipedia stretches the US political spectrum",
    "created": "2026-11-29T06:09:23+00:00",
    "metrics": {
-    "views": 16,
+    "views": 24,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M19S",
@@ -4474,13 +4479,13 @@
    "paper": "Grokipedia stretches the US political spectrum",
    "created": "2026-11-29T06:09:23+00:00",
    "metrics": {
-    "views": 1292,
-    "reach": 1147,
+    "views": 1333,
+    "reach": 1178,
     "likes": 24,
     "comments": 1,
-    "saved": 1,
+    "saved": 2,
     "shares": 3,
-    "total_interactions": 31
+    "total_interactions": 32
    }
   },
   {
@@ -4496,6 +4501,128 @@
    "created": "2026-11-29T06:09:23+00:00",
    "metrics": {
     "views": 2,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261130-eight-weeks-of-stealth-ai-persuasion-has",
+   "title": "Eight Weeks of Secret AI Persuasion Barely Moved Voters",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "youtube",
+   "id": "aqsEcXcDOsU",
+   "url": "https://youtube.com/shorts/aqsEcXcDOsU",
+   "paper": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
+   "created": "2026-11-30T06:40:24+00:00",
+   "metrics": {
+    "views": 35,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT1M18S",
+    "privacy": "public",
+    "published": "2026-11-30T11:04:03Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261130-eight-weeks-of-stealth-ai-persuasion-has",
+   "title": "Eight Weeks of Secret AI Persuasion Barely Moved Voters",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "instagram",
+   "id": "18172929469473276",
+   "url": "https://www.instagram.com/reel/DgXQOYigskn/",
+   "paper": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
+   "created": "2026-11-30T06:40:24+00:00",
+   "metrics": {
+    "views": 156,
+    "reach": 143,
+    "likes": 1,
+    "comments": 1,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 3
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261130-eight-weeks-of-stealth-ai-persuasion-has",
+   "title": "Eight Weeks of Secret AI Persuasion Barely Moved Voters",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "threads",
+   "id": "18223172020353254",
+   "url": "https://www.threads.com/@human__behavior__decode/post/DgXQVwcK_ar",
+   "paper": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
+   "created": "2026-11-30T06:40:24+00:00",
+   "metrics": {
+    "views": 6,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261201-climate-change-in-the-european-political",
+   "title": "In Seven Countries, Climate Ranked Last of Five Issues",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "youtube",
+   "id": "u38JL2Esn20",
+   "url": "https://youtube.com/shorts/u38JL2Esn20",
+   "paper": "Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement",
+   "created": "2026-12-01T06:13:18+00:00",
+   "metrics": {
+    "views": 0,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT1M15S",
+    "privacy": "public",
+    "published": "2026-12-01T11:03:53Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261201-climate-change-in-the-european-political",
+   "title": "In Seven Countries, Climate Ranked Last of Five Issues",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "instagram",
+   "id": "18237887788322197",
+   "url": "https://www.instagram.com/reel/DgZ0_gjSZw2/",
+   "paper": "Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement",
+   "created": "2026-12-01T06:13:18+00:00",
+   "metrics": {
+    "views": 5,
+    "reach": 4,
+    "likes": 0,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261201-climate-change-in-the-european-political",
+   "title": "In Seven Countries, Climate Ranked Last of Five Issues",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "threads",
+   "id": "17932570164430915",
+   "url": "https://www.threads.com/@human__behavior__decode/post/DgZ1G9Tq2MR",
+   "paper": "Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement",
+   "created": "2026-12-01T06:13:18+00:00",
+   "metrics": {
+    "views": 4,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5283,7 +5410,7 @@
    "paper": "The energetic cost of loading classical data in quantum computers",
    "created": "2026-11-11T11:40:33+00:00",
    "metrics": {
-    "views": 13,
+    "views": 17,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5340,7 +5467,7 @@
    "paper": "SkipLane: Write-Once, Conflict-Free Accumulation for Zero-Skipping CNN Engines on FPGAs",
    "created": "2026-11-12T12:07:45+00:00",
    "metrics": {
-    "views": 28,
+    "views": 29,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5568,7 +5695,7 @@
    "paper": "Fine-tuned atomistic foundation model for accurate sodium-carbon chemistry in Na-ion batteries",
    "created": "2026-11-16T12:23:52+00:00",
    "metrics": {
-    "views": 25,
+    "views": 26,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5625,7 +5752,7 @@
    "paper": "Multilevel AlScN Ferroelectric Diode Crossbar Arrays with Sub-200 nm Cells for Selector-Free Nonvolatile Memory",
    "created": "2026-11-17T12:43:59+00:00",
    "metrics": {
-    "views": 21,
+    "views": 22,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5853,7 +5980,7 @@
    "paper": "From power to spectrum: an off-the-shelf photodiode turned into a spectrometer by its bias alone",
    "created": "2026-11-21T12:01:22+00:00",
    "metrics": {
-    "views": 24,
+    "views": 26,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5910,7 +6037,7 @@
    "paper": "Scaling classical hardware for accurate real-time quantum error correction",
    "created": "2026-11-22T12:15:17+00:00",
    "metrics": {
-    "views": 22,
+    "views": 23,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5986,7 +6113,7 @@
    "paper": "The Effects of Reporting Complexity on Small and Large Investor Trading",
    "created": "2026-11-24T00:29:09+00:00",
    "metrics": {
-    "views": 14,
+    "views": 16,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6119,7 +6246,7 @@
    "paper": "Investor Sentiment, Disagreement, and the Breadth–Return Relationship",
    "created": "2026-11-28T20:40:34+00:00",
    "metrics": {
-    "views": 11,
+    "views": 12,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6138,7 +6265,26 @@
    "paper": "Alpha and Performance Measurement: The Effects of Investor Disagreement and Heterogeneity",
    "created": "2026-11-29T21:03:08+00:00",
    "metrics": {
-    "views": 5,
+    "views": 6,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "stock",
+   "episode": "stock-47",
+   "title": "🌙 盤後研究室｜同樣押注2024年美國大選，大額和小額的錢包，在選舉之外的下注習慣會一樣嗎？\n\n一項研究分析某預測市場平台約11.4億筆交易。研究者把2024年",
+   "lang": "zh",
+   "platform": "threads",
+   "id": "17955274113357449",
+   "url": "https://www.threads.com/@human__behavior__decode/post/DgZAO9MANdO",
+   "paper": "Political Orientation and Participation in Prediction Markets: Large Stakes Converge, Small Stakes Diverge",
+   "created": "2026-12-01T03:22:37+00:00",
+   "metrics": {
+    "views": 9,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
