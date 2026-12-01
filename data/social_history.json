@@ -534,5 +534,19 @@
     "why": "This Tokyo co-presence paper is today's new episode with no Chinese Threads follow-up yet, so it takes the daily zh design-and-finding slot the channel notes keep as default, with a question-led opener because yesterday's post led with numbers; no headline links to it responsibly, Instagram free posts stay paused per the notes, and a second post would be filler.",
     "id": "17971947288193147",
     "url": "https://www.threads.com/@human__behavior__decode/post/DgIIR9uEUDP"
+  },
+  {
+    "posted": "2026-12-01T21:46:10+00:00",
+    "platform": "threads",
+    "lang": "zh",
+    "kind": "follow_up",
+    "episodes": [
+      "20261201-climate-change-in-the-european-political"
+    ],
+    "text": "11.7%。\n\n在歐洲七國政黨的Facebook貼文裡，談到氣候與環境的只有這麼多。在研究比較的五個議題中，它排最後。\n\n我們今天介紹的研究（arXiv, 2026）蒐集了2024年歐洲議會選舉前約八個月，奧地利、丹麥、法國、德國、義大利、西班牙、瑞典64個政黨的27,650則貼文。研究者用一個小型AI模型，判斷每則有文字的貼文談了哪些議題：氣候、經濟、移民、公民權利、安全國防。一則貼文可以同時有好幾個議題。\n\n發現：\n・新聞媒體的貼文裡，氣候也排最後\n・中間偏左政黨有22%的貼文談氣候，中間偏右只有5.3%\n・在氣候的各個子題上，政黨發文的重點和讀者互動的熱度，差距大多有限\n\n限制：研究只看Facebook、七個國家、選前約八個月。互動數只代表Facebook使用者的反應，不等於民意。議題分類靠AI，只是近似。研究也沒有解釋為什麼會這樣。\n\n論文：https://arxiv.org/abs/2611.37596",
+    "news": null,
+    "why": "這是今天的新集數，頻道筆記建議每支新短片搭一則中文 Threads follow-up，這次用數字開頭來輪流；Instagram 圖文因平均只有約 2 次觀看而維持暫停；今天唯一相關的西班牙選舉頭條屬於黨派議題，不適合當新聞鉤。",
+    "id": "18581771830076903",
+    "url": "https://www.threads.com/@human__behavior__decode/post/Dga-jkHHb3z"
   }
 ]

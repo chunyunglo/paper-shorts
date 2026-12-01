@@ -7,6 +7,10 @@ Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the we
 
 ## 2026-12-01
 
+- **自由發文 Free post** · threads/zh · follow_up · [link](https://www.threads.com/@human__behavior__decode/post/Dga-jkHHb3z)
+  - 內容 Text: 11.7%。 在歐洲七國政黨的Facebook貼文裡，談到氣候與環境的只有這麼多。在研究比較的五個議題中，它排最後。 我們今天介紹的研究（arXiv, 2026）蒐集了2024年歐洲議會選舉前約八個月，奧地利、丹麥、法國、德國、義大利、西班…
+  - 為什麼 Why: 這是今天的新集數，頻道筆記建議每支新短片搭一則中文 Threads follow-up，這次用數字開頭來輪流；Instagram 圖文因平均只有約 2 次觀看而維持暫停；今天唯一相關的西班牙選舉頭條屬於黨派議題，不適合當新聞鉤。
+  - 根據的集數 Based on: 20261201-climate-change-in-the-european-political
 - **短影音 Short** · [七國政黨貼文，氣候在五大議題墊底 / In Seven Countries, Climate Ranked Last of Five Issues](https://youtube.com/shorts/u38JL2Esn20)
   - 論文 Paper: [Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement](https://arxiv.org/abs/2611.37596) (arXiv cs.SI)
   - 為什麼 Why: A large-scale analysis of 27,650 Facebook posts from 64 parties across seven countries compares what politicians talk about with what audiences engage with on climate change, which is a clear, visual comparison of two behaviors. Signals: Notes favor concrete findings with a clear comparison, and recent episodes already covered AI persuasion, prediction markets and search trends, so this avoids repeating them.
