@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-01T17:59:21+00:00",
+ "collected_at": "2026-12-02T23:15:56+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 5,
-   "viewCount": 3371,
-   "videoCount": 72
+   "viewCount": 3381,
+   "videoCount": 73
   }
  },
  "notes": [],
@@ -1078,7 +1078,7 @@
    "paper": "Beauty Is Human: When People Love AI-Generated Art, They Think a Human Made It",
    "created": "2026-10-31T06:12:44+00:00",
    "metrics": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -1936,7 +1936,7 @@
    "paper": "Priced In or Bet On? Cram-School Lessons, Jeonse Leases, and Expected Appreciation in Seoul",
    "created": "2026-11-07T06:12:21+00:00",
    "metrics": {
-    "views": 22,
+    "views": 23,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -2768,7 +2768,7 @@
    "paper": "Where Language-Model Vocabulary Rose on Stack Exchange",
    "created": "2026-11-14T06:10:08+00:00",
    "metrics": {
-    "views": 116,
+    "views": 117,
     "reach": 96,
     "likes": 0,
     "comments": 1,
@@ -3997,15 +3997,15 @@
    "paper": "Physical co-presence of workers is linked with the evolution of interfirm networks",
    "created": "2026-11-24T06:13:13+00:00",
    "metrics": {
-    "views": 40,
+    "views": 39,
     "likes": 0,
     "comments": 2,
     "duration": "PT47S",
     "privacy": "public",
     "published": "2026-11-24T11:03:50Z",
     "estimatedMinutesWatched": 4,
-    "averageViewDuration": 23,
-    "averageViewPercentage": 49.94,
+    "averageViewDuration": 25,
+    "averageViewPercentage": 54.79999999999999,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4307,7 +4307,7 @@
    "paper": "Before They Were Cool: Do Early Fans Abandon Artists Who Suddenly Become Popular? Evidence from Online Music Listening",
    "created": "2026-11-26T06:07:57+00:00",
    "metrics": {
-    "views": 2,
+    "views": 3,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -4327,15 +4327,15 @@
    "paper": "Proverbs As A Window On Collective Prescriptions",
    "created": "2026-11-27T06:10:15+00:00",
    "metrics": {
-    "views": 32,
+    "views": 28,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M19S",
     "privacy": "public",
     "published": "2026-11-27T11:03:45Z",
-    "estimatedMinutesWatched": 16,
-    "averageViewDuration": 166,
-    "averageViewPercentage": 210.71,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 19,
+    "averageViewPercentage": 24.6,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4393,15 +4393,15 @@
    "paper": "The cost of being seen as AI in group bargaining",
    "created": "2026-11-28T06:08:32+00:00",
    "metrics": {
-    "views": 56,
-    "likes": 0,
+    "views": 132,
+    "likes": 1,
     "comments": 1,
     "duration": "PT1M10S",
     "privacy": "public",
     "published": "2026-11-28T11:03:38Z",
-    "estimatedMinutesWatched": 11,
-    "averageViewDuration": 23,
-    "averageViewPercentage": 33.57,
+    "estimatedMinutesWatched": 26,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 32.18,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4439,7 +4439,7 @@
    "paper": "The cost of being seen as AI in group bargaining",
    "created": "2026-11-28T06:08:32+00:00",
    "metrics": {
-    "views": 5,
+    "views": 6,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -4459,12 +4459,17 @@
    "paper": "Grokipedia stretches the US political spectrum",
    "created": "2026-11-29T06:09:23+00:00",
    "metrics": {
-    "views": 24,
+    "views": 23,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M19S",
     "privacy": "public",
-    "published": "2026-11-29T11:04:12Z"
+    "published": "2026-11-29T11:04:12Z",
+    "estimatedMinutesWatched": 14,
+    "averageViewDuration": 119,
+    "averageViewPercentage": 150.9,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4520,12 +4525,17 @@
    "paper": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
    "created": "2026-11-30T06:40:24+00:00",
    "metrics": {
-    "views": 35,
+    "views": 34,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M18S",
     "privacy": "public",
-    "published": "2026-11-30T11:04:03Z"
+    "published": "2026-11-30T11:04:03Z",
+    "estimatedMinutesWatched": 8,
+    "averageViewDuration": 29,
+    "averageViewPercentage": 37.77,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4581,7 +4591,7 @@
    "paper": "Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement",
    "created": "2026-12-01T06:13:18+00:00",
    "metrics": {
-    "views": 0,
+    "views": 5,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M15S",
@@ -4601,13 +4611,13 @@
    "paper": "Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement",
    "created": "2026-12-01T06:13:18+00:00",
    "metrics": {
-    "views": 5,
-    "reach": 4,
-    "likes": 0,
+    "views": 42,
+    "reach": 40,
+    "likes": 1,
     "comments": 1,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 1
+    "total_interactions": 2
    }
   },
   {
@@ -4623,6 +4633,67 @@
    "created": "2026-12-01T06:13:18+00:00",
    "metrics": {
     "views": 4,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261202-language-use-on-twitter-reveals-a-thresh",
+   "title": "Walkable Streets, Happier Tweets: A Threshold",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "youtube",
+   "id": "UddHuDXQ6LQ",
+   "url": "https://youtube.com/shorts/UddHuDXQ6LQ",
+   "paper": "Language use on Twitter reveals a threshold in urban walkability above which sentiment rises",
+   "created": "2026-12-02T06:30:40+00:00",
+   "metrics": {
+    "views": 14,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT1M13S",
+    "privacy": "public",
+    "published": "2026-12-02T11:04:00Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261202-language-use-on-twitter-reveals-a-thresh",
+   "title": "Walkable Streets, Happier Tweets: A Threshold",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "instagram",
+   "id": "18338845573263226",
+   "url": "https://www.instagram.com/reel/DgcZ6eRMYsY/",
+   "paper": "Language use on Twitter reveals a threshold in urban walkability above which sentiment rises",
+   "created": "2026-12-02T06:30:40+00:00",
+   "metrics": {
+    "views": 13,
+    "reach": 12,
+    "likes": 0,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261202-language-use-on-twitter-reveals-a-thresh",
+   "title": "Walkable Streets, Happier Tweets: A Threshold",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "threads",
+   "id": "18021476591985335",
+   "url": "https://www.threads.com/@human__behavior__decode/post/DgcaBGwB5Zt",
+   "paper": "Language use on Twitter reveals a threshold in urban walkability above which sentiment rises",
+   "created": "2026-12-02T06:30:40+00:00",
+   "metrics": {
+    "views": 5,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -4992,7 +5063,7 @@
    "paper": "20261105-you-know-what-you-will-like-people-predi",
    "created": "2026-11-05T11:22:23+00:00",
    "metrics": {
-    "views": 30,
+    "views": 31,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -5381,6 +5452,25 @@
    }
   },
   {
+   "kind": "social",
+   "episode": "social-38",
+   "title": "11.7%。\n\n在歐洲七國政黨的Facebook貼文裡，談到氣候與環境的只有這麼多。在研究比較的五個議題中，它排最後。\n\n我們今天介紹的研究（arXiv, 20",
+   "lang": "zh",
+   "platform": "threads",
+   "id": "18581771830076903",
+   "url": "https://www.threads.com/@human__behavior__decode/post/Dga-jkHHb3z",
+   "paper": "20261201-climate-change-in-the-european-political",
+   "created": "2026-12-01T21:46:10+00:00",
+   "metrics": {
+    "views": 11,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
    "kind": "stock",
    "episode": "stock-0",
    "title": "📈 盤前心理學｜帳上一檔股票小賺，另一檔還套著。今天只能賣一檔，你的手會先伸向哪一檔？\n\n有篇研究用台灣的真實交易紀錄看了這件事。研究者分析台灣證交所截至199",
@@ -5638,7 +5728,7 @@
    "paper": "LazyWeights: Decode-on-Demand Edge LLMs",
    "created": "2026-11-15T11:44:21+00:00",
    "metrics": {
-    "views": 14,
+    "views": 15,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5866,7 +5956,7 @@
    "paper": "Quantifying the hosting capacity value of workload flexibility for AI data centers: A two-stage electricity-computation co-optimization framework",
    "created": "2026-11-19T12:26:47+00:00",
    "metrics": {
-    "views": 33,
+    "views": 34,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6037,7 +6127,7 @@
    "paper": "Scaling classical hardware for accurate real-time quantum error correction",
    "created": "2026-11-22T12:15:17+00:00",
    "metrics": {
-    "views": 23,
+    "views": 24,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6094,7 +6184,7 @@
    "paper": "FOREST: Coordinating Tree-based HBF, RRAM, and HBM for Efficient Speculative LLM Inference",
    "created": "2026-11-23T13:58:10+00:00",
    "metrics": {
-    "views": 34,
+    "views": 35,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6285,6 +6375,25 @@
    "created": "2026-12-01T03:22:37+00:00",
    "metrics": {
     "views": 9,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "stock",
+   "episode": "stock-48",
+   "title": "📈 盤前心理學｜「天氣好，股市也會跟著好嗎？」這個說法聽起來像都市傳說，但有人真的拿資料檢驗過。\n\n這篇發表於《The Journal of Finance》（",
+   "lang": "zh",
+   "platform": "threads",
+   "id": "17908218885670458",
+   "url": "https://www.threads.com/@human__behavior__decode/post/DgddYXyiYVK",
+   "paper": "Good Day Sunshine: Stock Returns and the Weather",
+   "created": "2026-12-02T20:54:16+00:00",
+   "metrics": {
+    "views": 18,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
