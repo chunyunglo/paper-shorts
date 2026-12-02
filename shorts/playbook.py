@@ -71,8 +71,10 @@ class Playbook(BaseModel):
         "follow", description="follow = takeaway, then a short line inviting viewers to follow; loop = the "
         "last line leads straight back into the first line so a replay feels seamless, no follow line")
     # ---- shorts: which papers
+    # "major" from 2026-12-02: growth experiment (topics close to a Taiwanese viewer's own life);
+    # judge on 12-16 against the 14 episodes before, by YouTube views and average view percentage
     everyday_relevance: Literal["tiebreaker", "major"] = Field(
-        "tiebreaker", description="How much the paper picker weighs 'a Taiwanese viewer feels this is about "
+        "major", description="How much the paper picker weighs 'a Taiwanese viewer feels this is about "
         "their own daily life': only between papers of similar quality, or as the main criterion after quality")
     favor_topics: list[str] = Field(
         default_factory=list, description="0-5 short topic areas to prefer when quality is similar")
