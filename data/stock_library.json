@@ -400,5 +400,35 @@
     "abstract": "Cryptocurrencies have received growing attention from individuals, the media, and regulators. However, little is known about the investors whom these financial instruments attract. Using administrative data, we describe the investment behavior of individuals who invest in cryptocurrencies with structured retail products. We find that cryptocurrency investors are active traders who are prone to investment biases and hold risky portfolios. Cryptocurrency investors are more likely to invest in stocks with high media sentiment and more likely to employ heuristics from technical analysis. In line with attention effects and anticipatory utility, we find that the average cryptocurrency investor substantially increases account logins and trading activity after his or her first cryptocurrency purchase. Furthermore, cryptocurrency investors tend to tilt their portfolios toward even more risky securities after cryptocurrency adoption. Our results document which investors are more likely to adopt new financial products and help inform regulators about investors’ vulnerability to cryptocurrency investments.",
     "added": "2026-11-24",
     "found_by": "Crossref: cryptocurrency retail investors behavior"
+  },
+  {
+    "id": "doi:10.1111/1540-6261.00556",
+    "title": "Good Day Sunshine: Stock Returns and the Weather",
+    "authors": [
+      "David Hirshleifer",
+      "Tyler Shumway"
+    ],
+    "venue": "The Journal of Finance",
+    "published": "2003",
+    "url": "https://doi.org/10.1111/1540-6261.00556",
+    "pdf_url": null,
+    "abstract": "Psychological evidence and casual intuition predict that sunny weather is associated with upbeat mood. This paper examines the relationship between morning sunshine in the city of a country's leading stock exchange and daily market index returns across 26 countries from 1982 to 1997. Sunshine is strongly significantly correlated with stock returns. After controlling for sunshine, rain and snow are unrelated to returns. Substantial use of weather‐based strategies was optimal for a trader with very low transactions costs. However, because these strategies involve frequent trades, fairly modest costs eliminate the gains. These findings are difficult to reconcile with fully rational price setting.",
+    "added": "2026-12-03",
+    "found_by": "Crossref: weather mood stock returns"
+  },
+  {
+    "id": "doi:10.1017/s0022109000003100",
+    "title": "Weather, Stock Returns, and the Impact of Localized Trading Behavior",
+    "authors": [
+      "Tim Loughran",
+      "Paul Schultz"
+    ],
+    "venue": "Journal of Financial and Quantitative Analysis",
+    "published": "2004",
+    "url": "https://doi.org/10.1017/s0022109000003100",
+    "pdf_url": null,
+    "abstract": "We document by several methods that trading in Nasdaq stocks is localized, but find little evidence that cloudy weather in the city in which a company is based affects its returns. The first evidence of localized trading is that the time zone of a company's headquarters affects intraday trading patterns in its stock. Second, firms in blizzard-struck cities see a dramatic trading volume drop compared to firms in other cities. Third, the Yom Kippur holiday dampens trading volume in companies located in cities with high Jewish populations. Despite the strong evidence of localized trading, cloudy conditions near the firm's headquarters do not provide profitable trading opportunities.",
+    "added": "2026-12-03",
+    "found_by": "Crossref: weather mood stock returns"
   }
 ]

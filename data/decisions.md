@@ -7,6 +7,11 @@ Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the we
 
 ## 2026-12-02
 
+- **股市篇 Stock series** · morning · myth_check · [link](https://www.threads.com/@human__behavior__decode/post/DgddYXyiYVK)
+  - 內容 Text: 📈 盤前心理學｜「天氣好，股市也會跟著好嗎？」這個說法聽起來像都市傳說，但有人真的拿資料檢驗過。 這篇發表於《The Journal of Finance》（2003）的研究，使用 1982 至 1997 年、26 個國家的資料，比對各國主…
+  - 論文 Paper: [Good Day Sunshine: Stock Returns and the Weather](https://doi.org/10.1111/1540-6261.00556) (The Journal of Finance)
+  - 為什麼 Why: 最近股市系列多是盤後與交易行為主題，天氣與情緒是新的角度，也是有數據可驗證的常見說法，適合早場的迷思檢查；這篇是新題，沒有近期重複。
+  - 花費 Claude cost: US$0.074
 - **短影音 Short** · [街區好走，推文比較開心？關鍵在門檻 / Walkable Streets, Happier Tweets: A Threshold](https://youtube.com/shorts/UddHuDXQ6LQ)
   - 論文 Paper: [Language use on Twitter reveals a threshold in urban walkability above which sentiment rises](https://arxiv.org/abs/2612.01045) (arXiv physics.soc-ph)
   - 為什麼 Why: It uses large-scale geotagged Twitter language as a measurement tool to find a walkability threshold above which sentiment rises, a concrete everyday finding that is easy to show in 3-4 visual steps. Signals: Notes favor concrete, everyday, non-AI findings with a clear comparison, and walking and city life are relatable for Taiwanese viewers; the recent episodes did not cover urban sentiment.

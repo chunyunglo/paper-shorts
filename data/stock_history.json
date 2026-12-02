@@ -1404,5 +1404,33 @@
     "cost_usd": 0.1968,
     "id": "17955274113357449",
     "url": "https://www.threads.com/@human__behavior__decode/post/DgZAO9MANdO"
+  },
+  {
+    "posted": "2026-12-02T20:54:16+00:00",
+    "platform": "threads",
+    "lang": "zh",
+    "slot": "morning",
+    "kind": "myth_check",
+    "text": "📈 盤前心理學｜「天氣好，股市也會跟著好嗎？」這個說法聽起來像都市傳說，但有人真的拿資料檢驗過。\n\n這篇發表於《The Journal of Finance》（2003）的研究，使用 1982 至 1997 年、26 個國家的資料，比對各國主要交易所所在城市的早晨日照，和當天的大盤指數報酬。研究發現，日照與股票報酬有高度顯著的相關；控制日照之後，下雨和下雪與報酬就沒有關聯。\n\n研究也試算了依天氣操作的策略：對交易成本極低的交易者，這類策略確實最適合；但因為交易很頻繁，只要成本稍微提高，獲利就消失了。作者認為，這些結果很難用完全理性的定價來解釋。\n\n這不代表晴天可以當作行動依據。摘要談的是 1982 至 1997 年的歷史資料與相關性，沒有說明今天的市場會怎麼走。☀️\n\n（研究分享，不是投資建議）",
+    "why": "最近股市系列多是盤後與交易行為主題，天氣與情緒是新的角度，也是有數據可驗證的常見說法，適合早場的迷思檢查；這篇是新題，沒有近期重複。",
+    "news": null,
+    "paper": {
+      "id": "doi:10.1111/1540-6261.00556",
+      "title": "Good Day Sunshine: Stock Returns and the Weather",
+      "abstract": "Psychological evidence and casual intuition predict that sunny weather is associated with upbeat mood. This paper examines the relationship between morning sunshine in the city of a country's leading stock exchange and daily market index returns across 26 countries from 1982 to 1997. Sunshine is strongly significantly correlated with stock returns. After controlling for sunshine, rain and snow are unrelated to returns. Substantial use of weather‐based strategies was optimal for a trader with very low transactions costs. However, because these strategies involve frequent trades, fairly modest costs eliminate the gains. These findings are difficult to reconcile with fully rational price setting.",
+      "authors": [
+        "David Hirshleifer",
+        "Tyler Shumway"
+      ],
+      "venue": "The Journal of Finance",
+      "url": "https://doi.org/10.1111/1540-6261.00556",
+      "pdf_url": null,
+      "doi": "10.1111/1540-6261.00556",
+      "published": "2003",
+      "source": "journal"
+    },
+    "cost_usd": 0.0737,
+    "id": "17908218885670458",
+    "url": "https://www.threads.com/@human__behavior__decode/post/DgddYXyiYVK"
   }
 ]
