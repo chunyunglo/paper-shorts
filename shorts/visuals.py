@@ -756,11 +756,13 @@ def v_counter(c: Canvas, sc, p, ctx):
             c.circle(cx, cy, 12 * back(a), fill=NAVY + (int(50 * a),))
     k = stage(p, 0.05, 0.55)
     a = stage(p, 0.0, 0.15)
+    unit = ""
     if sc.values:
         v = sc.values[0]
-        shown = v
-        text = f"{shown:,.0f}" if abs(v) >= 100 or float(v).is_integer() else f"{shown:.1f}"
-        final = f"{v:,.0f}" if abs(v) >= 100 or float(v).is_integer() else f"{v:.1f}"
+        # a bare unit (篇, 人, 次) belongs with the number, not floating below the box
+        unit = sc.labels[0].strip() if sc.labels and len(sc.labels[0].strip()) <= 2 else ""
+        text = f"{v:,.0f}" if abs(v) >= 100 or float(v).is_integer() else f"{v:.1f}"
+        text = final = text + (f" {unit}" if unit else "")
     else:
         text = final = sc.big_text or (sc.labels[0] if sc.labels else "")
     if not final:
@@ -774,8 +776,12 @@ def v_counter(c: Canvas, sc, p, ctx):
     size = int(f.size * pop)
     if size >= 1:  # the pop-in starts at zero size on the first frame
         c.text((VW / 2, 366), text, "black", size, CORAL + (int(255 * a),), anchor="mm")
-    if sc.values:
-        _caption(c, sc, 560, p, 0.25)
+    if sc.values and not unit and sc.labels:
+        b = stage(p, 0.25, 0.2)
+        f2, lines = fit(sc.labels[0], "bold", VW - 160, [44, 38, 32], 1)
+        lw = f2.getlength(lines[0]) + 60
+        c.rrect((VW / 2 - lw / 2, 512, VW / 2 + lw / 2, 584), 30, fill=WHITE + (int(235 * b),))
+        c.text((VW / 2, 548), lines[0], "bold", f2.size, NAVY + (int(255 * b),), anchor="mm")
 
 
 def v_clusters(c: Canvas, sc, p, ctx):

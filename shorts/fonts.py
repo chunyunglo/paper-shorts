@@ -101,10 +101,17 @@ def fit(text: str, weight: str, max_w: int, sizes: list[int], max_lines: int):
         if len(lines) == 1:
             return f, lines
         nicer = clause_wrap(text, f, max_w)
-        return f, nicer if nicer and len(nicer) <= max_lines else lines
+        return f, _no_orphan(nicer if nicer and len(nicer) <= max_lines else lines)
     f = font(weight, smaller[-1] if smaller else last)
     lines = wrap(text, f, max_w, max_lines)
     return f, [_shorten(ln, f, max_w) for ln in lines]
+
+
+def _no_orphan(lines: list[str]) -> list[str]:
+    """Don't leave one Chinese character alone on the last line (未來流感占 / 比): pull one more down."""
+    if len(lines) > 1 and len(lines[-1].strip()) == 1 and len(lines[-2]) >= 3 and " " not in lines[-2]:
+        lines = [*lines[:-2], lines[-2][:-1], lines[-2][-1] + lines[-1].strip()]
+    return lines
 
 
 def _shorten(line: str, f: ImageFont.FreeTypeFont, max_w: int) -> str:

@@ -771,3 +771,21 @@ def test_counter_without_values_draws_its_first_frame():
                          big_text_en="", heading_zh="", heading_en="", lines=[])
     for p in (0.0, 0.01, 0.5):
         visuals.draw(sc, p, {"seed": 1})
+
+
+def test_no_single_character_left_alone_on_the_last_line():
+    assert fonts._no_orphan(["未來流感占", "比"]) == ["未來流感", "占比"]
+    assert fonts._no_orphan(["Future flu", "share"]) == ["Future flu", "share"]
+    assert fonts._no_orphan(["一行"]) == ["一行"]
+
+
+def test_counter_keeps_a_bare_unit_with_the_number():
+    from types import SimpleNamespace
+    from shorts import visuals
+
+    # Dec 2: the unit 篇 floated under the box, over the faded icons; it now sits next to the number
+    for labels in (["篇"], ["篇論文的摘要"]):
+        sc = SimpleNamespace(visual="counter", icons=[], values=[34363623], big_text="", labels=labels,
+                             labels_en=[], big_text_en="", heading_zh="", heading_en="", lines=[])
+        for p in (0.0, 0.5, 1.0):
+            visuals.draw(sc, p, {"seed": 1})
