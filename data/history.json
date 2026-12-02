@@ -13042,5 +13042,389 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261201-climate-change-in-the-european-political",
     "pick_reason": "A large-scale analysis of 27,650 Facebook posts from 64 parties across seven countries compares what politicians talk about with what audiences engage with on climate change, which is a clear, visual comparison of two behaviors. Signals: Notes favor concrete findings with a clear comparison, and recent episodes already covered AI persuasion, prediction markets and search trends, so this avoids repeating them."
+  },
+  {
+    "episode": "20261202-language-use-on-twitter-reveals-a-thresh",
+    "created": "2026-12-02T06:30:40+00:00",
+    "paper": {
+      "id": "arxiv:2612.01045",
+      "title": "Language use on Twitter reveals a threshold in urban walkability above which sentiment rises",
+      "abstract": "Walkability, defined as the extent to which urban form supports walking as the primary method of transportation, has been widely theorized to enhance social capital. Existing empirical research has predominantly relied on survey data or aggregate statistics, with limited attention to individual daily patterns of life. In the present study, using two years of geolocated tweets from the United States, we connect 1.8 billion words to the US Environmental Protection Agency's National Walkability Index at the census block group level to explore the relationship between walkability and language use. Across 209,460 block groups, average sentiment is essentially flat from walkability index 1 (low) through 15 (moderately high) and rises steadily thereafter. Among block groups with moderately high to high walkability (index 15 and above), the walkability index is positively associated with sentiment even when controlling for activity density (jobs and housing units per acre) and the share of low-wage workers, a proxy for local income (standardized coefficient 0.14 to 0.23, compared with -0.03 below index 15). Tweets from more walkable areas contain relatively more words relating to community, cultural activities, destinations, food, public transportation, and positivity. Less walkable areas show more home- and family-related terms, more conversational language, and greater use of personal pronouns. Additionally, negative adjectives, words for negative emotions, expletives, and profanities are negatively associated with walkability. Our findings suggest urban form is related to not only aggregate sentiment but also everyday linguistic expression and, by extension, the daily experiences of individuals.",
+      "authors": [
+        "Phineas Wormser",
+        "Mikaela Irene Fudolig",
+        "Michael V. Arnold",
+        "Peter Sheridan Dodds",
+        "Christopher M. Danforth"
+      ],
+      "venue": "arXiv physics.soc-ph",
+      "url": "https://arxiv.org/abs/2612.01045",
+      "pdf_url": "https://arxiv.org/pdf/2612.01045",
+      "doi": null,
+      "published": "2026-12-02",
+      "source": "arxiv"
+    },
+    "script": {
+      "title_zh": "街區好走，推文比較開心？關鍵在門檻",
+      "title_en": "Walkable Streets, Happier Tweets: A Threshold",
+      "paper_title_zh": "推特用語顯示都市步行友善度存在門檻，超過後情緒上升",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "好走指數",
+          "heading_en": "WALKABLE",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "藏著一個門檻",
+          "big_text_en": "A hidden threshold",
+          "lines": [
+            {
+              "zh": "好走的街區，推文比較開心？",
+              "en": "Walkable streets, happier tweets?"
+            },
+            {
+              "zh": "但有道門檻，先看他們怎麼量。",
+              "en": "But there's a catch. Here's how they measured it."
+            }
+          ]
+        },
+        {
+          "visual": "paper",
+          "heading_zh": "論文",
+          "heading_en": "THE PAPER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "佛蒙特大學團隊的研究，登在 arXiv 網站。",
+              "en": "A mostly University of Vermont team, posted on arXiv."
+            }
+          ]
+        },
+        {
+          "visual": "funnel",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "GPS推文",
+            "美國社區"
+          ],
+          "labels_en": [
+            "GPS tweets",
+            "US areas"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "他們蒐集兩年、約一億五千萬則帶定位的推文。",
+              "en": "They gathered 150 million tweets with GPS locations, over two years."
+            },
+            {
+              "zh": "每則都對應到發文的街區，共二十多萬個。",
+              "en": "Each was matched to its neighborhood, over 200,000 in all."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "步行分數",
+          "heading_en": "WALK SCORE",
+          "labels": [
+            "路口",
+            "公車站",
+            "店家與工作",
+            "住宅"
+          ],
+          "labels_en": [
+            "Crossings",
+            "Bus stops",
+            "Shops, jobs",
+            "Homes"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "美國環保署替每個街區打好走分數，一到二十分。",
+              "en": "The US EPA gives each area a walkability score, 1 to 20."
+            },
+            {
+              "zh": "看路口多不多、公車站近不近。",
+              "en": "It checks how many street crossings and how close the bus stops are."
+            },
+            {
+              "zh": "還有店家、工作和住家混得多不多。",
+              "en": "And how well shops, jobs and homes are mixed together."
+            }
+          ]
+        },
+        {
+          "visual": "feed",
+          "heading_zh": "讀心情",
+          "heading_en": "READING MOOD",
+          "labels": [
+            "開心的字",
+            "難過的字"
+          ],
+          "labels_en": [
+            "Happy words",
+            "Sad words"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "電腦把推文拆成一個個字。",
+              "en": "The computer splits each tweet into single words."
+            },
+            {
+              "zh": "每個字，早就有網友評過一到九的開心分數。",
+              "en": "Each word was already rated by people, from 1 to 9 for happiness."
+            },
+            {
+              "zh": "例如「笑聲」很高，「戰爭」很低。",
+              "en": "'Laughter' scores high, 'war' scores low."
+            },
+            {
+              "zh": "把一個街區的字平均，就是它的開心程度。",
+              "en": "Average a neighborhood's words, and you get its mood."
+            }
+          ]
+        },
+        {
+          "visual": "bars",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [
+            "分數1到15",
+            "最好走的區"
+          ],
+          "labels_en": [
+            "Score 1 to 15",
+            "Most walkable"
+          ],
+          "values": [
+            5.92,
+            6.09
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "結果，從一分到十五分，開心程度幾乎一樣。",
+              "en": "From score 1 to 15, mood stays almost the same."
+            },
+            {
+              "zh": "超過十五分，才一路慢慢上升。",
+              "en": "Past 15, it climbs steadily."
+            },
+            {
+              "zh": "算進人口密度和收入後，趨勢還在，只是縮小。",
+              "en": "After adjusting for crowding and income, the trend stayed, but smaller."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "用字",
+          "heading_en": "WORDS",
+          "labels": [
+            "好走的區",
+            "不好走的區"
+          ],
+          "labels_en": [
+            "Walkable",
+            "Less walkable"
+          ],
+          "values": [],
+          "big_text": "外出 vs 在家",
+          "big_text_en": "Out vs home",
+          "lines": [
+            {
+              "zh": "好走的街區，更常聊公園、海灘、咖啡和餐廳。",
+              "en": "Walkable areas talk more about parks, beaches, coffee and restaurants."
+            },
+            {
+              "zh": "「孤單」變少，「社區」變多。",
+              "en": "'Lonely' shows up less, 'community' more."
+            },
+            {
+              "zh": "較難走的地方，則更常出現「我」和「媽媽」。",
+              "en": "Less walkable areas use more 'me', 'my' and 'mom'."
+            }
+          ]
+        },
+        {
+          "visual": "crowd",
+          "heading_zh": "但是",
+          "heading_en": "BUT",
+          "labels": [
+            "推特用戶"
+          ],
+          "labels_en": [
+            "Twitter users"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "但推特用戶不代表所有人，也可能有觀光客。",
+              "en": "But Twitter users aren't everyone, and tourists may be tweeting too."
+            },
+            {
+              "zh": "所以只能說兩者有關，不能說走路方便造成開心。",
+              "en": "So it shows a link, not proof that walkability causes happiness."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "過了門檻，推文更開心",
+          "big_text_en": "Happier once walkable enough",
+          "lines": [
+            {
+              "zh": "好走程度過了門檻，推文才開始變開心。",
+              "en": "Past a walkability threshold, tweets get happier."
+            },
+            {
+              "zh": "想看更多行為研究，歡迎追蹤。",
+              "en": "Follow for more behavior research."
+            }
+          ]
+        }
+      ],
+      "description_zh": "佛蒙特大學團隊把約一億五千萬則帶定位的推文，對到美國二十多萬個社區的好走分數。結果發現，分數1到15時推文情緒幾乎沒變，過了15才一路往上。好走的社區更常聊公園和餐廳，不好走的社區更常說「我」和「媽媽」。不過推特用戶不等於所有人，這只是關聯，不能證明好走讓人開心。",
+      "description_en": "This study matched about 150 million geotagged US tweets to the walkability scores of over 200,000 neighborhoods. Tweet mood was flat across low and middle walkability, then rose past a threshold. Walkable areas talked more about parks, coffee and restaurants. It shows a link, not proof that walkability causes happiness.",
+      "hashtags": [
+        "步行友善",
+        "都市設計",
+        "推特情緒",
+        "行為解碼",
+        "walkability",
+        "Twitter",
+        "urbandesign",
+        "sentiment"
+      ],
+      "method_summary": "The researchers combined two years (April 2013 to April 2015) of geolocated US tweets, about 150 million tweets and 1.8 billion words, with the EPA's National Walkability Index, which they recomputed from the 2014 Smart Location Database. The index scores each census block group from 1 to 20 using intersection density, proximity to transit, employment mix, and employment-household mix. Tweets were matched to 209,460 block groups. Sentiment was measured with the hedonometer: each word in a list of about 10,000 common words has a 1-to-9 happiness rating from human raters, near-neutral words are removed, and the rest are averaged. Average sentiment was about 5.92 from walkability 1 to 15, then rose to 6.09 in the most walkable bin. Tweet-weighted correlation was about 0 below 15 and 0.28 above. Regressions controlling for activity density and low-wage worker share still showed a positive link above 15. Word-shift graphs compared walkability 1-15 with 15-20: park, beach, coffee, dinner and restaurant were more common in walkable areas, while hate, don't and expletives were less common. You, me, my and mom were more common in less walkable areas. Lonely fell and community rose with walkability.",
+      "limitations": "The study is observational, so it cannot show that walkability causes happier language. Twitter users skew younger and more urban, and geotagged tweets are a small, non-random subset. Word-based sentiment ignores context and irony. The walkability index is rank-based and dates from 2014. Tourists, college towns and regional culture may confound the results, and the paper did not separate tourists from residents. Words for close friends and family actually fell in walkable areas.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "好走的街區，推文比較開心？",
+          "但差別只出現在某個分數之後。"
+        ],
+        [
+          "主要是佛蒙特大學的團隊，貼在 arXiv。"
+        ],
+        [
+          "他們抓了一億五千萬則有定位的推文",
+          "時間橫跨兩年。",
+          "每則都對到所在的社區，",
+          "全美共二十多萬個。"
+        ],
+        [
+          "美國環保署替每個社區打好走分數，1到20分。",
+          "看路口有多密、公車站有多近。",
+          "還有店家、工作跟住家混得好不好。"
+        ],
+        [
+          "電腦會把每則推文拆成一個個字。",
+          "每個字早就有人評分，開心程度從1到9。",
+          "「笑聲」分數高，「戰爭」分數低。",
+          "把一個社區的字平均，就是它的情緒分數。"
+        ],
+        [
+          "分數1到15，情緒幾乎都在5.92。",
+          "過了15，一路往上，到6.09。",
+          "把密集度和收入考慮進去，",
+          "趨勢還在，只是變小。"
+        ],
+        [
+          "好走的區，更常聊公園、海灘、咖啡和餐廳。",
+          "「孤單」變少，「社區」變多。",
+          "不好走的區，更常說「我」「我的」和「媽媽」。"
+        ],
+        [
+          "但推特用戶不等於所有人，",
+          "觀光客也可能在發文。",
+          "所以這只是關聯，",
+          "不能說好走就會讓人開心。"
+        ],
+        [
+          "過了好走的門檻，推文就比較開心。",
+          "追蹤我們，看更多行為研究。"
+        ]
+      ],
+      "icons": [
+        [],
+        [],
+        [
+          "map-pin",
+          "map"
+        ],
+        [
+          "traffic-lights",
+          "bus-stop",
+          "building-store",
+          "home"
+        ],
+        [
+          "mood-happy",
+          "mood-sad"
+        ],
+        [
+          "chart-bar",
+          "walk"
+        ],
+        [
+          "walk",
+          "car"
+        ],
+        [
+          "users"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 72.36,
+        "cover_offset_ms": 5836,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "UddHuDXQ6LQ",
+          "url": "https://youtube.com/shorts/UddHuDXQ6LQ"
+        },
+        "instagram": {
+          "id": "18338845573263226",
+          "url": "https://www.instagram.com/reel/DgcZ6eRMYsY/"
+        },
+        "threads": {
+          "id": "18021476591985335",
+          "url": "https://www.threads.com/@human__behavior__decode/post/DgcaBGwB5Zt"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261202-language-use-on-twitter-reveals-a-thresh",
+    "pick_reason": "It uses large-scale geotagged Twitter language as a measurement tool to find a walkability threshold above which sentiment rises, a concrete everyday finding that is easy to show in 3-4 visual steps. Signals: Notes favor concrete, everyday, non-AI findings with a clear comparison, and walking and city life are relatable for Taiwanese viewers; the recent episodes did not cover urban sentiment."
   }
 ]

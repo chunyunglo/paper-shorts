@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-02
+
+- **短影音 Short** · [街區好走，推文比較開心？關鍵在門檻 / Walkable Streets, Happier Tweets: A Threshold](https://youtube.com/shorts/UddHuDXQ6LQ)
+  - 論文 Paper: [Language use on Twitter reveals a threshold in urban walkability above which sentiment rises](https://arxiv.org/abs/2612.01045) (arXiv physics.soc-ph)
+  - 為什麼 Why: It uses large-scale geotagged Twitter language as a measurement tool to find a walkability threshold above which sentiment rises, a concrete everyday finding that is easy to show in 3-4 visual steps. Signals: Notes favor concrete, everyday, non-AI findings with a clear comparison, and walking and city life are relatable for Taiwanese viewers; the recent episodes did not cover urban sentiment.
+
 ## 2026-12-01
 
 - **自由發文 Free post** · threads/zh · follow_up · [link](https://www.threads.com/@human__behavior__decode/post/Dga-jkHHb3z)
