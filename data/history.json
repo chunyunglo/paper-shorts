@@ -13426,5 +13426,377 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261202-language-use-on-twitter-reveals-a-thresh",
     "pick_reason": "It uses large-scale geotagged Twitter language as a measurement tool to find a walkability threshold above which sentiment rises, a concrete everyday finding that is easy to show in 3-4 visual steps. Signals: Notes favor concrete, everyday, non-AI findings with a clear comparison, and walking and city life are relatable for Taiwanese viewers; the recent episodes did not cover urban sentiment."
+  },
+  {
+    "episode": "20261203-when-the-count-becomes-the-goal-how-read",
+    "created": "2026-12-03T06:11:06+00:00",
+    "paper": {
+      "id": "arxiv:2612.03133",
+      "title": "When the Count Becomes the Goal: How Reading Challenges Shift Readers Toward Shorter Books",
+      "abstract": "Digital platforms often state user goals as counts and give every completed unit the same credit. Users can reach such a goal by doing more or by choosing smaller units, and it remains unclear how the second response depends on the time left before the goal closes. Using 37.8 million book completions recorded by 610,464 Goodreads readers, we examine how the books that readers finish and start changed after the platform introduced an annual Reading Challenge. Within the same reader and year, December books were 2.1% shorter than the reader's other books before the challenge and 5.3% shorter once it existed, and the books that readers started in December became shorter as well. The change grew as the December 31 deadline approached and was largest on the last day of the year. No comparable change appeared at the ends of other months. Across the platform, the December count of finished books grew relative to the pages those books contained. Our findings identify the time remaining before a deadline as a condition under which a count goal changes the task that users choose, and they show why platforms should evaluate count-based goal features near their deadlines.",
+      "authors": [
+        "Zihan Chen",
+        "Kaige Gao"
+      ],
+      "venue": "arXiv cs.HC",
+      "url": "https://arxiv.org/abs/2612.03133",
+      "pdf_url": "https://arxiv.org/pdf/2612.03133v1",
+      "doi": null,
+      "published": "2026-12-02",
+      "source": "arxiv"
+    },
+    "script": {
+      "title_zh": "閱讀挑戰後，十二月的書平均變薄",
+      "title_en": "Reading Challenge: December Books Got Shorter on Average",
+      "paper_title_zh": "當計數成為目標：閱讀挑戰如何讓讀者轉向較短的書",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "結論",
+          "heading_en": "THE FINDING",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "平均變薄",
+          "big_text_en": "Thinner on average",
+          "lines": [
+            {
+              "zh": "挑戰推出後，十二月的書平均更薄",
+              "en": "After the challenge, December books got shorter on average."
+            },
+            {
+              "zh": "問題是，這要怎麼看出來？",
+              "en": "So how do you even see that?"
+            }
+          ]
+        },
+        {
+          "visual": "counter",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "讀完的書"
+          ],
+          "labels_en": [
+            "Books finished"
+          ],
+          "values": [
+            37800000.0
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "Goodreads 是讀者記錄讀書的網站。",
+              "en": "Goodreads is a site where people log the books they read."
+            },
+            {
+              "zh": "研究用了61萬人、3,780萬筆讀完紀錄。",
+              "en": "The study used 37.8 million finished books from 610,000 readers."
+            },
+            {
+              "zh": "每筆都有讀完的日期。",
+              "en": "Each one comes with a finish date."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "挑戰",
+          "heading_en": "THE CHALLENGE",
+          "labels": [
+            "讀者",
+            "書",
+            "12/31"
+          ],
+          "labels_en": [
+            "Reader",
+            "Book",
+            "Dec 31"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "2011年，網站推出年度閱讀挑戰。",
+              "en": "In 2011, the site launched a yearly Reading Challenge."
+            },
+            {
+              "zh": "自己訂目標，12月31日前讀完幾本。",
+              "en": "You pledge how many books to finish by December 31."
+            },
+            {
+              "zh": "不管厚薄，每本書都只算一本。",
+              "en": "Thick or thin, every book counts as one."
+            }
+          ]
+        },
+        {
+          "visual": "bars",
+          "heading_zh": "比較",
+          "heading_en": "THE COMPARISON",
+          "labels": [
+            "推出前",
+            "推出後"
+          ],
+          "labels_en": [
+            "Before",
+            "After"
+          ],
+          "values": [
+            2.1,
+            5.3
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "研究拿同一個人比，十二月和其他月份。",
+              "en": "They compared each reader's December books to their other months."
+            },
+            {
+              "zh": "這樣可以排除個人口味的差別。",
+              "en": "That way, personal taste doesn't get in the way."
+            },
+            {
+              "zh": "挑戰前，十二月的書約薄2%。",
+              "en": "Before the challenge, December books were about 2% shorter."
+            },
+            {
+              "zh": "挑戰後，約薄5%。",
+              "en": "After it, about 5% shorter."
+            }
+          ]
+        },
+        {
+          "visual": "timeline",
+          "heading_zh": "逼近期限",
+          "heading_en": "NEARING DEADLINE",
+          "labels": [
+            "11月初",
+            "12月初",
+            "12月底",
+            "12/31"
+          ],
+          "labels_en": [
+            "Early Nov",
+            "Early Dec",
+            "Late Dec",
+            "Dec 31"
+          ],
+          "values": [
+            0.8,
+            2.3,
+            4.6,
+            7.6
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "再看日期：越接近12月31日，書越薄。",
+              "en": "Then by date: the closer to December 31, the thinner the books."
+            },
+            {
+              "zh": "到了最後一天，變薄最多。",
+              "en": "On the very last day, the drop was biggest."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "對照檢查",
+          "heading_en": "A CHECK",
+          "labels": [
+            "其他月底",
+            "十二月底"
+          ],
+          "labels_en": [
+            "Other months",
+            "Late December"
+          ],
+          "values": [],
+          "big_text": "只有年底在變",
+          "big_text_en": "Only year-end shifts",
+          "lines": [
+            {
+              "zh": "那其他月底呢？沒有截止日，也沒變薄。",
+              "en": "What about other month-ends? No deadline, no change."
+            },
+            {
+              "zh": "新年一過，這個變化也幾乎消失。",
+              "en": "Once January came, the shift mostly faded."
+            },
+            {
+              "zh": "所以變化跟年度截止日有關。",
+              "en": "So the pattern lines up with the yearly deadline."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "書與頁",
+          "heading_en": "COUNT VS PAGES",
+          "labels": [
+            "書數",
+            "頁數"
+          ],
+          "labels_en": [
+            "Book count",
+            "Pages"
+          ],
+          "values": [],
+          "big_text": "書數增加較多",
+          "big_text_en": "Count rose more",
+          "lines": [
+            {
+              "zh": "全站來看，十二月本數增加比頁數多。",
+              "en": "Across the site, December book counts rose more than pages."
+            },
+            {
+              "zh": "多出來的本數，約四成來自書變薄。",
+              "en": "About 40% of the extra count came from thinner books."
+            },
+            {
+              "zh": "但資料看不出誰參加挑戰，也不能證明因果。",
+              "en": "But we can't see who joined, so this isn't proof of cause."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "書多，不等於讀得多",
+          "big_text_en": "More books doesn't always mean more reading",
+          "lines": [
+            {
+              "zh": "截止日前，只數本數，可能高估讀書量。",
+              "en": "Near a deadline, counting books can overstate reading."
+            },
+            {
+              "zh": "想看更多研究，請追蹤行為解碼。",
+              "en": "Follow for more behavior research."
+            }
+          ]
+        }
+      ],
+      "description_zh": "Goodreads 推出年度閱讀挑戰後，十二月讀完的書平均變薄了。研究團隊用 3780 萬筆讀完的書，比較每位讀者十二月和其他月份的書。越接近十二月三十一日，書越薄，其他月底則沒有這種變化。",
+      "description_en": "After Goodreads launched its yearly Reading Challenge in 2011, the books readers finished in December were shorter than the same readers' other books. The gap grew toward December 31 and did not appear at other month-ends. The study analyzed 37.8 million finished books from 610,000 readers. It is observational, and it cannot show who joined the challenge or prove cause.",
+      "hashtags": [
+        "行為解碼",
+        "Goodreads",
+        "閱讀挑戰",
+        "目標設定",
+        "BehaviorDecoded",
+        "ReadingChallenge",
+        "gamification",
+        "deadlines"
+      ],
+      "method_summary": "The study uses the UCSD Book Graph, built from public Goodreads shelves collected in late 2017. After keeping one record per reader and work, the 2008–2016 sample has 37.8 million dated book completions from 610,464 readers. Goodreads introduced an annual Reading Challenge in January 2011: members pledge a number of books to finish by December 31, and every book counts as one. The authors treat the launch as a break and compare, within each reader-year, the length of books finished in December with the same reader's other books, before (2008–2010) and after (2011–2016) the launch. Book length is measured in pages using the median across editions of a work. Before the launch, December books were about 2.1% shorter than a reader's other books; afterward, about 5.3% shorter. Books started in December also became shorter. The additional shortening grew as December 31 approached, reaching about 7.5% on the last day. Falsification tests found no comparable change at other month-ends and little in early January. Across the platform, the December count of finished books grew faster than the pages in them, and thinner books account for about 44% of the extra rise in the count. Many robustness checks, including records updated promptly and excluding holiday titles, gave similar results.",
+      "limitations": "The shelf data do not show who joined the challenge or what they pledged, so estimates average over all readers, including non-participants. Only three pre-launch years exist, and the comparison relies on the earlier December pattern as the counterfactual; placebo breaks in other years show smaller but non-zero changes. The challenge bundled a pledge, progress display, shared deadline and later platform messages, so their separate roles are unknown. Records show what readers logged, not reading time, so the study cannot show how much people actually read.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "挑戰推出後，十二月的書平均變薄了。",
+          "這種事，怎麼看得出來？"
+        ],
+        [
+          "Goodreads 是讀者記錄讀書的網站。",
+          "研究用了三千七百八十萬筆讀完的書，",
+          "來自大約六十一萬名讀者。",
+          "每一筆都有完讀日期。"
+        ],
+        [
+          "二〇一一年，網站推出年度閱讀挑戰。",
+          "你先承諾，十二月三十一日前讀完幾本。",
+          "不管書厚書薄，每本都只算一本。"
+        ],
+        [
+          "研究拿每個人十二月的書，跟他其他月份比。",
+          "這樣就排除了個人口味的影響。",
+          "挑戰推出前，十二月的書平均短約 2%。",
+          "推出後，短了大約 5%。"
+        ],
+        [
+          "再按日期看：越接近十二月三十一日，書越薄。",
+          "最後一天，變薄的幅度最大。"
+        ],
+        [
+          "那其他月底呢？沒有截止日，就沒變化。",
+          "到了一月，這個變化大多就退了。",
+          "所以這個模式，跟年度截止日對得上。"
+        ],
+        [
+          "全站來看，十二月讀完的書數，增加得比頁數多。",
+          "多出來的書數裡，約四成來自比較薄的書。",
+          "但看不出誰參加挑戰，所以不能證明因果。"
+        ],
+        [
+          "接近截止日，用書數算閱讀量，可能會高估。",
+          "想看更多行為研究，記得追蹤。"
+        ]
+      ],
+      "icons": [
+        [],
+        [
+          "books"
+        ],
+        [
+          "user",
+          "book",
+          "calendar"
+        ],
+        [
+          "history",
+          "chart-bar"
+        ],
+        [
+          "calendar",
+          "calendar",
+          "calendar",
+          "flag"
+        ],
+        [
+          "calendar",
+          "christmas-tree"
+        ],
+        [
+          "calculator",
+          "file"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 72.57,
+        "cover_offset_ms": 6298,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "VUsm7vAAsz4",
+          "url": "https://youtube.com/shorts/VUsm7vAAsz4"
+        },
+        "instagram": {
+          "id": "18082733951412310",
+          "url": "https://www.instagram.com/reel/Dge-oZ5Cy96/"
+        },
+        "threads": {
+          "id": "18500246929106045",
+          "url": "https://www.threads.com/@human__behavior__decode/post/Dge-v1Zqekm"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261203-when-the-count-becomes-the-goal-how-read",
+    "pick_reason": "Uses 37.8 million Goodreads book completions to show that readers with a count-based goal drift toward shorter books as the deadline nears, a concrete, relatable finding that is easy to show in 3-4 visual steps. Signals: Notes favor everyday, easy-to-grasp non-AI behavior with a clear comparison, and Taiwanese viewers relate to personal goals and reading habits; the topic is also far from recent episodes."
   }
 ]

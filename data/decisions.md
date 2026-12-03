@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-03
+
+- **短影音 Short** · [閱讀挑戰後，十二月的書平均變薄 / Reading Challenge: December Books Got Shorter on Average](https://youtube.com/shorts/VUsm7vAAsz4)
+  - 論文 Paper: [When the Count Becomes the Goal: How Reading Challenges Shift Readers Toward Shorter Books](https://arxiv.org/abs/2612.03133) (arXiv cs.HC)
+  - 為什麼 Why: Uses 37.8 million Goodreads book completions to show that readers with a count-based goal drift toward shorter books as the deadline nears, a concrete, relatable finding that is easy to show in 3-4 visual steps. Signals: Notes favor everyday, easy-to-grasp non-AI behavior with a clear comparison, and Taiwanese viewers relate to personal goals and reading habits; the topic is also far from recent episodes.
+
 ## 2026-12-02
 
 - **股市篇 Stock series** · morning · myth_check · [link](https://www.threads.com/@human__behavior__decode/post/DgddYXyiYVK)
