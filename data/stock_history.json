@@ -1460,5 +1460,32 @@
     "cost_usd": 0.0977,
     "id": "18401912503163364",
     "url": "https://www.threads.com/@human__behavior__decode/post/DggbSV9AOt7"
+  },
+  {
+    "posted": "2026-12-04T21:18:08+00:00",
+    "platform": "threads",
+    "lang": "zh",
+    "slot": "evening",
+    "kind": "question",
+    "text": "🌙 盤後研究室｜週五盤中，選擇權的大額成交紀錄一條條跳出來，會不會藏著週末幣價的線索？\n\n有研究拿現貨加密貨幣 ETF 選擇權的「顯著成交」流向（資料商標成看多或看空）來試。範圍是 2025 年 7 月到 2026 年 9 月的 60 個週末，預先設定 12 種週五訊號、7 個週末目標，共 84 組檢定。\n\n結果是：最低的 p 值 0.011，遠高於校正後的門檻 0.0006；流向推出的方向判斷，48 小時後命中率剛好 50%。p 值最低的幾組，反而是只看週五漲跌的簡單基準。\n\n這不代表流向永遠沒資訊：60 個週末只偵測得出相關係數約 0.43 以上的大效果，中等效果看不出來。資料也只有「顯著成交」，不是完整的交易紀錄。\n\n（研究分享，不是投資建議）",
+    "why": "晚間輪到讀者自身解讀資訊的題材，這篇用預先登記的檢定討論散戶看得到的資料，近期未用過，也避開抽象的基金與股利機制題。",
+    "news": null,
+    "paper": {
+      "id": "arxiv:2612.02319",
+      "title": "Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test",
+      "abstract": "Spot bitcoin and ether ETFs trade options during US market hours, while the coins they hold trade all weekend. Does Friday's options flow in these ETFs predict the weekend crypto move? We test this with the printed flow that retail traders see: notable prints recorded by a commercial flow provider on IBIT, ETHA, FBTC, GBTC, ARKB and BITO, labelled bullish or bearish by the usual aggressor and type rules. A pre-specified grid of 12 Friday signals against seven weekend targets, on 60 weekends from July 2025 to September 2026, finds nothing: the lowest p-value among 84 cells is 0.011 against a Bonferroni bar of 0.0006, the flow's direction call is right 50% of the time at 48 hours, and the lowest raw p-values belong to two naive baselines. Sixty weekends can only detect a rank correlation above about 0.43, so this rules out a large effect, not a moderate one. A second grid, written after the first was read, pools flow over 1 to 20 days and looks up to two weeks ahead. The sign is contrarian almost everywhere, but most of the apparent strength is a regime: the 20-day call share trends strongly over the sample, and its predictive correlation shrinks from -0.26 to about -0.11 once both series are detrended. One cell stands out: 20-day basket bull share against the two-week ETH return (Spearman -0.42, -0.41 detrended, present in both halves). It does not clear the grid's bar (Bonferroni-adjusted p about 0.3), though robust to overlapping two-week returns (Hansen-Hodrick t = -3.3; -0.46 and -0.37 on two non-overlapping halves). Found in-sample, on one asset, with no known mechanism, it is hypothesis generation. We froze it as a rule with fixed acceptance criteria, judged once after 25 resolved non-overlapping Friday calls from 9 October 2026. That takes about two years. By simulation the criteria pass a null signal in under 2% of paths and a signal half the in-sample size in about a third.",
+      "authors": [
+        "Henry Zhang"
+      ],
+      "venue": "arXiv q-fin.TR",
+      "url": "https://arxiv.org/abs/2612.02319",
+      "pdf_url": "https://arxiv.org/pdf/2612.02319v1",
+      "doi": null,
+      "published": "2026-12-01",
+      "source": "arxiv"
+    },
+    "cost_usd": 0.132,
+    "id": "17957132184084443",
+    "url": "https://www.threads.com/@human__behavior__decode/post/DgipmnFgTp_"
   }
 ]

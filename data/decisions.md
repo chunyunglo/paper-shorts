@@ -7,6 +7,11 @@ Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the we
 
 ## 2026-12-04
 
+- **股市篇 Stock series** · evening · question · [link](https://www.threads.com/@human__behavior__decode/post/DgipmnFgTp_)
+  - 內容 Text: 🌙 盤後研究室｜週五盤中，選擇權的大額成交紀錄一條條跳出來，會不會藏著週末幣價的線索？ 有研究拿現貨加密貨幣 ETF 選擇權的「顯著成交」流向（資料商標成看多或看空）來試。範圍是 2025 年 7 月到 2026 年 9 月的 60 個週末…
+  - 論文 Paper: [Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test](https://arxiv.org/abs/2612.02319) (arXiv q-fin.TR)
+  - 為什麼 Why: 晚間輪到讀者自身解讀資訊的題材，這篇用預先登記的檢定討論散戶看得到的資料，近期未用過，也避開抽象的基金與股利機制題。
+  - 花費 Claude cost: US$0.132
 - **短影音 Short** · [泰勒絲挺賀錦麗，粉絲真的動了嗎？ / Did Taylor Swift's Endorsement Move Her Fans?](https://youtube.com/shorts/gv3GDb-S1sI)
   - 論文 Paper: [Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement](https://arxiv.org/abs/2612.04658) (arXiv cs.CY)
   - 為什麼 Why: A difference-in-differences causal study of Taylor Swift's 2024 endorsement on political participation is a concrete, relatable question about real behavior that can be shown in 3-4 visual steps (before/after, treated vs. comparison group). Signals: Notes favor concrete, everyday-feeling topics with a clear comparison, and recent episodes cover AI and music-fandom themes, so a celebrity-influence causal study adds variety.
