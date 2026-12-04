@@ -20,6 +20,12 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - name: Load the playbook (posting languages)
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          ref: state
+          path: state
       - uses: ./.github/actions/setup
       - name: Draft and email suggested replies
         env:

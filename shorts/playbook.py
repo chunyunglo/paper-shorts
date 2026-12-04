@@ -11,7 +11,8 @@ fixed structure anyway. The playbook moves those choices into data the review ca
                 watch and when to judge it. The next review reads it and keeps or reverts.
 
 An env var / repo variable with the old name (SCRIPT_FORMAT, THREADS_DAILY_CAP, MAX_THREADS_PER_DAY,
-MAX_IG_PER_WEEK) still wins over the playbook, so the owner can always override by hand.
+MAX_IG_PER_WEEK, and PUBLISH_LANGS for english_platforms) still wins over the playbook, so the owner can
+always override by hand.
 
 Guardrails, enforced in apply() and not only asked for in the prompt:
 - only the fields of Playbook change, each within its allowed values;
@@ -21,8 +22,7 @@ Guardrails, enforced in apply() and not only asked for in the prompt:
 - the repo variable PLAYBOOK_PINNED (comma-separated field names) freezes fields, and
   PLAYBOOK_AUTO=off makes the review only propose (in the email) without applying.
 Never in the playbook, so never changed by it: the accuracy rules and fact check, the stock
-series' no-advice rules and disclaimer (Taiwan's 投顧法), posting languages (PUBLISH_LANGS),
-posting times, the brand, and anything about money, accounts or secrets.
+series' no-advice rules and disclaimer (Taiwan's 投顧法), posting times, the brand, and anything about money, accounts or secrets.
 """
 from __future__ import annotations
 
@@ -49,6 +49,9 @@ LOCKED_UNTIL = {"script_format": "2026-12-02"}
 ENV = {"script_format": "SCRIPT_FORMAT", "threads_daily_cap": "THREADS_DAILY_CAP",
        "free_threads_per_day": "MAX_THREADS_PER_DAY", "ig_per_week": "MAX_IG_PER_WEEK",
        "max_seconds": "MAX_SECONDS"}
+# every repo variable that, when set, freezes a field (the owner's hand override)
+OWNER_VARS = {**ENV, "english_platforms": "PUBLISH_LANGS"}
+PLATFORMS = ("youtube", "instagram", "threads")
 
 
 class Playbook(BaseModel):
@@ -90,6 +93,23 @@ class Playbook(BaseModel):
         default_factory=lambda: ["morning", "noon", "evening"],
         description="Which daily slots of the stock-psychology Threads series may post (at least one; they "
         "also need room under threads_daily_cap)")
+
+    # ---- languages
+    # ["instagram"] from 2026-12-04: the weekly self-review that day found English IG reels often did about as
+    # well as Chinese ones (e.g. 119 vs 119 views) and recommended 2 weeks of English on IG only; the owner
+    # asked that the review decide languages itself. Judge on 2026-12-18.
+    english_platforms: list[Literal["youtube", "instagram", "threads"]] = Field(
+        default_factory=lambda: ["instagram"],
+        description="Platforms where each short is ALSO posted in English (Chinese always goes everywhere), and "
+        "where free posts may be in English. English was taken off all accounts 2026-11-25 (one language per "
+        "account gives the recommendation system a clear audience); on IG it came back 2026-12-04 as a 2-week "
+        "test. Judge by the platform's Chinese reels against before AND the English reels' own numbers; add or "
+        "drop one platform at a time")
+
+    @field_validator("english_platforms")
+    @classmethod
+    def _platforms(cls, v: list[str]) -> list[str]:
+        return [p for p in PLATFORMS if p in v]
 
     @field_validator("favor_topics", "avoid_topics")
     @classmethod
@@ -138,6 +158,15 @@ def get(name: str):
     return getattr(load(), name)
 
 
+def langs(platform: str | None = None) -> tuple[str, ...]:
+    """Languages to post on one platform, or with no platform the ones posted anywhere (= the videos to
+    render). The owner's PUBLISH_LANGS repo variable, when set, wins on every platform."""
+    if config.env("PUBLISH_LANGS"):
+        return config.publish_langs()
+    en = load().english_platforms
+    return ("zh", "en") if (en if platform is None else platform in en) else ("zh",)
+
+
 def pinned() -> set[str]:
     return {p.strip() for p in (config.env("PLAYBOOK_PINNED", "") or "").split(",") if p.strip()}
 
@@ -148,8 +177,8 @@ def _blocked(name: str, changed: dict, today: date, revert: bool) -> str | None:
         return "沒有這個欄位"
     if name in pinned():
         return "擁有者已鎖定（PLAYBOOK_PINNED）"
-    if name in ENV and config.env(ENV[name]):
-        return f"擁有者用 repo variable {ENV[name]} 固定了"
+    if name in OWNER_VARS and config.env(OWNER_VARS[name]):
+        return f"擁有者用 repo variable {OWNER_VARS[name]} 固定了"
     if (until := LOCKED_UNTIL.get(name)) and today < date.fromisoformat(until):
         return f"實驗進行中，{until} 之後才能改"
     if not revert and name in changed and date.fromisoformat(changed[name]) > today - timedelta(days=COOLDOWN_DAYS):
@@ -247,6 +276,9 @@ early; revert them (revert=true, back to the old value) if they clearly did wors
 Small samples are noisy; one good or bad post is not evidence. Compare posts of the same age.
 - script_format: only end the alternate A/B test once it is unlocked AND the per-format day-3 and day-7 \
 medians show a clear winner on several posts each; otherwise keep alternate.
+- english_platforms: English shares an account with Chinese, so a change can move the Chinese posts' numbers \
+too. Keep a platform's English only if its English posts earn real views AND that platform's Chinese posts \
+did not drop against before.
 - Fields marked "cannot change now" will be refused, except reverts.
 - The playbook never touches accuracy: the writers still use only what the paper says, and the stock \
 series' rules (no stock names, no advice, the disclaimer) are fixed elsewhere.
@@ -331,7 +363,8 @@ def last_review() -> str:
 def current() -> str:
     pb = load()
     return "\n".join(f"- {k} = {json.dumps(getattr(pb, k), ensure_ascii=False)}"
-                     + (f"（repo variable {ENV[k]} 覆蓋為 {config.env(ENV[k])}）" if k in ENV and config.env(ENV[k]) else "")
+                     + (f"（repo variable {OWNER_VARS[k]} 覆蓋為 {config.env(OWNER_VARS[k])}）"
+                        if k in OWNER_VARS and config.env(OWNER_VARS[k]) else "")
                      for k in FIELDS)
 
 

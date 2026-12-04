@@ -6,16 +6,16 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import analytics, config, memory, news as newsmod, papers, render, script as scriptmod, tts
+from . import analytics, config, memory, news as newsmod, papers, playbook, render, script as scriptmod, tts
 from .config import OUT
 from .safelog import log
 from .state import load_history
 
-LANGS: tuple[str, ...] | None = None  # None = config.publish_langs() (PUBLISH_LANGS; default zh only)
+LANGS: tuple[str, ...] | None = None  # None = playbook.langs() (PUBLISH_LANGS or the playbook)
 
 
 def langs() -> tuple[str, ...]:
-    return tuple(LANGS) if LANGS else config.publish_langs()
+    return tuple(LANGS) if LANGS else playbook.langs()
 
 
 def slug(text: str) -> str:

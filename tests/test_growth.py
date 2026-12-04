@@ -60,7 +60,8 @@ def test_free_posts_respect_the_shared_budget_and_languages(tmp_path, monkeypatc
     assert social.room([], now)["threads"] == 1
     _write(tmp_path / "stock_history.json", [{"platform": "threads", "posted": "2026-11-25T00:05:00+00:00"}])
     assert social.room([], now)["threads"] == 0
-    assert social.langs() == {"zh"}
+    monkeypatch.setenv("PUBLISH_LANGS", "zh")  # the owner's override: Chinese only everywhere
+    assert social.langs("threads") == social.langs("instagram") == {"zh"}
     post = social.Post(platform="threads", lang="en", kind="follow_up", text="hi", episodes=["e"], why="w",
                        news_index=-1, slides=[])
     zh = post.model_copy(update={"lang": "zh"})
@@ -68,13 +69,13 @@ def test_free_posts_respect_the_shared_budget_and_languages(tmp_path, monkeypatc
     assert [p.lang for p in kept] == ["zh"]
 
 
-def test_publish_langs_default_to_chinese_only(monkeypatch):
+def test_publish_langs_repo_variable_parses(monkeypatch):
     from shorts import engage, pipeline
     monkeypatch.delenv("PUBLISH_LANGS", raising=False)
     assert config.publish_langs() == ("zh",)
-    assert pipeline.langs() == ("zh",) and engage.langs() == ("zh",)
     monkeypatch.setenv("PUBLISH_LANGS", "zh en")
     assert config.publish_langs() == ("zh", "en")
+    assert pipeline.langs() == ("zh", "en") and engage.langs() == ("zh", "en")
     monkeypatch.setenv("PUBLISH_LANGS", "zh,en,xx")
     assert config.publish_langs() == ("zh", "en")
     monkeypatch.setenv("PUBLISH_LANGS", "")

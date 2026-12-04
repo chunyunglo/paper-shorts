@@ -15,7 +15,7 @@ def state(tmp_path, monkeypatch):
     monkeypatch.setattr(pbm, "LOG", tmp_path / "playbook_log.md")
     monkeypatch.setattr(analytics, "DIR", tmp_path)
     for var in ("SCRIPT_FORMAT", "THREADS_DAILY_CAP", "MAX_THREADS_PER_DAY", "MAX_IG_PER_WEEK",
-                "PLAYBOOK_AUTO", "PLAYBOOK_PINNED"):
+                "PLAYBOOK_AUTO", "PLAYBOOK_PINNED", "PUBLISH_LANGS"):
         monkeypatch.delenv(var, raising=False)
     return tmp_path
 
@@ -111,3 +111,54 @@ def test_pick_notes(state):
     (state / "playbook.json").write_text(json.dumps({"values": {"everyday_relevance": "major",
                                                                 "favor_topics": ["dating apps"]}}))
     assert "dating apps" in pbm.pick_notes() and "daily life" in pbm.pick_notes()
+
+
+def _set(state, **values):
+    (state / "playbook.json").write_text(json.dumps({"values": values, "changed": {}}), encoding="utf-8")
+
+
+def test_english_platforms_decide_languages_per_platform(state, monkeypatch):
+    from shorts import engage, pipeline
+    # the default from 2026-12-04: English on Instagram only
+    assert pbm.load().english_platforms == ["instagram"]
+    assert pbm.langs() == ("zh", "en") and pipeline.langs() == ("zh", "en")
+    assert pbm.langs("instagram") == ("zh", "en") and pbm.langs("youtube") == ("zh",)
+    assert engage.langs() == ("zh",) and social.langs("threads") == {"zh"} and social.langs("instagram") == {"zh", "en"}
+    _set(state, english_platforms=[])
+    assert pbm.langs() == ("zh",) and pbm.langs("instagram") == ("zh",)
+    _set(state, english_platforms=["threads", "youtube", "threads"])
+    assert pbm.load().english_platforms == ["youtube", "threads"]
+    # the owner's repo variable wins everywhere, and freezes the field for the review
+    monkeypatch.setenv("PUBLISH_LANGS", "zh")
+    assert pbm.langs() == ("zh",) and pbm.langs("youtube") == ("zh",)
+    assert "PUBLISH_LANGS" in pbm._blocked("english_platforms", {}, NOW.date(), revert=False)
+
+
+def test_review_can_change_english_platforms(state):
+    lines = pbm.apply(pbm.Proposal(check="c", changes=[pbm.Change(
+        field="english_platforms", value='["instagram", "threads"]', reason="r", evidence="e", watch="w")]), NOW)
+    assert lines[0].startswith("- ✅") and pbm.load().english_platforms == ["instagram", "threads"]
+    assert "english_platforms" in pbm.describe(NOW.date())
+
+
+def test_publish_posts_english_only_where_the_playbook_says(state, tmp_path, monkeypatch):
+    from shorts import publish
+
+    posted = []
+    monkeypatch.setattr(publish, "load_history", lambda: [])
+    monkeypatch.setattr(publish, "save_history", lambda h: None)
+    monkeypatch.setattr(publish.youtube, "upload", lambda f, t, d, tags, lang: posted.append(("youtube", lang)) or "v")
+    monkeypatch.setattr(publish.meta, "ig_publish_reel", lambda u, c, o: posted.append(("instagram", c[:2])) or ("i", "u"))
+    monkeypatch.setattr(publish.meta, "th_publish_video", lambda u, c: posted.append(("threads", c[:2])) or ("t", "u"))
+    monkeypatch.setattr(publish, "COMMENT", {k: (lambda *a: None) for k in ("youtube", "instagram", "threads")})
+    monkeypatch.setattr(publish, "captions", lambda ep, lang: {"yt_title": lang, "long": lang, "threads": lang, "tags": []})
+    monkeypatch.setattr(publish, "first_comment", lambda ep, lang: "")
+    ep = {"episode": "e1", "created": "", "paper": {}, "script": {}, "videos": {l: {"file": f"video_{l}.mp4", "cover_offset_ms": 0} for l in ("zh", "en")}}
+    (tmp_path / "episode.json").write_text(json.dumps(ep), encoding="utf-8")
+    publish.publish_episode(tmp_path, "https://x")
+    assert sorted(posted) == [("instagram", "en"), ("instagram", "zh"), ("threads", "zh"), ("youtube", "zh")]
+    # a manual run that names the languages posts them everywhere
+    posted.clear()
+    (tmp_path / "episode.json").write_text(json.dumps(ep), encoding="utf-8")
+    publish.publish_episode(tmp_path, "https://x", langs=["en"])
+    assert sorted(posted) == [("instagram", "en"), ("threads", "en"), ("youtube", "en")]

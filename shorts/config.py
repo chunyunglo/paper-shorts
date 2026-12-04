@@ -38,8 +38,8 @@ def env(name: str, default: str | None = None) -> str | None:
 
 
 def publish_langs() -> tuple[str, ...]:
-    """Languages the channel posts and renders: the PUBLISH_LANGS repo variable, space- or
-    comma-separated (default zh only; English is paused from 2026-11-25 as a growth test)."""
+    """The owner's PUBLISH_LANGS repo variable, space- or comma-separated (default zh). When it is set it
+    wins on every platform; otherwise playbook.langs() decides (the english_platforms field)."""
     raw = env("PUBLISH_LANGS", "zh") or "zh"
     langs = tuple(dict.fromkeys(l for l in re.split(r"[\s,]+", raw) if l in ("zh", "en", "pt")))
     return langs or ("zh",)

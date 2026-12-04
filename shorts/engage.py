@@ -20,11 +20,13 @@ from .safelog import ApiError, log
 from .state import load_history
 
 
-LANGS: tuple[str, ...] | None = None  # None = config.publish_langs() (PUBLISH_LANGS; default zh only)
+LANGS: tuple[str, ...] | None = None  # None = playbook.langs() (PUBLISH_LANGS or the playbook)
 
 
 def langs() -> tuple[str, ...]:
-    return tuple(LANGS) if LANGS else config.publish_langs()
+    from . import playbook  # suggested replies are for Threads
+
+    return tuple(LANGS) if LANGS else playbook.langs("threads")
 PER_LANG = 3  # at most this many suggestions per language
 
 
