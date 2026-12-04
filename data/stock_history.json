@@ -1432,5 +1432,33 @@
     "cost_usd": 0.0737,
     "id": "17908218885670458",
     "url": "https://www.threads.com/@human__behavior__decode/post/DgddYXyiYVK"
+  },
+  {
+    "posted": "2026-12-04T00:33:41+00:00",
+    "platform": "threads",
+    "lang": "zh",
+    "slot": "morning",
+    "kind": "myth_check",
+    "text": "📈 盤前心理學｜都說「天氣好心情好，股市跟著漲」，真的嗎？\n\n這是一篇2004年發表的較早期研究，對象是美國那斯達克（Nasdaq）股票。摘要沒有交代資料的涵蓋期間，所以我們只知道它是舊資料。\n\n研究發現，交易確實很「在地」：公司總部所在的時區，會影響該股票盤中的交易模式；遭遇暴風雪的城市，當地公司的成交量明顯下滑；贖罪日（Yom Kippur）則讓猶太人口多的城市裡的公司成交量降低。\n\n但總部附近的陰天，幾乎找不到影響報酬的證據，也沒有帶來可獲利的交易機會。\n\n這代表：天氣可能改變「有多少人在交易」，不代表它能預測報酬。這是美國的舊研究，不能直接套到台股，以上僅依摘要所述。\n\n（研究分享，不是投資建議）",
+    "why": "上週二才用過天氣與股市的跨國研究，這篇是另一個角度，且同樣是真實交易資料，聚焦在「地點影響交易行為」而不是情緒預測，能帶來新的觀點。",
+    "news": null,
+    "paper": {
+      "id": "doi:10.1017/s0022109000003100",
+      "title": "Weather, Stock Returns, and the Impact of Localized Trading Behavior",
+      "abstract": "We document by several methods that trading in Nasdaq stocks is localized, but find little evidence that cloudy weather in the city in which a company is based affects its returns. The first evidence of localized trading is that the time zone of a company's headquarters affects intraday trading patterns in its stock. Second, firms in blizzard-struck cities see a dramatic trading volume drop compared to firms in other cities. Third, the Yom Kippur holiday dampens trading volume in companies located in cities with high Jewish populations. Despite the strong evidence of localized trading, cloudy conditions near the firm's headquarters do not provide profitable trading opportunities.",
+      "authors": [
+        "Tim Loughran",
+        "Paul Schultz"
+      ],
+      "venue": "Journal of Financial and Quantitative Analysis",
+      "url": "https://doi.org/10.1017/s0022109000003100",
+      "pdf_url": null,
+      "doi": "10.1017/s0022109000003100",
+      "published": "2004",
+      "source": "journal"
+    },
+    "cost_usd": 0.0977,
+    "id": "18401912503163364",
+    "url": "https://www.threads.com/@human__behavior__decode/post/DggbSV9AOt7"
   }
 ]

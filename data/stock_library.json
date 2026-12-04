@@ -430,5 +430,34 @@
     "abstract": "We document by several methods that trading in Nasdaq stocks is localized, but find little evidence that cloudy weather in the city in which a company is based affects its returns. The first evidence of localized trading is that the time zone of a company's headquarters affects intraday trading patterns in its stock. Second, firms in blizzard-struck cities see a dramatic trading volume drop compared to firms in other cities. Third, the Yom Kippur holiday dampens trading volume in companies located in cities with high Jewish populations. Despite the strong evidence of localized trading, cloudy conditions near the firm's headquarters do not provide profitable trading opportunities.",
     "added": "2026-12-03",
     "found_by": "Crossref: weather mood stock returns"
+  },
+  {
+    "id": "doi:10.1111/j.1540-6288.2010.00246.x",
+    "title": "Terrorism and Stock Market Sentiment",
+    "authors": [
+      "Jussi Nikkinen",
+      "Sami Vähämaa"
+    ],
+    "venue": "Financial Review",
+    "published": "2010",
+    "url": "https://doi.org/10.1111/j.1540-6288.2010.00246.x",
+    "pdf_url": null,
+    "abstract": "This paper examines the effects of terrorism on stock market sentiment by focusing on the behavior of expected probability density functions of the FTSE 100 index around terrorist attacks. We find that terrorism has a strong adverse impact on stock market sentiment. In particular, terrorist attacks are found to cause a pronounced downward shift in the expected value of the FTSE 100 index and a significant increase in stock market uncertainty. Furthermore, our results show that the expected FTSE 100 probability densities became significantly more negatively skewed and fat‐tailed in the immediate aftermath of terrorist acts.",
+    "added": "2026-12-04",
+    "found_by": "Crossref: sports sentiment stock market"
+  },
+  {
+    "id": "doi:10.17016/feds.1999.60",
+    "title": "Consumer Sentiment and the Stock Market",
+    "authors": [
+      "Maria Ward Otoo"
+    ],
+    "venue": "Finance and Economics Discussion Series",
+    "published": "1999",
+    "url": "https://doi.org/10.17016/feds.1999.60",
+    "pdf_url": null,
+    "abstract": "This paper examines the relationship between movements in consumer sentiment and stock prices. At the aggregate level, the two share a strong contemporaneous relationship: an increase in equity values boosts sentiment. However, I examined the nature of the relationship between the two. Does an increase in stock prices raise aggregate sentiment because people are wealthier or because they use movements in stock prices as an indicator of future economic activity and potential labor income growth? Using individual observations from the Michigan survey I found results more consistent with the view that people use movements in equity prices as a leading indicator. Although the findings do not rule out a traditional wealth effect, they do raise some questions about the causal role of wealth in aggregate spending.",
+    "added": "2026-12-04",
+    "found_by": "Crossref: sports sentiment stock market"
   }
 ]

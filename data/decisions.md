@@ -5,6 +5,14 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-04
+
+- **股市篇 Stock series** · morning · myth_check · [link](https://www.threads.com/@human__behavior__decode/post/DggbSV9AOt7)
+  - 內容 Text: 📈 盤前心理學｜都說「天氣好心情好，股市跟著漲」，真的嗎？ 這是一篇2004年發表的較早期研究，對象是美國那斯達克（Nasdaq）股票。摘要沒有交代資料的涵蓋期間，所以我們只知道它是舊資料。 研究發現，交易確實很「在地」：公司總部所在的時區…
+  - 論文 Paper: [Weather, Stock Returns, and the Impact of Localized Trading Behavior](https://doi.org/10.1017/s0022109000003100) (Journal of Financial and Quantitative Analysis)
+  - 為什麼 Why: 上週二才用過天氣與股市的跨國研究，這篇是另一個角度，且同樣是真實交易資料，聚焦在「地點影響交易行為」而不是情緒預測，能帶來新的觀點。
+  - 花費 Claude cost: US$0.098
+
 ## 2026-12-03
 
 - **短影音 Short** · [閱讀挑戰後，十二月的書平均變薄 / Reading Challenge: December Books Got Shorter on Average](https://youtube.com/shorts/VUsm7vAAsz4)
