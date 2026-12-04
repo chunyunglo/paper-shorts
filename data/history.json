@@ -13798,5 +13798,404 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261203-when-the-count-becomes-the-goal-how-read",
     "pick_reason": "Uses 37.8 million Goodreads book completions to show that readers with a count-based goal drift toward shorter books as the deadline nears, a concrete, relatable finding that is easy to show in 3-4 visual steps. Signals: Notes favor everyday, easy-to-grasp non-AI behavior with a clear comparison, and Taiwanese viewers relate to personal goals and reading habits; the topic is also far from recent episodes."
+  },
+  {
+    "episode": "20261204-does-celebrity-political-endorsement-dri",
+    "created": "2026-12-04T06:10:06+00:00",
+    "paper": {
+      "id": "arxiv:2612.04658",
+      "title": "Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement",
+      "abstract": "Celebrity political endorsements (CPE) are increasingly common in modern politics, yet causal evidence of their effect on political engagement remains limited. In this study, we evaluate the mobilization effect of Taylor Swift's endorsement of the Democratic presidential candidate, Kamala Harris, during the 2024 presidential election. Using a difference-in-differences design with Reddit data, we match Taylor Swift fans (treatment group) with two groups of control users and compare their political commenting activity before and after the endorsement. At the aggregate level, results were sensitive to the choice of control group: after the endorsement, Swift fans showed no significant change in political engagement relative to r/Music control users, but showed a significant increase relative to other celebrity fan control users. When examined by ideology, the endorsement mobilized both left-leaning and right-leaning fans. The direction of mobilization largely followed fans' pre-existing ideologies: left-leaning fans engaged more in left-leaning communities, while right-leaning fans engaged more in right-leaning communities. Fans without known political ideology, notably, were mobilized into left-leaning communities, signaling potential new engagement in the endorser's political camp. Moreover, mobilization was stronger among fans who were deeply involved in fan communities. These findings provide causal evidence for the impact of CPE.",
+      "authors": [
+        "Siyi Song",
+        "Ashwin Rajadesingan"
+      ],
+      "venue": "arXiv cs.CY",
+      "url": "https://arxiv.org/abs/2612.04658",
+      "pdf_url": "https://arxiv.org/pdf/2612.04658v1",
+      "doi": null,
+      "published": "2026-12-02",
+      "source": "arxiv"
+    },
+    "script": {
+      "title_zh": "泰勒絲挺賀錦麗，粉絲真的動了嗎？",
+      "title_en": "Did Taylor Swift's Endorsement Move Her Fans?",
+      "paper_title_zh": "名人政治背書會推動政治參與嗎？泰勒絲2024年背書的準實驗研究",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "開場",
+          "heading_en": "HOOK",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "粉絲動了嗎？",
+          "big_text_en": "Did fans move?",
+          "lines": [
+            {
+              "zh": "泰勒絲一表態，粉絲就行動了？",
+              "en": "Swift endorsed Harris. Did her fans actually act?"
+            },
+            {
+              "zh": "答案取決於，你拿誰來比。",
+              "en": "The answer depends on who you compare them to."
+            }
+          ]
+        },
+        {
+          "visual": "paper",
+          "heading_zh": "論文",
+          "heading_en": "THE PAPER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "德州大學團隊，發表於國際社群媒體研討會。",
+              "en": "A University of Texas team, at a social media conference."
+            }
+          ]
+        },
+        {
+          "visual": "funnel",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "Reddit 留言",
+            "8萬7千名粉絲"
+          ],
+          "labels_en": [
+            "Reddit comments",
+            "87,617 fans"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "他們看 Reddit 的公開留言，數政治討論版的留言。",
+              "en": "They used public Reddit comments and counted political ones."
+            },
+            {
+              "zh": "粉絲就是：在泰勒絲論壇，留言常被按讚的人。",
+              "en": "Fans were people whose Swift forum comments got upvotes."
+            },
+            {
+              "zh": "一共八萬七千多人。",
+              "en": "That gave about 87,000 fans."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "對照",
+          "heading_en": "COMPARISON",
+          "labels": [
+            "音樂版網友",
+            "其他歌手粉絲",
+            "泰勒絲粉絲"
+          ],
+          "labels_en": [
+            "Music forum",
+            "Other fans",
+            "Swift fans"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "對照組有兩種人。",
+              "en": "They picked two comparison groups."
+            },
+            {
+              "zh": "一種是音樂版網友，一種是其他歌手的粉絲。",
+              "en": "Music forum users, and fans of Ariana Grande, Eminem or BTS."
+            },
+            {
+              "zh": "每位粉絲配一位年資、留言量相近的人。",
+              "en": "Each fan was paired with a user of similar account age and activity."
+            },
+            {
+              "zh": "不過其他歌手粉絲，還是略不如泰勒絲粉絲活躍。",
+              "en": "Still, other singers' fans were a bit less active."
+            }
+          ]
+        },
+        {
+          "visual": "timeline",
+          "heading_zh": "方法",
+          "heading_en": "THE METHOD",
+          "labels": [
+            "前60天",
+            "9月10日",
+            "後60天"
+          ],
+          "labels_en": [
+            "60 days before",
+            "Sept 10",
+            "60 days after"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "然後比較九月十日前後各六十天的政治留言。",
+              "en": "Then they compared political comments 60 days before and after."
+            },
+            {
+              "zh": "選舉讓大家都變多，所以只看粉絲多出來的部分。",
+              "en": "The election lifted everyone, so they looked at fans' extra rise."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [
+            "其他歌手粉絲",
+            "音樂版網友"
+          ],
+          "labels_en": [
+            "Other fans",
+            "Music forum"
+          ],
+          "values": [],
+          "big_text": "多約12.5%",
+          "big_text_en": "About 12.5% more",
+          "lines": [
+            {
+              "zh": "比起其他歌手粉絲，泰勒絲粉絲多留約一成二。",
+              "en": "Versus other singers' fans, Swift fans commented about 12% more."
+            },
+            {
+              "zh": "但跟音樂版網友比，看不出明顯差別。",
+              "en": "Versus music forum users, no clear difference."
+            },
+            {
+              "zh": "表態後頭十五天，兩種比法都看到增加。",
+              "en": "In the first 15 days, both comparisons showed a rise."
+            }
+          ]
+        },
+        {
+          "visual": "echo",
+          "heading_zh": "往哪去",
+          "heading_en": "WHERE TO",
+          "labels": [
+            "同立場",
+            "不同立場"
+          ],
+          "labels_en": [
+            "Same views",
+            "Other views"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "再看立場：偏左粉絲，多去偏左的版留言。",
+              "en": "Left-leaning fans commented more in left-leaning forums."
+            },
+            {
+              "zh": "偏右粉絲也多去偏右版，但人很少，證據較弱。",
+              "en": "Right-leaning fans too, but they're few and the evidence is weaker."
+            },
+            {
+              "zh": "立場是從他們過去逛哪些版來推測的。",
+              "en": "Leanings were guessed from which forums they used before."
+            },
+            {
+              "zh": "多數粉絲沒有已知立場，他們多去了偏左的版。",
+              "en": "Most fans had no known leaning, and drifted to left-leaning forums."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "但書",
+          "heading_en": "CAVEAT",
+          "labels": [
+            "Reddit 留言",
+            "投票"
+          ],
+          "labels_en": [
+            "Reddit comments",
+            "Voting"
+          ],
+          "values": [],
+          "big_text": "不是真的投票",
+          "big_text_en": "Not actual votes",
+          "lines": [
+            {
+              "zh": "但這只是 Reddit 留言，不是真的投票。",
+              "en": "But this is Reddit comments, not actual voting."
+            },
+            {
+              "zh": "沒有已知立場的粉絲，可能本來就偏左。",
+              "en": "Fans with no known leaning may already have leaned left."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "這次多是喚醒",
+          "big_text_en": "Mostly mobilized, not converted",
+          "lines": [
+            {
+              "zh": "這次泰勒絲背書，多半喚醒粉絲原本的立場。",
+              "en": "Swift's endorsement mostly woke up fans' existing views."
+            },
+            {
+              "zh": "但沒有已知立場的粉絲，往左派版靠。",
+              "en": "Fans with no known leaning did move left, though."
+            },
+            {
+              "zh": "想看更多行為研究，請追蹤我們。",
+              "en": "Follow us for more behavior research."
+            }
+          ]
+        }
+      ],
+      "description_zh": "泰勒絲在 2024 年公開支持賀錦麗，她的粉絲有因此變得更常談政治嗎？德州大學團隊用 Reddit 公開留言，拿粉絲跟兩組對照的網友比較。結果要看跟誰比，而且粉絲多半是往原本的立場靠。不過這只是網路留言，不等於真的投票。",
+      "description_en": "In September 2024 Taylor Swift endorsed Kamala Harris. Did her fans start talking more politics? Researchers compared about 87,000 Reddit fans with two control groups before and after. The answer depends on the comparison, and fans mostly moved toward communities matching their existing views.",
+      "hashtags": [
+        "泰勒絲",
+        "TaylorSwift",
+        "政治參與",
+        "Reddit",
+        "名人背書",
+        "行為解碼",
+        "BehaviorDecoded",
+        "選舉"
+      ],
+      "method_summary": "The study treats Taylor Swift's September 10, 2024 Instagram endorsement of Kamala Harris as a quasi-experiment. Using Pushshift and Arctic Shift Reddit data, the authors defined Swift fans as users whose average comment score in r/TaylorSwift or r/Swifties exceeded 1 over the prior 12 months (87,617 users after removing bots and moderators). They built two control groups, r/Music commenters and fans from r/ariheads, r/Eminem and r/bangtan, none of whom commented in the Swift communities, and matched each fan 1:1 on account age, community karma, fan involvement and prior political commenting. Using a difference-in-differences design with negative binomial regression and user fixed effects, they compared daily political comments in the 60 days before and after. Relative to celebrity-fan controls, fans increased political commenting by 12.5%; relative to r/Music controls the change was not significant. In the 15-day window both comparisons showed increases. User ideology was inferred from political subreddit activity and validated against user flairs (80% accuracy); only about 14% of fans had an estimate. Left-leaning fans increased commenting in left-leaning subreddits, right-leaning fans in right-leaning ones, and fans without known ideology in left-leaning ones. Centrist fans showed no change. More fan-community involvement meant a bigger increase.",
+      "limitations": "The study covers one super-celebrity and Reddit users only, who are not representative of all fans or voters. The outcome is political commenting, not voting. Matching on fan involvement was imperfect for the celebrity-fan controls (SMD 0.29), handled with user fixed effects. Ideology is inferred and known for only about 14% of fans, so the move of unknown-ideology fans into left-leaning forums may reflect existing leanings. The right-leaning group is small (937 fans) and its increase was marginal against r/Music controls. Centrist null results are uncertain. Control users may have been exposed to the endorsement, and hidden bots are possible. Results depended on the control group.}</br>",
+      "pt": null,
+      "zh_lines": [
+        [
+          "泰勒絲挺賀錦麗，粉絲有動嗎？",
+          "答案要看你拿誰來比。"
+        ],
+        [
+          "德州大學的團隊，在社群媒體研討會發表。"
+        ],
+        [
+          "用 Reddit 公開留言，數政治留言。",
+          "在泰勒絲討論區留言常被按讚的人，算粉絲。",
+          "這樣抓到約八萬七千個粉絲。"
+        ],
+        [
+          "他們找了兩組對照。",
+          "一組是音樂版的網友，",
+          "另一組是亞莉安娜、阿姆、BTS 的粉絲。",
+          "每位粉絲配一個帳號年資、活躍度相近的人，不過其他歌手的粉絲還是稍微沒那麼活躍。"
+        ],
+        [
+          "再比較九月十日前後各六十天的政治留言。",
+          "選舉會讓大家都變多，所以看粉絲多出來的那截。"
+        ],
+        [
+          "比起其他歌手的粉絲，",
+          "泰勒絲粉絲的政治留言多了約一成二。",
+          "跟音樂版網友比，差異不明顯。",
+          "不過前15天，兩種比法都看到增加。"
+        ],
+        [
+          "左派粉絲，在左派討論區留言變多。",
+          "右派粉絲也是，但人很少，證據比較弱。",
+          "立場是看他們過去常逛哪些討論區猜的。",
+          "多數粉絲看不出立場，他們往左派討論區靠。"
+        ],
+        [
+          "不過這只是 Reddit 留言，不是真的投票。",
+          "看不出立場的粉絲，也可能本來就偏左。"
+        ],
+        [
+          "泰勒絲這次背書，多半是喚醒粉絲原本的立場。",
+          "不過看不出立場的粉絲，確實往左派討論區靠。",
+          "想看更多行為研究，歡迎追蹤我們。"
+        ]
+      ],
+      "icons": [
+        [],
+        [],
+        [
+          "message",
+          "users"
+        ],
+        [
+          "music",
+          "users",
+          "heart"
+        ],
+        [
+          "calendar",
+          "flag",
+          "calendar"
+        ],
+        [
+          "users",
+          "music"
+        ],
+        [
+          "users",
+          "eye"
+        ],
+        [
+          "message",
+          "building-bank"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 81.72,
+        "cover_offset_ms": 5278,
+        "tts": "gemini Achird"
+      },
+      "en": {
+        "file": "video_en.mp4",
+        "duration": 76.98,
+        "cover_offset_ms": 6866,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "gv3GDb-S1sI",
+          "url": "https://youtube.com/shorts/gv3GDb-S1sI"
+        },
+        "instagram": {
+          "id": "18125023937073906",
+          "url": "https://www.instagram.com/reel/DghjYsxPKH1/"
+        },
+        "threads": {
+          "id": "17981340641932833",
+          "url": "https://www.threads.com/@human__behavior__decode/post/DghjgFAJxme"
+        }
+      },
+      "en": {
+        "instagram": {
+          "id": "17959958484292059",
+          "url": "https://www.instagram.com/reel/Dghjo7zh_zD/"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261204-does-celebrity-political-endorsement-dri",
+    "pick_reason": "A difference-in-differences causal study of Taylor Swift's 2024 endorsement on political participation is a concrete, relatable question about real behavior that can be shown in 3-4 visual steps (before/after, treated vs. comparison group). Signals: Notes favor concrete, everyday-feeling topics with a clear comparison, and recent episodes cover AI and music-fandom themes, so a celebrity-influence causal study adds variety."
   }
 ]

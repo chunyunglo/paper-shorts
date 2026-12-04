@@ -7,6 +7,9 @@ Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the we
 
 ## 2026-12-04
 
+- **短影音 Short** · [泰勒絲挺賀錦麗，粉絲真的動了嗎？ / Did Taylor Swift's Endorsement Move Her Fans?](https://youtube.com/shorts/gv3GDb-S1sI)
+  - 論文 Paper: [Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement](https://arxiv.org/abs/2612.04658) (arXiv cs.CY)
+  - 為什麼 Why: A difference-in-differences causal study of Taylor Swift's 2024 endorsement on political participation is a concrete, relatable question about real behavior that can be shown in 3-4 visual steps (before/after, treated vs. comparison group). Signals: Notes favor concrete, everyday-feeling topics with a clear comparison, and recent episodes cover AI and music-fandom themes, so a celebrity-influence causal study adds variety.
 - **自由發文 Free post** · instagram/zh · follow_up · [link](https://www.instagram.com/p/Dgg3tLGEfdS/)
   - 內容 Text: 十二月了。你的年度閱讀目標還差幾本？ 我們這週介紹的一篇研究（arXiv, 2026）用了 UCSD Book Graph，也就是2017年底蒐集的 Goodreads 公開書架。整理後，2008到2016年共有約3,780萬筆「讀完」紀錄…
   - 為什麼 Why: It is early December, the exact window the reading-challenge paper studies, Threads has no room left today, and since the notes say Instagram image posts draw very few views we make just this one timely, non-partisan carousel rather than tying anything to today's mostly political, crime or market headlines.
