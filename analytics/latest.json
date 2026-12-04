@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-02T23:15:56+00:00",
+ "collected_at": "2026-12-04T02:28:06+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 5,
-   "viewCount": 3381,
-   "videoCount": 73
+   "viewCount": 3410,
+   "videoCount": 74
   }
  },
  "notes": [],
@@ -1078,7 +1078,7 @@
    "paper": "Beauty Is Human: When People Love AI-Generated Art, They Think a Human Made It",
    "created": "2026-10-31T06:12:44+00:00",
    "metrics": {
-    "views": 6,
+    "views": 8,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -2281,7 +2281,7 @@
    "paper": "Just the Facts: How Dialogues with AI Reduce Conspiracy Beliefs",
    "created": "2026-11-09T17:06:05+00:00",
    "metrics": {
-    "views": 385,
+    "views": 387,
     "likes": 0,
     "comments": 1,
     "duration": "PT50S",
@@ -2289,7 +2289,7 @@
     "published": "2026-11-09T21:17:35Z",
     "estimatedMinutesWatched": 27,
     "averageViewDuration": 17,
-    "averageViewPercentage": 35.63,
+    "averageViewPercentage": 35.56,
     "shares": 0,
     "subscribersGained": 1
    }
@@ -3997,15 +3997,15 @@
    "paper": "Physical co-presence of workers is linked with the evolution of interfirm networks",
    "created": "2026-11-24T06:13:13+00:00",
    "metrics": {
-    "views": 39,
+    "views": 40,
     "likes": 0,
     "comments": 2,
     "duration": "PT47S",
     "privacy": "public",
     "published": "2026-11-24T11:03:50Z",
     "estimatedMinutesWatched": 4,
-    "averageViewDuration": 25,
-    "averageViewPercentage": 54.79999999999999,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 52.99,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4393,7 +4393,7 @@
    "paper": "The cost of being seen as AI in group bargaining",
    "created": "2026-11-28T06:08:32+00:00",
    "metrics": {
-    "views": 132,
+    "views": 131,
     "likes": 1,
     "comments": 1,
     "duration": "PT1M10S",
@@ -4459,7 +4459,7 @@
    "paper": "Grokipedia stretches the US political spectrum",
    "created": "2026-11-29T06:09:23+00:00",
    "metrics": {
-    "views": 23,
+    "views": 24,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M19S",
@@ -4525,15 +4525,15 @@
    "paper": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
    "created": "2026-11-30T06:40:24+00:00",
    "metrics": {
-    "views": 34,
+    "views": 37,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M18S",
     "privacy": "public",
     "published": "2026-11-30T11:04:03Z",
-    "estimatedMinutesWatched": 8,
-    "averageViewDuration": 29,
-    "averageViewPercentage": 37.77,
+    "estimatedMinutesWatched": 9,
+    "averageViewDuration": 27,
+    "averageViewPercentage": 35.45,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4591,12 +4591,17 @@
    "paper": "Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement",
    "created": "2026-12-01T06:13:18+00:00",
    "metrics": {
-    "views": 5,
+    "views": 3,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M15S",
     "privacy": "public",
-    "published": "2026-12-01T11:03:53Z"
+    "published": "2026-12-01T11:03:53Z",
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 16.11,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4632,7 +4637,7 @@
    "paper": "Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement",
    "created": "2026-12-01T06:13:18+00:00",
    "metrics": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -4652,7 +4657,7 @@
    "paper": "Language use on Twitter reveals a threshold in urban walkability above which sentiment rises",
    "created": "2026-12-02T06:30:40+00:00",
    "metrics": {
-    "views": 14,
+    "views": 42,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M13S",
@@ -4672,13 +4677,13 @@
    "paper": "Language use on Twitter reveals a threshold in urban walkability above which sentiment rises",
    "created": "2026-12-02T06:30:40+00:00",
    "metrics": {
-    "views": 13,
-    "reach": 12,
-    "likes": 0,
+    "views": 17,
+    "reach": 17,
+    "likes": 1,
     "comments": 1,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 1
+    "total_interactions": 2
    }
   },
   {
@@ -4694,6 +4699,67 @@
    "created": "2026-12-02T06:30:40+00:00",
    "metrics": {
     "views": 5,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261203-when-the-count-becomes-the-goal-how-read",
+   "title": "Reading Challenge: December Books Got Shorter on Average",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "youtube",
+   "id": "VUsm7vAAsz4",
+   "url": "https://youtube.com/shorts/VUsm7vAAsz4",
+   "paper": "When the Count Becomes the Goal: How Reading Challenges Shift Readers Toward Shorter Books",
+   "created": "2026-12-03T06:11:06+00:00",
+   "metrics": {
+    "views": 13,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT1M13S",
+    "privacy": "public",
+    "published": "2026-12-03T11:04:09Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261203-when-the-count-becomes-the-goal-how-read",
+   "title": "Reading Challenge: December Books Got Shorter on Average",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "instagram",
+   "id": "18082733951412310",
+   "url": "https://www.instagram.com/reel/Dge-oZ5Cy96/",
+   "paper": "When the Count Becomes the Goal: How Reading Challenges Shift Readers Toward Shorter Books",
+   "created": "2026-12-03T06:11:06+00:00",
+   "metrics": {
+    "views": 122,
+    "reach": 110,
+    "likes": 1,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261203-when-the-count-becomes-the-goal-how-read",
+   "title": "Reading Challenge: December Books Got Shorter on Average",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "threads",
+   "id": "18500246929106045",
+   "url": "https://www.threads.com/@human__behavior__decode/post/Dge-v1Zqekm",
+   "paper": "When the Count Becomes the Goal: How Reading Challenges Shift Readers Toward Shorter Books",
+   "created": "2026-12-03T06:11:06+00:00",
+   "metrics": {
+    "views": 6,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5405,7 +5471,7 @@
    "paper": "20261122-ai-deactivation-reduces-loneliness-and-i",
    "created": "2026-11-22T11:47:38+00:00",
    "metrics": {
-    "views": 20,
+    "views": 21,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -5500,7 +5566,7 @@
    "paper": "The energetic cost of loading classical data in quantum computers",
    "created": "2026-11-11T11:40:33+00:00",
    "metrics": {
-    "views": 17,
+    "views": 19,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5557,7 +5623,7 @@
    "paper": "SkipLane: Write-Once, Conflict-Free Accumulation for Zero-Skipping CNN Engines on FPGAs",
    "created": "2026-11-12T12:07:45+00:00",
    "metrics": {
-    "views": 29,
+    "views": 31,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5861,7 +5927,7 @@
    "paper": "The Costs and Benefits of Leveraged ETFs",
    "created": "2026-11-17T21:29:05+00:00",
    "metrics": {
-    "views": 34,
+    "views": 35,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5880,7 +5946,7 @@
    "paper": "The social signal",
    "created": "2026-11-18T06:46:24+00:00",
    "metrics": {
-    "views": 24,
+    "views": 25,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6089,7 +6155,7 @@
    "paper": "Explaining Realized Returns: Roll's $R^2$ 40 Years Later",
    "created": "2026-11-21T19:53:32+00:00",
    "metrics": {
-    "views": 34,
+    "views": 35,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6184,7 +6250,7 @@
    "paper": "FOREST: Coordinating Tree-based HBF, RRAM, and HBM for Efficient Speculative LLM Inference",
    "created": "2026-11-23T13:58:10+00:00",
    "metrics": {
-    "views": 35,
+    "views": 37,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6393,7 +6459,26 @@
    "paper": "Good Day Sunshine: Stock Returns and the Weather",
    "created": "2026-12-02T20:54:16+00:00",
    "metrics": {
-    "views": 18,
+    "views": 22,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "stock",
+   "episode": "stock-49",
+   "title": "📈 盤前心理學｜都說「天氣好心情好，股市跟著漲」，真的嗎？\n\n這是一篇2004年發表的較早期研究，對象是美國那斯達克（Nasdaq）股票。摘要沒有交代資料的涵蓋",
+   "lang": "zh",
+   "platform": "threads",
+   "id": "18401912503163364",
+   "url": "https://www.threads.com/@human__behavior__decode/post/DggbSV9AOt7",
+   "paper": "Weather, Stock Returns, and the Impact of Localized Trading Behavior",
+   "created": "2026-12-04T00:33:41+00:00",
+   "metrics": {
+    "views": 14,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
