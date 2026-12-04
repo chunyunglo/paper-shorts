@@ -25,7 +25,7 @@ on:
         options: [prepare, publish, delete]
         default: prepare
       langs:
-        description: "publish: which videos (space-separated: zh en); empty = the PUBLISH_LANGS repo variable (default zh)"
+        description: "publish: which videos, on every platform (space-separated: zh en); empty = PUBLISH_LANGS, else the playbook per platform"
         default: ""
       episode:
         description: "prepare: remake this published episode instead of picking a new paper; delete: the episode to remove"
@@ -61,7 +61,7 @@ jobs:
       TTS_VOICE_ZH: ${{ vars.TTS_VOICE_ZH }}
       TTS_VOICE_EN: ${{ vars.TTS_VOICE_EN }}
       TTS_VOICE_PT: ${{ vars.TTS_VOICE_PT }}
-      # only these languages are rendered (English paused: no en video, so none in the review issue)
+      # the languages rendered: PUBLISH_LANGS if set, else every language the playbook posts somewhere
       PUBLISH_LANGS: ${{ vars.PUBLISH_LANGS }}
       UNPAYWALL_EMAIL: ${{ secrets.ALERT_EMAIL_TO }}
     steps:
@@ -172,13 +172,18 @@ jobs:
     env:
       GITHUB_TOKEN: ${{ github.token }}
       GH_TOKEN: ${{ github.token }}
-      # scheduled runs post the languages in the repo variable PUBLISH_LANGS (default: zh only).
-      # English is paused from 2026-11-25 as a growth test: one language per account gives the
-      # recommendation systems a clear audience. Set PUBLISH_LANGS to "zh en" to bring it back.
-      # The en video is still rendered every day, so a manual run can post it.
-      LANGS: ${{ github.event_name != 'schedule' && inputs.langs || vars.PUBLISH_LANGS || 'zh' }}
+      # which videos go where: the playbook's english_platforms (state branch; the weekly review may change
+      # it), unless the owner sets the repo variable PUBLISH_LANGS (then those languages on every platform)
+      # or a manual run names them
+      LANGS: ${{ github.event_name != 'schedule' && inputs.langs || vars.PUBLISH_LANGS || '' }}
     steps:
       - uses: actions/checkout@v4
+      - name: Load the playbook (posting languages)
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          ref: state
+          path: state
       - uses: ./.github/actions/setup
       - name: Publish approved episodes
         env:

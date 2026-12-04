@@ -64,7 +64,10 @@ def captions(ep: dict, lang: str) -> dict[str, str]:
 def publish_episode(folder: Path, video_base_url: str, only: list[str] | None = None,
                     langs: list[str] | None = None) -> None:
     """video_base_url: the release download URL prefix; files are video_<lang>.mp4 under it.
+    langs: post only these videos, everywhere; None = per platform as the playbook says (english_platforms).
     After each post, a first comment with the full citation goes under it."""
+    from .. import playbook  # imported here: playbook -> analytics -> publish
+
     ep = json.loads((folder / "episode.json").read_text(encoding="utf-8"))
     targets = only or ["youtube", "instagram", "threads"]
     posts = ep.setdefault("posts", {})
@@ -84,6 +87,8 @@ def publish_episode(folder: Path, video_base_url: str, only: list[str] | None = 
 
         def attempt(name, fn):
             if name not in targets or name in done:
+                return
+            if not langs and lang not in playbook.langs(name):  # e.g. English on Instagram only
                 return
             try:
                 done[name] = fn()
