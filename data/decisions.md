@@ -7,6 +7,10 @@ Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the we
 
 ## 2026-12-04
 
+- **自由發文 Free post** · instagram/zh · follow_up · [link](https://www.instagram.com/p/Dgg3tLGEfdS/)
+  - 內容 Text: 十二月了。你的年度閱讀目標還差幾本？ 我們這週介紹的一篇研究（arXiv, 2026）用了 UCSD Book Graph，也就是2017年底蒐集的 Goodreads 公開書架。整理後，2008到2016年共有約3,780萬筆「讀完」紀錄…
+  - 為什麼 Why: It is early December, the exact window the reading-challenge paper studies, Threads has no room left today, and since the notes say Instagram image posts draw very few views we make just this one timely, non-partisan carousel rather than tying anything to today's mostly political, crime or market headlines.
+  - 根據的集數 Based on: 20261203-when-the-count-becomes-the-goal-how-read
 - **股市篇 Stock series** · morning · myth_check · [link](https://www.threads.com/@human__behavior__decode/post/DggbSV9AOt7)
   - 內容 Text: 📈 盤前心理學｜都說「天氣好心情好，股市跟著漲」，真的嗎？ 這是一篇2004年發表的較早期研究，對象是美國那斯達克（Nasdaq）股票。摘要沒有交代資料的涵蓋期間，所以我們只知道它是舊資料。 研究發現，交易確實很「在地」：公司總部所在的時區…
   - 論文 Paper: [Weather, Stock Returns, and the Impact of Localized Trading Behavior](https://doi.org/10.1017/s0022109000003100) (Journal of Financial and Quantitative Analysis)

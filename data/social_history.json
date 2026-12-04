@@ -548,5 +548,19 @@
     "why": "這是今天的新集數，頻道筆記建議每支新短片搭一則中文 Threads follow-up，這次用數字開頭來輪流；Instagram 圖文因平均只有約 2 次觀看而維持暫停；今天唯一相關的西班牙選舉頭條屬於黨派議題，不適合當新聞鉤。",
     "id": "18581771830076903",
     "url": "https://www.threads.com/@human__behavior__decode/post/Dga-jkHHb3z"
+  },
+  {
+    "posted": "2026-12-04T04:41:24+00:00",
+    "platform": "instagram",
+    "lang": "zh",
+    "kind": "follow_up",
+    "episodes": [
+      "20261203-when-the-count-becomes-the-goal-how-read"
+    ],
+    "text": "十二月了。你的年度閱讀目標還差幾本？\n\n我們這週介紹的一篇研究（arXiv, 2026）用了 UCSD Book Graph，也就是2017年底蒐集的 Goodreads 公開書架。整理後，2008到2016年共有約3,780萬筆「讀完」紀錄，來自61萬多位讀者。\n\nGoodreads 在2011年1月推出年度「閱讀挑戰」：先說好今年要讀幾本，每本書都算一本。研究者比較同一位讀者在十二月讀完的書和他其他的書，看挑戰上線前後有沒有變化。\n\n發現：\n・上線前，十二月讀完的書約短2.1%\n・上線後，約短5.3%\n・上線後「多出來」的縮短，愈接近12月31日愈大；到最後一天，比上線前的模式多短約7.5%\n・其他月份的月底沒有類似變化\n\n但要注意：書架資料看不出誰真的參加挑戰、目標訂多少，所以這是所有讀者的平均。紀錄只顯示標記了什麼，不代表實際讀了多久。挑戰同時包含目標、進度顯示、共同期限，研究分不出哪一部分在起作用。\n\n完整介紹在我們的短片，論文連結：https://arxiv.org/abs/2612.03133\n\n#行為解碼 #閱讀 #Goodreads #行為科學 #研究",
+    "news": null,
+    "why": "It is early December, the exact window the reading-challenge paper studies, Threads has no room left today, and since the notes say Instagram image posts draw very few views we make just this one timely, non-partisan carousel rather than tying anything to today's mostly political, crime or market headlines.",
+    "id": "18101854730404234",
+    "url": "https://www.instagram.com/p/Dgg3tLGEfdS/"
   }
 ]
