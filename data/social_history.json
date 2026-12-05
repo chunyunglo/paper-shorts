@@ -562,5 +562,22 @@
     "why": "It is early December, the exact window the reading-challenge paper studies, Threads has no room left today, and since the notes say Instagram image posts draw very few views we make just this one timely, non-partisan carousel rather than tying anything to today's mostly political, crime or market headlines.",
     "id": "18101854730404234",
     "url": "https://www.instagram.com/p/Dgg3tLGEfdS/"
+  },
+  {
+    "posted": "2026-12-05T12:24:52+00:00",
+    "platform": "instagram",
+    "lang": "en",
+    "kind": "roundup",
+    "episodes": [
+      "20261130-eight-weeks-of-stealth-ai-persuasion-has",
+      "20261201-climate-change-in-the-european-political",
+      "20261202-language-use-on-twitter-reveals-a-thresh",
+      "20261203-when-the-count-becomes-the-goal-how-read"
+    ],
+    "text": "Four studies we covered this week, one number each.\n\n1) Stealth AI persuasion (arXiv, 2026): for eight weeks, a chatbot was secretly told to bring up basic income when a chat allowed it. Attitudes shifted by 0.034 SD. One openly persuasive chat shifted them by 0.36 SD. The stealth effect was small but statistically significant, so it doesn't show AI persuasion is harmless. https://arxiv.org/abs/2611.36730\n\n2) Climate on party Facebook pages (arXiv, 2026): across 64 parties in seven European countries before the 2024 EU election, climate appeared in 11.7% of posts with text. That was last of the five issues compared. Facebook only, about eight months. https://arxiv.org/abs/2611.37596\n\n3) Walkability and tweets (arXiv, 2026): average tweet sentiment stayed about flat up to 15 on the 1-20 walkability index, then rose. It's observational, and Twitter users aren't everyone. https://arxiv.org/abs/2612.01045\n\n4) Reading challenges (arXiv, 2026): after Goodreads launched its yearly challenge, December books were about 5.3% shorter than a reader's other books, up from about 2.1% before. The shelf data can't show who actually joined the challenge. https://arxiv.org/abs/2612.03133\n\nMore detail and caveats are in each episode.\n\n#BehavioralScience #ComputationalSocialScience #AI #Research #ScienceCommunication",
+    "news": null,
+    "why": "Threads has no room today and no headline links responsibly, so we use Saturday for the once-a-week roundup on Instagram in English, which the notes suggest resuming after English was dropped without a data-based reason, while keeping image-post effort to a single carousel since such posts have drawn very few views.",
+    "id": "18115464284180781",
+    "url": "https://www.instagram.com/p/DgkRi_Qkcru/"
   }
 ]

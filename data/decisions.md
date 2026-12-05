@@ -7,6 +7,10 @@ Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the we
 
 ## 2026-12-05
 
+- **自由發文 Free post** · instagram/en · roundup · [link](https://www.instagram.com/p/DgkRi_Qkcru/)
+  - 內容 Text: Four studies we covered this week, one number each. 1) Stealth AI persuasion (arXiv, 2026): for eight weeks, a chatbot w…
+  - 為什麼 Why: Threads has no room today and no headline links responsibly, so we use Saturday for the once-a-week roundup on Instagram in English, which the notes suggest resuming after English was dropped without a data-based reason, while keeping image-post effort to a single carousel since such posts have drawn very few views.
+  - 根據的集數 Based on: 20261130-eight-weeks-of-stealth-ai-persuasion-has, 20261201-climate-change-in-the-european-political, 20261202-language-use-on-twitter-reveals-a-thresh, 20261203-when-the-count-becomes-the-goal-how-read
 - **短影音 Short** · [AI聊陰謀論，自己信的說法比對照組低7分 / Can an AI Chat Cool Conspiracy Theories as They Spread?](https://youtube.com/shorts/REVfJB0z25o)
   - 論文 Paper: [Reducing belief in conspiracy theories as they unfold using large language models](https://www.pnas.org/doi/abs/10.1073/pnas.2628011123?af=R) (PNAS)
   - 為什麼 Why: A computational study using LLM dialogues to reduce conspiracy belief as it spreads after real events is concrete, easy to show in 3-4 steps, and tied to everyday misinformation. Signals: Notes say a past conspiracy-talk short was the top YouTube performer, and recent political and AI-persuasion topics differ enough, so this fits a topic with demonstrated interest; the episode on stealth AI persuasion is related but distinct.
