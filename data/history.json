@@ -14197,5 +14197,399 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261204-does-celebrity-political-endorsement-dri",
     "pick_reason": "A difference-in-differences causal study of Taylor Swift's 2024 endorsement on political participation is a concrete, relatable question about real behavior that can be shown in 3-4 visual steps (before/after, treated vs. comparison group). Signals: Notes favor concrete, everyday-feeling topics with a clear comparison, and recent episodes cover AI and music-fandom themes, so a celebrity-influence causal study adds variety."
+  },
+  {
+    "episode": "20261205-reducing-belief-in-conspiracy-theories-a",
+    "created": "2026-12-05T06:15:00+00:00",
+    "paper": {
+      "id": "doi:10.1073/pnas.2628011123",
+      "title": "Reducing belief in conspiracy theories as they unfold using large language models",
+      "abstract": "Proceedings of the National Academy of Sciences, Volume 123, Issue 48, December 2026. SignificanceThe rapid emergence of conspiracy theories following major events poses urgent challenges for democracy and public trust. Using the 2024 assassination attempts on Donald Trump and the 2025 assassination of Charlie Kirk as case studies, we show ...",
+      "authors": [
+        "Thomas H. Costello",
+        "Nathaniel Rabb",
+        "Michael Nicholas Stagnaro",
+        "Gordon Pennycook",
+        "David G. Rand"
+      ],
+      "venue": "PNAS",
+      "url": "https://www.pnas.org/doi/abs/10.1073/pnas.2628011123?af=R",
+      "pdf_url": "https://arxiv.org/pdf/2608.06151",
+      "doi": "10.1073/pnas.2628011123",
+      "published": "2026-11-23",
+      "source": "journal"
+    },
+    "script": {
+      "title_zh": "AI聊陰謀論，自己信的說法比對照組低7分",
+      "title_en": "Can an AI Chat Cool Conspiracy Theories as They Spread?",
+      "paper_title_zh": "運用大型語言模型，在陰謀論形成的當下降低人們的相信程度",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "結論",
+          "heading_en": "THE ANSWER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "比對照少約7分",
+          "big_text_en": "~7 pts vs control",
+          "lines": [
+            {
+              "zh": "聊陰謀論的人，信心比對照組低約7分。",
+              "en": "An AI chat left people 7 points less sure than a control group."
+            },
+            {
+              "zh": "這類剛冒出的謠言，研究怎麼測？",
+              "en": "So how do you test this on rumors still unfolding?"
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "事件",
+          "heading_en": "THE EVENTS",
+          "labels": [
+            "川普遇刺",
+            "柯克遇害",
+            "網路謠言"
+          ],
+          "labels_en": [
+            "Trump attempt",
+            "Kirk killing",
+            "Online rumors"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "川普遇刺和柯克被殺後約一週，他們就開始實驗。",
+              "en": "A week after the attempt on Trump and the killing of Charlie Kirk."
+            },
+            {
+              "zh": "當時真相不明，網路上謠言卻滿天飛。",
+              "en": "Little was known, yet rumors spread fast online."
+            }
+          ]
+        },
+        {
+          "visual": "funnel",
+          "heading_zh": "對象",
+          "heading_en": "WHO",
+          "labels": [
+            "所有參加者",
+            "懷疑有陰謀"
+          ],
+          "labels_en": [
+            "All participants",
+            "Suspected a plot"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "美國成年人先用自己的話，寫下對事件的看法。",
+              "en": "US adults first wrote their own thoughts about the event."
+            },
+            {
+              "zh": "AI讀完他們的回答，挑出懷疑有陰謀的人。",
+              "en": "An AI read the answers and picked those who suspected a plot."
+            },
+            {
+              "zh": "他們也替自己那套說法的可信度，打0到100分。",
+              "en": "They also rated how true their own theory seemed, 0 to 100."
+            }
+          ]
+        },
+        {
+          "visual": "experiment",
+          "heading_zh": "實驗",
+          "heading_en": "THE TEST",
+          "labels": [
+            "貓還是狗",
+            "AI破解對話"
+          ],
+          "labels_en": [
+            "Cats or dogs",
+            "AI debunk chat"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "接著隨機分組：一組跟AI聊他們相信的陰謀論。",
+              "en": "Then they were split at random. One group chatted with an AI about their theory."
+            },
+            {
+              "zh": "平均聊了約七分鐘。",
+              "en": "The chat lasted about seven minutes on average."
+            },
+            {
+              "zh": "對照組跟AI爭論貓和狗哪個比較好。",
+              "en": "A control group argued with the AI about cats versus dogs."
+            },
+            {
+              "zh": "第三組只讀一份查證過的事實清單。",
+              "en": "A third group just read a fact-checked list."
+            }
+          ]
+        },
+        {
+          "visual": "chat",
+          "heading_zh": "AI",
+          "heading_en": "THE AI",
+          "labels": [
+            "還不清楚",
+            "你的證據？",
+            "查可靠來源"
+          ],
+          "labels_en": [
+            "Not yet known",
+            "Your evidence?",
+            "Check sources"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "AI拿到一份查證過的事實，但案情還有很多空白。",
+              "en": "The AI got a fact-checked brief, but much was still unknown."
+            },
+            {
+              "zh": "所以它常提醒：還不知道，不等於有陰謀。",
+              "en": "So it often said: not knowing yet isn't proof of a plot."
+            },
+            {
+              "zh": "也會反問你有什麼證據，建議多看可靠來源。",
+              "en": "It asked for your evidence and urged checking reliable sources."
+            },
+            {
+              "zh": "柯克案資訊較多，AI就更常直接拿事實反駁。",
+              "en": "In the Kirk case more was known, so it leaned on facts."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "結果",
+          "heading_en": "THE RESULT",
+          "labels": [
+            "AI破解對話",
+            "貓狗對照"
+          ],
+          "labels_en": [
+            "AI debunk chat",
+            "Cats or dogs"
+          ],
+          "values": [],
+          "big_text": "比貓狗組少約7分",
+          "big_text_en": "~7 points lower than control",
+          "lines": [
+            {
+              "zh": "結果，聊過陰謀論的人，對自己那套說法的信心掉得比較多。",
+              "en": "Those who chatted about their theory lost more confidence in it."
+            },
+            {
+              "zh": "比聊貓狗的對照組，約多降七分，滿分一百。",
+              "en": "About 7 points more than the cats-and-dogs group, out of 100."
+            },
+            {
+              "zh": "比只讀事實清單的人，也多降約六分。",
+              "en": "And about 6 points more than people who only read the fact list."
+            },
+            {
+              "zh": "兩起事件的結果都很像。",
+              "en": "Both events showed the same pattern."
+            }
+          ]
+        },
+        {
+          "visual": "timeline",
+          "heading_zh": "之後",
+          "heading_en": "LATER",
+          "labels": [
+            "實驗當天",
+            "一到兩個月後"
+          ],
+          "labels_en": [
+            "Test day",
+            "1-2 months later"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "一到兩個月後，研究者又問了其中一些人。",
+              "en": "One to two months later, they asked some of the same people again."
+            },
+            {
+              "zh": "川普再遇刺，聊過的人較少說真相會被藏起來。",
+              "en": "After a second Trump attempt, they less often said truth stays hidden."
+            },
+            {
+              "zh": "柯克那批的結果不一致，而且只是兩個案例。",
+              "en": "For the Kirk group it was mixed. And it's only two cases."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "REMEMBER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "兩個美國案例，有幫助",
+          "big_text_en": "In two US cases, a chat helped",
+          "lines": [
+            {
+              "zh": "這兩起美國事件裡，對話讓懷疑的人少信一點。",
+              "en": "In these two US cases, a chat made doubters believe a bit less."
+            },
+            {
+              "zh": "追蹤行為解碼，下次繼續拆解研究。",
+              "en": "Follow for more studies on human behavior."
+            }
+          ]
+        }
+      ],
+      "description_zh": "川普遇刺和柯克遇害後約一週，謠言滿天飛。研究團隊讓原本起疑的美國成年人跟AI聊自己的陰謀論，結果他們對那個說法的信心，比對照組多掉了約7分。一到兩個月後的追蹤結果好壞參半，而且只有兩個案例，不能當成通則。",
+      "description_en": "About a week after the attempt on Trump and the killing of Charlie Kirk, rumors spread while little was known. In this study, US adults who suspected a plot chatted with an AI. They ended up about 7 points less sure of their own theory (out of 100) than a cats-versus-dogs control group, and about 6 points less sure than people who read a fact list. The follow-up evidence was weaker and mixed.",
+      "hashtags": [
+        "陰謀論",
+        "AI對話",
+        "假訊息",
+        "行為科學",
+        "ConspiracyTheories",
+        "Misinformation",
+        "AI",
+        "BehaviorDecoded"
+      ],
+      "method_summary": "The team ran two online experiments with US adults recruited through CloudResearch, one in the days after the July 2024 attempt on Donald Trump (about 3 to 11 days later) and one about a week after the September 2025 killing of Charlie Kirk. Participants described their views in their own words, and GPT-4o classified who held or leaned toward a conspiracy belief (472 in Experiment 1, 1,042 in Experiment 2). They rated how true their own theory was (0-100) and answered questions about cover-ups, hidden factors and trust in the official account. They were randomly assigned to a debunking dialogue with an LLM (Gemini), a static fact-checked list, or an irrelevant dialogue about cats versus dogs. The debunking LLM was given a curated fact base about the event. Dialogues averaged about 6.9 minutes. Compared with the irrelevant dialogue, the debunking dialogue lowered belief in participants' own theory by about 7 points in both studies, and by about 6 points compared with the fact list. Coding of the AI's sentences showed more emphasis on epistemic caution, questions and credible sources in the Trump case, where little was known, and more classic fact-based argument in the Kirk case. Follow-ups after one to two months showed that those debunked were less likely to say only a few powerful people would know the truth about a second Trump attempt, and less likely to say the truth would be hidden from most people, but results were mixed after the Kirk study.",
+      "limitations": "The paper presents two case studies of US events and participants who already leaned conspiratorial, so it cannot say the approach works for every unfolding event or for real conspiracies. The Trump study was not pre-registered. The chat did not raise trust in the official account for the Trump event, where no clear official account existed. Follow-up effects were suggestive: the Kirk follow-up showed no effect on beliefs about the later shooting, and a generic-belief effect vanished after weighting for who returned. The study did not randomly vary which persuasion strategies the AI used.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "自己的陰謀論，比對照組少信約7分",
+          "可是謠言還在燒，這要怎麼測？"
+        ],
+        [
+          "川普遇刺、柯克被槍殺，過了大約一週。",
+          "當時知道的很少，網路謠言卻傳很快。"
+        ],
+        [
+          "美國成年人先用自己的話，寫下對事件的看法。",
+          "AI讀完回答，挑出懷疑有陰謀的人。",
+          "他們還要給自己信的那個說法打0到100分。"
+        ],
+        [
+          "接著隨機分組。一組跟AI聊自己的陰謀論。",
+          "對話平均約七分鐘。",
+          "對照組跟AI爭論貓狗哪個好。",
+          "第三組只看一份查證過的事實清單。"
+        ],
+        [
+          "AI拿到一份查證過的資料，但很多事還不明朗。",
+          "所以它常說：還不知道，不等於有陰謀。",
+          "它會問你的證據，也勸你看可靠的來源。",
+          "柯克案資訊比較多，AI就多拿事實來講。"
+        ],
+        [
+          "聊自己陰謀論的人，對它的信心掉得比較多。",
+          "比貓狗組多掉約7分，滿分100。",
+          "比只看事實清單的人，也多掉約6分。",
+          "兩起事件都是這個樣子。"
+        ],
+        [
+          "一到兩個月後，研究團隊再問了一部分人。",
+          "川普第二次遇襲，聊過的人比較少說",
+          "真相只有少數權貴知道，或會瞞著多數人",
+          "柯克那組結果參差，而且只有兩個案例。"
+        ],
+        [
+          "這兩起美國事件裡，起疑的人聊完少信一點。",
+          "想看更多人類行為的研究，記得追蹤。"
+        ]
+      ],
+      "icons": [
+        [],
+        [
+          "target",
+          "skull",
+          "world-www"
+        ],
+        [
+          "users",
+          "spy"
+        ],
+        [
+          "cat",
+          "robot"
+        ],
+        [
+          "help-circle",
+          "search",
+          "link"
+        ],
+        [
+          "robot",
+          "dog"
+        ],
+        [
+          "calendar",
+          "history"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 72.31,
+        "cover_offset_ms": 6650,
+        "tts": "gemini Achird"
+      },
+      "en": {
+        "file": "video_en.mp4",
+        "duration": 74.47,
+        "cover_offset_ms": 7572,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "REVfJB0z25o",
+          "url": "https://youtube.com/shorts/REVfJB0z25o"
+        },
+        "instagram": {
+          "id": "18174177826475507",
+          "url": "https://www.instagram.com/reel/DgkIJqrN55P/"
+        },
+        "threads": {
+          "id": "17885011410631365",
+          "url": "https://www.threads.com/@human__behavior__decode/post/DgkIP8sBGx8"
+        }
+      },
+      "en": {
+        "instagram": {
+          "id": "18346473241272011",
+          "url": "https://www.instagram.com/reel/DgkIZAUo1xm/"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261205-reducing-belief-in-conspiracy-theories-a",
+    "pick_reason": "A computational study using LLM dialogues to reduce conspiracy belief as it spreads after real events is concrete, easy to show in 3-4 steps, and tied to everyday misinformation. Signals: Notes say a past conspiracy-talk short was the top YouTube performer, and recent political and AI-persuasion topics differ enough, so this fits a topic with demonstrated interest; the episode on stealth AI persuasion is related but distinct.",
+    "news": {
+      "title": "France, U.K. call Russia's claim of annexation discussion a \"crude attempt at disinformation\"",
+      "source": "CBS News",
+      "published": "2026-12-04",
+      "region": "US",
+      "link": "The paper examines conspiracy theories that emerge after major events and how to counter them, which relates to disinformation claims in the news."
+    }
   }
 ]

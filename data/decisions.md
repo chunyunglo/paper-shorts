@@ -5,6 +5,13 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-05
+
+- **短影音 Short** · [AI聊陰謀論，自己信的說法比對照組低7分 / Can an AI Chat Cool Conspiracy Theories as They Spread?](https://youtube.com/shorts/REVfJB0z25o)
+  - 論文 Paper: [Reducing belief in conspiracy theories as they unfold using large language models](https://www.pnas.org/doi/abs/10.1073/pnas.2628011123?af=R) (PNAS)
+  - 為什麼 Why: A computational study using LLM dialogues to reduce conspiracy belief as it spreads after real events is concrete, easy to show in 3-4 steps, and tied to everyday misinformation. Signals: Notes say a past conspiracy-talk short was the top YouTube performer, and recent political and AI-persuasion topics differ enough, so this fits a topic with demonstrated interest; the episode on stealth AI persuasion is related but distinct.
+  - 時事 News hook: France, U.K. call Russia's claim of annexation discussion a "crude attempt at disinformation" (CBS News). The paper examines conspiracy theories that emerge after major events and how to counter them, which relates to disinformation claims in the news.
+
 ## 2026-12-04
 
 - **股市篇 Stock series** · evening · question · [link](https://www.threads.com/@human__behavior__decode/post/DgipmnFgTp_)
