@@ -1487,5 +1487,32 @@
     "cost_usd": 0.132,
     "id": "17957132184084443",
     "url": "https://www.threads.com/@human__behavior__decode/post/DgipmnFgTp_"
+  },
+  {
+    "posted": "2026-12-05T21:01:22+00:00",
+    "platform": "threads",
+    "lang": "zh",
+    "slot": "evening",
+    "kind": "question",
+    "text": "🌙 盤後研究室｜讀了一堆頭條，預測會更準嗎？\n\n有篇研究用嚴格的樣本外規則檢驗：把 4,843 則新聞標題轉成情緒分數，加進一般價格特徵，預測兩檔美股的隔天報酬。分數只用已公開的舊新聞，參數只用訓練期資料。\n\n在 2019–2020 年 476 個樣本外交易日，加入情緒分數後，預測誤差變動不到 0.6%，檢定也看不出差異（p 值皆大於 0.6）。合併樣本中，沒有模型能顯著贏過「預測報酬為零」。\n\n另一個提醒：標籤以「中性」為主時，永遠猜中性就有 74% 準確率，平衡準確率卻只有 0.33。\n\n這不代表新聞沒用：樣本只有兩檔股票、標題與詞典式分數，且是 2019–2020 年。研究測的是模型，不是人，但值得自問：我們的「更有把握」，有變得更準嗎？\n\n（研究分享，不是投資建議）",
+    "why": "近期盤後題偏抽象的市場機制，這則改問讀者自己如何解讀資訊，且避開近日已用過的情緒、天氣與基金主題；週末後也不硬掛新聞。",
+    "news": null,
+    "paper": {
+      "id": "arxiv:2611.40394",
+      "title": "Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels",
+      "abstract": "Does news sentiment help predict stock returns? This paper tests a simple idea on market data: add a causal headline-sentiment signal to a standard set of price-based features and check, under strict out-of-sample rules, whether next-day return forecasts improve. Sentiment is zero when there is no news and otherwise carried forward with exponential decay after a one-day publication lag, so it never uses future information. Using 4,843 headlines and daily prices for NVIDIA (NVDA) and JPMorgan Chase (JPM), every threshold, scaler and hyperparameter is fitted on training data only, and models are evaluated on expanding walk-forward windows against a random-walk forecast, a historical mean, AR(1), ridge regression and LightGBM. Over 476 out-of-sample days in 2019-2020, no model beats the zero-return forecast with statistical confidence on the pooled sample, and adding sentiment changes mean squared error by less than 0.6% in either direction (all p-values above 0.6). The only significant gain over the random walk is for NVDA with linear models, concentrated in the 2020 market crash. A long/short rule on the ridge forecasts earns a large return for NVDA over a short, unusual period but loses money for JPM. On a three-class market-impact label, a majority-class rule reaches 74% accuracy but only 0.33 balanced accuracy, showing why accuracy alone is misleading. The pipeline is short, fully reproducible, and ends with concrete extensions.",
+      "authors": [
+        "Sohom Mandal"
+      ],
+      "venue": "arXiv q-fin.TR",
+      "url": "https://arxiv.org/abs/2611.40394",
+      "pdf_url": "https://arxiv.org/pdf/2611.40394v1",
+      "doi": null,
+      "published": "2026-11-30",
+      "source": "arxiv"
+    },
+    "cost_usd": 0.1457,
+    "id": "18064394369658929",
+    "url": "https://www.threads.com/@human__behavior__decode/post/DglMl4yI2_X"
   }
 ]

@@ -7,6 +7,11 @@ Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the we
 
 ## 2026-12-05
 
+- **股市篇 Stock series** · evening · question · [link](https://www.threads.com/@human__behavior__decode/post/DglMl4yI2_X)
+  - 內容 Text: 🌙 盤後研究室｜讀了一堆頭條，預測會更準嗎？ 有篇研究用嚴格的樣本外規則檢驗：把 4,843 則新聞標題轉成情緒分數，加進一般價格特徵，預測兩檔美股的隔天報酬。分數只用已公開的舊新聞，參數只用訓練期資料。 在 2019–2020 年 476…
+  - 論文 Paper: [Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels](https://arxiv.org/abs/2611.40394) (arXiv q-fin.TR)
+  - 為什麼 Why: 近期盤後題偏抽象的市場機制，這則改問讀者自己如何解讀資訊，且避開近日已用過的情緒、天氣與基金主題；週末後也不硬掛新聞。
+  - 花費 Claude cost: US$0.146
 - **自由發文 Free post** · instagram/en · roundup · [link](https://www.instagram.com/p/DgkRi_Qkcru/)
   - 內容 Text: Four studies we covered this week, one number each. 1) Stealth AI persuasion (arXiv, 2026): for eight weeks, a chatbot w…
   - 為什麼 Why: Threads has no room today and no headline links responsibly, so we use Saturday for the once-a-week roundup on Instagram in English, which the notes suggest resuming after English was dropped without a data-based reason, while keeping image-post effort to a single carousel since such posts have drawn very few views.
