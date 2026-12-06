@@ -71,8 +71,9 @@ class Playbook(BaseModel):
         "deep", description="deep = the method is the heart of the video and gets the most time; brief = only "
         "what a viewer needs to believe the finding, 2 method scenes at most")
     ending: Literal["follow", "loop"] = Field(
-        "follow", description="follow = takeaway, then a short line inviting viewers to follow; loop = the "
-        "last line leads straight back into the first line so a replay feels seamless, no follow line")
+        "follow", description="follow = takeaway, then a short line pointing to the usable tip in the first comment "
+        "and asking viewers to save the video; loop = the last line leads straight back into the first line so a "
+        "replay feels seamless, no call-to-action line (the end card still points to the comment)")
     # ---- shorts: which papers
     # "major" from 2026-12-02: growth experiment (topics close to a Taiwanese viewer's own life);
     # judge on 12-16 against the 14 episodes before, by YouTube views and average view percentage
@@ -403,7 +404,7 @@ def script_notes(fmt: str) -> str:
                    "drop secondary steps. Use the time saved for a clearer finding, not more scenes.")
     if pb.ending == "loop":
         out.append("Ending: the takeaway's last spoken line leads straight back into the hook's first line, so "
-                   "the video feels seamless when it replays. Do NOT add a line inviting viewers to follow.")
+                   "the video feels seamless when it replays. Do NOT add a call-to-action line (save, follow, comments).")
     return "" if not out else ("\n\nChannel playbook (set by the weekly review; follow it over the structure "
                                "above where they differ, the accuracy rules still win):\n- " + "\n- ".join(out))
 

@@ -102,7 +102,8 @@ class Renderer:
                                          "pt": script.pt.paper_title if script.pt else ""}.get(lang) or paper["title"],
                          "logo": logo(150 * visuals.S)}
         self._header_cache: dict[int, Image.Image] = {}
-        self.cards = brand.Cards(self.bg, logo(300), lang)
+        share = {"zh": script.share_zh, "en": script.share_en}.get(lang, "") if script.keep_zh else ""
+        self.cards = brand.Cards(self.bg, logo(300), lang, share.strip())
 
     @property
     def duration(self) -> float:

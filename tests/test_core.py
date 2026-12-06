@@ -115,6 +115,35 @@ def test_citation_comment():
     assert first_comment({"paper": paper}, "pt").startswith("📄 Artigo")
 
 
+def test_tip_leads_the_first_comment_and_the_caption():
+    paper = json.loads((FIX / "paper.json").read_text())
+    script = json.loads((FIX / "script.json").read_text())
+    script.update(keep_zh="自我檢查：今天滑手機前，先問自己想找什麼？", keep_en="Self-check: what are you looking for?",
+                  share_zh="總說只是隨便滑滑的朋友", share_en="the friend who is 'just scrolling'")
+    ep = {"paper": paper, "script": script}
+    zh = first_comment(ep, "zh")
+    assert zh.startswith("📌 自我檢查") and "📄 論文出處" in zh
+    assert first_comment(ep, "pt").startswith("📄 Artigo")  # no Portuguese tip: citation only
+    cap = captions(ep, "zh")
+    assert "📤 轉給總說只是隨便滑滑的朋友" in cap["long"] and "📌" in cap["threads"]
+    assert len(cap["threads"]) <= 500
+    old = {"paper": paper, "script": json.loads((FIX / "script.json").read_text())}
+    assert "📌" not in captions(old, "zh")["long"] and first_comment(old, "zh").startswith("📄")
+
+
+def test_outro_card_shows_the_share_rows_only_with_a_tip():
+    from PIL import Image
+    from shorts import brand
+    bg, logo = Image.new("RGB", (1080, 1920), (246, 239, 227)), Image.new("RGBA", (300, 300), (0, 0, 0, 255))
+    assert brand.Cards(bg, logo, "zh").cta == []
+    cards = brand.Cards(bg, logo, "zh", "總說只是隨便滑滑的朋友")
+    assert cards.cta[-1] == "轉給總說只是隨便滑滑的朋友"
+    assert cards.outro(2.0).size == (1080, 1920)
+    long_en = brand.Cards(bg, logo, "en", "the friend who asks AI who is right after every single fight")
+    assert long_en.outro(2.0).size == (1080, 1920)
+    assert brand.Cards(bg, logo, "pt", "x").cta == []
+
+
 @pytest.mark.parametrize("text,kind", [("OK", "approve"), ("沒問題", "approve"), ("不要上", "reject"),
                                        ("第三段講太快", "feedback"), ("ok 但標題要改", "feedback")])
 def test_review_comment_kind(text, kind):
@@ -358,6 +387,7 @@ def test_write_shortens_a_script_over_the_narration_budget(monkeypatch):
                               scenes=[scene("hook", line), scene("paper", line)] +
                                      [scene("icons", line) for _ in range(4)] + [scene("takeaway", line)],
                               description_zh="d", description_en="d", hashtags=["a"],
+                              keep_zh="k", keep_en="k", share_zh="s", share_en="s",
                               method_summary="m", limitations="l")
 
     monkeypatch.setattr(sm.llm, "ask", lambda *a, **k: sm.PaperOutput(script=draft(long_line)))
