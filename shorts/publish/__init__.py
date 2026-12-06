@@ -39,8 +39,23 @@ def citation(p: dict) -> str:
     return f"{ref.strip()} {link}"
 
 
+KEEP = {"zh": "📌 留言區有今天就能用的小工具，先收藏", "en": "📌 A tip you can use today is in the comments. Save this"}
+SHARE = {"zh": "📤 轉給{}", "en": "📤 Send this to {}"}
+
+
+def _keep(ep: dict, lang: str) -> tuple[str, str]:
+    """The episode's usable tip and who to send it to, in this language ('' for old episodes and pt)."""
+    s = ep.get("script") or {}
+    if lang not in ("zh", "en"):
+        return "", ""
+    return (s.get(f"keep_{lang}") or "").strip(), (s.get(f"share_{lang}") or "").strip()
+
+
 def first_comment(ep: dict, lang: str) -> str:
-    return f"{CITE_LABEL[lang]}\n{citation(ep['paper'])}"
+    """The usable tip on top (what the video and the caption point to), then the paper citation."""
+    cite = f"{CITE_LABEL[lang]}\n{citation(ep['paper'])}"
+    keep, _ = _keep(ep, lang)
+    return f"📌 {keep}\n\n{cite}" if keep else cite
 
 
 def captions(ep: dict, lang: str) -> dict[str, str]:
@@ -53,9 +68,13 @@ def captions(ep: dict, lang: str) -> dict[str, str]:
     cite = f"{who}({p['published'][:4]}). {p['title']}. {p['venue']}."
     title = {"zh": s["title_zh"], "en": s["title_en"], "pt": pt.get("title")}[lang]
     desc = {"zh": s["description_zh"], "en": s["description_en"], "pt": pt.get("description")}[lang]
-    long = f"{title}\n\n{desc}\n\n📄 {cite}\n{p['url']}\n\n{DISCLOSURE[lang]}\n{OTHER[lang]}\n\n{tags}"
+    keep, share = _keep(ep, lang)
+    cta = (f"\n\n{KEEP[lang]}" + (f"\n{SHARE[lang].format(share)}" if share else "")) if keep else ""
+    long = f"{title}\n\n{desc}{cta}\n\n📄 {cite}\n{p['url']}\n\n{DISCLOSURE[lang]}\n{OTHER[lang]}\n\n{tags}"
     ai_tag = AI_TAG[lang]
-    short = f"{title}\n\n{desc}\n\n📄 {p['url']}\n{ai_tag}"
+    short = f"{title}\n\n{desc}{cta}\n\n📄 {p['url']}\n{ai_tag}"
+    if len(short) > 490:
+        short = f"{title}{cta}\n\n📄 {p['url']}\n{ai_tag}"
     if len(short) > 490:
         short = f"{title}\n\n📄 {p['url']}\n{ai_tag}"
     return {"yt_title": title[:90] + " #Shorts", "long": long, "threads": short, "tags": hashtags}
@@ -65,7 +84,7 @@ def publish_episode(folder: Path, video_base_url: str, only: list[str] | None = 
                     langs: list[str] | None = None) -> None:
     """video_base_url: the release download URL prefix; files are video_<lang>.mp4 under it.
     langs: post only these videos, everywhere; None = per platform as the playbook says (english_platforms).
-    After each post, a first comment with the full citation goes under it."""
+    After each post, a first comment with the usable tip and the full citation goes under it."""
     from .. import playbook  # imported here: playbook -> analytics -> publish
 
     ep = json.loads((folder / "episode.json").read_text(encoding="utf-8"))
@@ -96,7 +115,7 @@ def publish_episode(folder: Path, video_base_url: str, only: list[str] | None = 
                 log(f"{name} ({lang}): FAILED - {exc}")
                 failed.append(f"{name}/{lang}")
                 return
-            try:  # the citation comment is nice to have; a failure here does not fail the post
+            try:  # the tip/citation comment is nice to have; a failure here does not fail the post
                 COMMENT[name](done[name]["id"], first_comment(ep, lang))
             except (ApiError, SystemExit, KeyError) as exc:
                 log(f"{name} ({lang}): citation comment failed - {exc}")

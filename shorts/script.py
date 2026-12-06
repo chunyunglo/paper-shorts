@@ -43,6 +43,21 @@ class ScriptDraft(BaseModel):
     description_zh: str = Field(description="2-4 sentence Traditional Chinese video description")
     description_en: str = Field(description="2-4 sentence English video description")
     hashtags: list[str] = Field(description="5-8 hashtags without the # sign, mixing Chinese and English")
+    keep_zh: str = Field(description="One small thing a viewer can use today, drawn honestly from the finding, in "
+                                     "Traditional Chinese (Taiwan), 30-160 characters. It is posted as the first comment "
+                                     "and the video points to it, so it must be worth saving. Start with a short label "
+                                     "for its kind, then the thing itself: 「自我檢查：…」 (one question to ask "
+                                     "yourself), 「下次試試：…」 (one concrete thing to say or do), or 「給 AI 的指令：…」 "
+                                     "(a prompt to paste into ChatGPT). Never medical, legal or financial advice, and "
+                                     "never promise an effect the paper does not show")
+    keep_en: str = Field(description="The same thing in natural English, at most 220 characters, starting with "
+                                     "'Self-check:', 'Try this:' or 'Prompt for your AI:'")
+    share_zh: str = Field(description="Who a viewer should send this video to, as a phrase that follows 「轉給」, "
+                                      "naming a specific, recognizable kind of friend tied to this topic, e.g. "
+                                      "「每次吵架都先問AI的朋友」「總說自己只是隨便滑滑的朋友」; at most 14 characters, "
+                                      "never mocking a group")
+    share_en: str = Field(description="The same as a phrase that follows 'Send this to', e.g. 'the friend who asks AI "
+                                      "who's right after every fight'; at most 50 characters")
     method_summary: str = Field(description="English summary of the method, data, and main findings for answering viewer questions later (120-250 words)")
     limitations: str = Field(description="English summary of limitations / what the paper does NOT show (40-120 words)")
 
@@ -78,6 +93,11 @@ class ZhVersion(BaseModel):
 
 
 class Script(ScriptDraft):
+    # empty in episodes made before these existed; the video then ends on the follow card
+    keep_zh: str = ""
+    keep_en: str = ""
+    share_zh: str = ""
+    share_en: str = ""
     pt: Localized | None = None
     # the Chinese narration, scene by scene, written on its own (see write_zh); when empty, the Chinese
     # half of each Line is spoken (episodes made before this existed)
@@ -126,7 +146,9 @@ readable at a glance; the English and pt big text are just as short.
 """
 
 _CLASSIC_END = """7. the finding, and one honest caveat.
-8. takeaway: one sentence to remember (big_text), then one short line inviting viewers to follow (no schedule or paper count; the fixed end card shows it).
+8. takeaway: one sentence to remember (big_text), then one short line saying the keep item (keep_zh / keep_en) is in the comments and \
+to save the video (e.g. "留言區有一題自我檢查，先收藏" / "There's a quick self-check in the comments. Save this."). \
+No follow request, schedule or paper count: the fixed end card shows those.
 
 """
 
@@ -151,8 +173,9 @@ inside a method line ("東京大學團隊用了…").
 
 _ANSWER_FIRST_END = """5. the finding in a little more detail (only what the hook did not already say) and one \
 honest caveat. One scene, 1-3 lines.
-6. takeaway: one sentence to remember (big_text), then one short line inviting viewers to follow (no \
-schedule or paper count; the fixed end card shows it).
+6. takeaway: one sentence to remember (big_text), then one short line saying the keep item (keep_zh / keep_en) is in the comments \
+and to save the video (e.g. "留言區有一題自我檢查，先收藏" / "There's a quick self-check in the comments. Save \
+this."). No follow request, schedule or paper count: the fixed end card shows those.
 In total 5-9 scenes.
 
 """
@@ -631,6 +654,8 @@ so list every material problem:
 design, generalizing beyond the sample, dropped hedges), or a finding the paper does not report;
 - a scene whose Chinese lines and English lines state different facts;
 - a news hook that adds facts not in the headline or implies the study examined that event;
+- a keep item (keep_zh / keep_en) that claims an effect the paper does not show, or gives medical, legal or \
+financial advice;
 - anything defamatory, hateful, partisan, or mocking real people or groups.
 Do not nitpick style. If there is nothing material, return an empty list."""
 

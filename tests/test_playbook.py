@@ -38,7 +38,7 @@ def test_defaults_keep_todays_behaviour(state):
 def test_applied_change_reaches_the_pipelines(state):
     lines = pbm.apply(pbm.Proposal(check="c", changes=[change("ending", "loop"), change("threads_daily_cap", 3)]), NOW)
     assert all(l.startswith("- ✅") for l in lines)
-    assert "Do NOT add a line inviting viewers to follow" in pbm.script_notes("answer_first")
+    assert "Do NOT add a call-to-action line" in pbm.script_notes("answer_first")
     assert threads_budget.daily_cap() == 3
     assert "## 2026-12-20" in (state / "playbook_log.md").read_text(encoding="utf-8")
 
