@@ -67,8 +67,10 @@ class Playbook(BaseModel):
         "either", description="classic format only: the hook's first line is a question about the viewer's own "
         "behavior, the striking result stated as a tension, or either (whichever fits). answer_first always "
         "opens on the result")
+    # "brief" from 2026-12-06: the owner found the videos hard to follow; scripts had grown to ~25 lines with
+    # 4-5 method scenes. Judge with the clarity changes (PR for "make short videos easier to understand")
     method_depth: Literal["deep", "brief"] = Field(
-        "deep", description="deep = the method is the heart of the video and gets the most time; brief = only "
+        "brief", description="deep = the method is the heart of the video and gets the most time; brief = only "
         "what a viewer needs to believe the finding, 2 method scenes at most")
     ending: Literal["follow", "loop"] = Field(
         "follow", description="follow = takeaway, then a short line pointing to the usable tip in the first comment "
@@ -399,6 +401,9 @@ def script_notes(fmt: str) -> str:
         out.append("Hook line 1 is a direct question about the viewer's own behavior, not a statement.")
     elif fmt == "classic" and pb.hook_style == "result":
         out.append("Hook line 1 states the striking result itself as a tension, not a question.")
+    if pb.method_depth == "deep":
+        out.append("How they found out is the heart of this episode and gets the most time, still told as "
+                   "picturable steps in plain words.")
     if pb.method_depth == "brief":
         out.append("Keep the method to at most 2 scenes with only what a viewer needs to believe the finding; "
                    "drop secondary steps. Use the time saved for a clearer finding, not more scenes.")
