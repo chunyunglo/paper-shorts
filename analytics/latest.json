@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-05T09:41:07+00:00",
+ "collected_at": "2026-12-06T09:22:10+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 5,
-   "viewCount": 3466,
-   "videoCount": 75
+   "viewCount": 3551,
+   "videoCount": 76
   }
  },
  "notes": [],
@@ -3581,7 +3581,7 @@
    "paper": "Asymmetric rhetorical strategies drive partisanship in television news",
    "created": "2026-11-20T06:22:22+00:00",
    "metrics": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -3758,8 +3758,8 @@
    "paper": "AI Deactivation Reduces Loneliness and Increases Social Interaction",
    "created": "2026-11-22T06:09:27+00:00",
    "metrics": {
-    "views": 109,
-    "reach": 103,
+    "views": 114,
+    "reach": 104,
     "likes": 3,
     "comments": 1,
     "saved": 0,
@@ -3956,8 +3956,8 @@
    "paper": "The Times They Are A-Changin': Tracking Global Trends through the Lens of Web Search",
    "created": "2026-11-23T06:18:51+00:00",
    "metrics": {
-    "views": 2,
-    "reach": 3,
+    "views": 3,
+    "reach": 4,
     "likes": 1,
     "comments": 1,
     "saved": 0,
@@ -4022,8 +4022,8 @@
    "paper": "Physical co-presence of workers is linked with the evolution of interfirm networks",
    "created": "2026-11-24T06:13:13+00:00",
    "metrics": {
-    "views": 131,
-    "reach": 117,
+    "views": 133,
+    "reach": 118,
     "likes": 1,
     "comments": 1,
     "saved": 0,
@@ -4088,8 +4088,8 @@
    "paper": "Physical co-presence of workers is linked with the evolution of interfirm networks",
    "created": "2026-11-24T06:13:13+00:00",
    "metrics": {
-    "views": 74,
-    "reach": 72,
+    "views": 79,
+    "reach": 73,
     "likes": 1,
     "comments": 1,
     "saved": 1,
@@ -4154,8 +4154,8 @@
    "paper": "Political Orientation and Participation in Prediction Markets: Large Stakes Converge, Small Stakes Diverge",
    "created": "2026-11-25T06:07:52+00:00",
    "metrics": {
-    "views": 35,
-    "reach": 34,
+    "views": 36,
+    "reach": 35,
     "likes": 2,
     "comments": 1,
     "saved": 0,
@@ -4220,8 +4220,8 @@
    "paper": "Political Orientation and Participation in Prediction Markets: Large Stakes Converge, Small Stakes Diverge",
    "created": "2026-11-25T06:07:52+00:00",
    "metrics": {
-    "views": 56,
-    "reach": 55,
+    "views": 57,
+    "reach": 56,
     "likes": 1,
     "comments": 1,
     "saved": 0,
@@ -4286,8 +4286,8 @@
    "paper": "Before They Were Cool: Do Early Fans Abandon Artists Who Suddenly Become Popular? Evidence from Online Music Listening",
    "created": "2026-11-26T06:07:57+00:00",
    "metrics": {
-    "views": 19,
-    "reach": 18,
+    "views": 20,
+    "reach": 19,
     "likes": 2,
     "comments": 1,
     "saved": 0,
@@ -4327,7 +4327,7 @@
    "paper": "Proverbs As A Window On Collective Prescriptions",
    "created": "2026-11-27T06:10:15+00:00",
    "metrics": {
-    "views": 28,
+    "views": 29,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M19S",
@@ -4352,8 +4352,8 @@
    "paper": "Proverbs As A Window On Collective Prescriptions",
    "created": "2026-11-27T06:10:15+00:00",
    "metrics": {
-    "views": 122,
-    "reach": 116,
+    "views": 123,
+    "reach": 117,
     "likes": 3,
     "comments": 1,
     "saved": 0,
@@ -4419,7 +4419,7 @@
    "created": "2026-11-28T06:08:32+00:00",
    "metrics": {
     "views": 33,
-    "reach": 31,
+    "reach": 32,
     "likes": 0,
     "comments": 1,
     "saved": 0,
@@ -4637,7 +4637,7 @@
    "paper": "Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement",
    "created": "2026-12-01T06:13:18+00:00",
    "metrics": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -4657,15 +4657,15 @@
    "paper": "Language use on Twitter reveals a threshold in urban walkability above which sentiment rises",
    "created": "2026-12-02T06:30:40+00:00",
    "metrics": {
-    "views": 28,
+    "views": 46,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M13S",
     "privacy": "public",
     "published": "2026-12-02T11:04:00Z",
-    "estimatedMinutesWatched": 8,
-    "averageViewDuration": 44,
-    "averageViewPercentage": 60.9,
+    "estimatedMinutesWatched": 9,
+    "averageViewDuration": 32,
+    "averageViewPercentage": 44.63,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4723,12 +4723,17 @@
    "paper": "When the Count Becomes the Goal: How Reading Challenges Shift Readers Toward Shorter Books",
    "created": "2026-12-03T06:11:06+00:00",
    "metrics": {
-    "views": 25,
+    "views": 15,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M13S",
     "privacy": "public",
-    "published": "2026-12-03T11:04:09Z"
+    "published": "2026-12-03T11:04:09Z",
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 13,
+    "averageViewPercentage": 18.52,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4784,7 +4789,7 @@
    "paper": "Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement",
    "created": "2026-12-04T06:10:06+00:00",
    "metrics": {
-    "views": 28,
+    "views": 54,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M22S",
@@ -4804,8 +4809,8 @@
    "paper": "Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement",
    "created": "2026-12-04T06:10:06+00:00",
    "metrics": {
-    "views": 200,
-    "reach": 174,
+    "views": 208,
+    "reach": 182,
     "likes": 5,
     "comments": 1,
     "saved": 0,
@@ -4845,13 +4850,95 @@
    "paper": "Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement",
    "created": "2026-12-04T06:10:06+00:00",
    "metrics": {
-    "views": 151,
-    "reach": 137,
+    "views": 153,
+    "reach": 139,
     "likes": 0,
     "comments": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 1
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261205-reducing-belief-in-conspiracy-theories-a",
+   "title": "Can an AI Chat Cool Conspiracy Theories as They Spread?",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "youtube",
+   "id": "REVfJB0z25o",
+   "url": "https://youtube.com/shorts/REVfJB0z25o",
+   "paper": "Reducing belief in conspiracy theories as they unfold using large language models",
+   "created": "2026-12-05T06:15:00+00:00",
+   "metrics": {
+    "views": 79,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT1M13S",
+    "privacy": "public",
+    "published": "2026-12-05T11:03:33Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261205-reducing-belief-in-conspiracy-theories-a",
+   "title": "Can an AI Chat Cool Conspiracy Theories as They Spread?",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "instagram",
+   "id": "18174177826475507",
+   "url": "https://www.instagram.com/reel/DgkIJqrN55P/",
+   "paper": "Reducing belief in conspiracy theories as they unfold using large language models",
+   "created": "2026-12-05T06:15:00+00:00",
+   "metrics": {
+    "views": 112,
+    "reach": 102,
+    "likes": 3,
+    "comments": 1,
+    "saved": 1,
+    "shares": 0,
+    "total_interactions": 5
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261205-reducing-belief-in-conspiracy-theories-a",
+   "title": "Can an AI Chat Cool Conspiracy Theories as They Spread?",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "threads",
+   "id": "17885011410631365",
+   "url": "https://www.threads.com/@human__behavior__decode/post/DgkIP8sBGx8",
+   "paper": "Reducing belief in conspiracy theories as they unfold using large language models",
+   "created": "2026-12-05T06:15:00+00:00",
+   "metrics": {
+    "views": 4,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261205-reducing-belief-in-conspiracy-theories-a",
+   "title": "Can an AI Chat Cool Conspiracy Theories as They Spread?",
+   "lang": "en",
+   "format": "answer_first",
+   "platform": "instagram",
+   "id": "18346473241272011",
+   "url": "https://www.instagram.com/reel/DgkIZAUo1xm/",
+   "paper": "Reducing belief in conspiracy theories as they unfold using large language models",
+   "created": "2026-12-05T06:15:00+00:00",
+   "metrics": {
+    "views": 34,
+    "reach": 30,
+    "likes": 1,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2
    }
   },
   {
@@ -5644,6 +5731,26 @@
    }
   },
   {
+   "kind": "social",
+   "episode": "social-40",
+   "title": "Four studies we covered this week, one number each.\n\n1) Stealth AI persuasion (a",
+   "lang": "en",
+   "platform": "instagram",
+   "id": "18115464284180781",
+   "url": "https://www.instagram.com/p/DgkRi_Qkcru/",
+   "paper": "20261130-eight-weeks-of-stealth-ai-persuasion-has, 20261201-climate-change-in-the-european-political, 20261202-language-use-on-twitter-reveals-a-thresh, 20261203-when-the-count-becomes-the-goal-how-read",
+   "created": "2026-12-05T12:24:52+00:00",
+   "metrics": {
+    "views": 1,
+    "reach": 1,
+    "likes": 1,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1
+   }
+  },
+  {
    "kind": "stock",
    "episode": "stock-0",
    "title": "📈 盤前心理學｜帳上一檔股票小賺，另一檔還套著。今天只能賣一檔，你的手會先伸向哪一檔？\n\n有篇研究用台灣的真實交易紀錄看了這件事。研究者分析台灣證交所截至199",
@@ -5730,7 +5837,7 @@
    "paper": "SkipLane: Write-Once, Conflict-Free Accumulation for Zero-Skipping CNN Engines on FPGAs",
    "created": "2026-11-12T12:07:45+00:00",
    "metrics": {
-    "views": 32,
+    "views": 33,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5749,7 +5856,7 @@
    "paper": "The cross-section of speculator skill: Evidence from day trading",
    "created": "2026-11-12T20:33:52+00:00",
    "metrics": {
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6167,7 +6274,7 @@
    "paper": "Sure Enough to Share? Overconfidence in GenAI Video Discernment is Associated with Sharing Intentions",
    "created": "2026-11-20T06:32:36+00:00",
    "metrics": {
-    "views": 13,
+    "views": 14,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6243,7 +6350,7 @@
    "paper": "From power to spectrum: an off-the-shelf photodiode turned into a spectrometer by its bias alone",
    "created": "2026-11-21T12:01:22+00:00",
    "metrics": {
-    "views": 28,
+    "views": 29,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6357,7 +6464,7 @@
    "paper": "FOREST: Coordinating Tree-based HBF, RRAM, and HBM for Efficient Speculative LLM Inference",
    "created": "2026-11-23T13:58:10+00:00",
    "metrics": {
-    "views": 37,
+    "views": 38,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6603,6 +6710,25 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgipmnFgTp_",
    "paper": "Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test",
    "created": "2026-12-04T21:18:08+00:00",
+   "metrics": {
+    "views": 21,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "stock",
+   "episode": "stock-51",
+   "title": "🌙 盤後研究室｜讀了一堆頭條，預測會更準嗎？\n\n有篇研究用嚴格的樣本外規則檢驗：把 4,843 則新聞標題轉成情緒分數，加進一般價格特徵，預測兩檔美股的隔天報酬",
+   "lang": "zh",
+   "platform": "threads",
+   "id": "18064394369658929",
+   "url": "https://www.threads.com/@human__behavior__decode/post/DglMl4yI2_X",
+   "paper": "Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels",
+   "created": "2026-12-05T21:01:22+00:00",
    "metrics": {
     "views": 21,
     "likes": 0,
