@@ -7,6 +7,11 @@ Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the we
 
 ## 2026-12-06
 
+- **股市篇 Stock series** · evening · question · [link](https://www.threads.com/@human__behavior__decode/post/DgnxSZAifl-)
+  - 內容 Text: 🌙 盤後研究室｜AI 在美國公司文件裡出現的次數暴增，但「已經在用」的比例卻掉了將近一半。 有研究分析 2017–2025 年曾屬標普 500 的公司 SEC 文件（年報、季報、8-K），比較 2017–2022 與 2023–2025 兩…
+  - 論文 Paper: [The AI Disclosure Paradox: Operational Disclosure and the Rise of Corporate AI Narratives](https://arxiv.org/abs/2611.33201) (arXiv cs.CY)
+  - 為什麼 Why: A self-reading question about how investors interpret disclosures, different from this morning's study; it fits the notes' advice to favor how readers interpret information, and avoids the abstract mechanism topics and the weather topic of recent days.
+  - 花費 Claude cost: US$0.182
 - **短影音 Short** · [搭乘比例沒變，馬德里開車多12% / Same Transit Share, 12% More Driving in Madrid](https://youtube.com/shorts/lIv2PlUnz4E)
   - 論文 Paper: [Forecasting metropolitan modal split through machine learning: an aggregate hybrid model from mobile phone data based on accessibility and territorial typology in Madrid](https://arxiv.org/abs/2612.05408) (arXiv physics.soc-ph)
   - 為什麼 Why: It uses Madrid mobile-phone origin-destination data and machine learning to forecast how people choose to travel, a relatable daily-commute topic that fits a 3-4 step visual explanation. Signals: Notes say the Tokyo commuter-train short drew the largest Instagram reach and favor concrete everyday non-AI topics, so a commuting-choice paper fits; AI-related topics are well covered in recent episodes.

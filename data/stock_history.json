@@ -1514,5 +1514,32 @@
     "cost_usd": 0.1457,
     "id": "18064394369658929",
     "url": "https://www.threads.com/@human__behavior__decode/post/DglMl4yI2_X"
+  },
+  {
+    "posted": "2026-12-06T21:00:39+00:00",
+    "platform": "threads",
+    "lang": "zh",
+    "slot": "evening",
+    "kind": "question",
+    "text": "🌙 盤後研究室｜AI 在美國公司文件裡出現的次數暴增，但「已經在用」的比例卻掉了將近一半。\n\n有研究分析 2017–2025 年曾屬標普 500 的公司 SEC 文件（年報、季報、8-K），比較 2017–2022 與 2023–2025 兩段期間。研究發現，提到 AI 的段落每百份文件增加 6.3 倍，明確寫出「目前已在使用」的段落只增加 3.3 倍，占比從 25.76% 降到 13.45%。多出來的部分，大多是籠統或難以歸類的說法，不是計畫或試行。\n\n這不代表公司在說謊：說「在用」的段落其實變多了，只是被更多討論稀釋。其餘段落也可能是風險或評估，而且研究量的是公司「寫了什麼」，沒有驗證實際做了什麼。\n\n你讀財報或新聞時，怎麼分辨一家公司「現在在做」和「說以後要做」？\n\n（研究分享，不是投資建議）",
+    "why": "A self-reading question about how investors interpret disclosures, different from this morning's study; it fits the notes' advice to favor how readers interpret information, and avoids the abstract mechanism topics and the weather topic of recent days.",
+    "news": null,
+    "paper": {
+      "id": "arxiv:2611.33201",
+      "title": "The AI Disclosure Paradox: Operational Disclosure and the Rise of Corporate AI Narratives",
+      "abstract": "AI-related corporate disclosure can expand while becoming less concentrated on current use. Across U.S. SEC filings from 2017 to 2025, AI-related passage intensity increased 6.3-fold between 2017-2022 and 2023-2025, whereas corrected operational-disclosure intensity increased 3.3-fold. The operational share fell from 25.76% to 13.45%; approximately 89% of the net increase in passage intensity fell outside the operational category. The decline persists within sectors and filing types and in 10-K-only analysis. These estimates combine frozen language-model predictions for 26,279 AI-related passages with an audit of 1,000 annotated passages. The findings distinguish growth in organizational attention from growth in implementation-specific claims: more operational disclosure can coexist with a substantially lower operational share. Operational disclosure was thus diluted, not displaced, by nonoperational disclosure. Reading corporate technology narratives therefore requires attention to both disclosure intensity and the organizational state described.",
+      "authors": [
+        "Abdullah Karasan"
+      ],
+      "venue": "arXiv cs.CY",
+      "url": "https://arxiv.org/abs/2611.33201",
+      "pdf_url": "https://arxiv.org/pdf/2611.33201v1",
+      "doi": null,
+      "published": "2026-11-17",
+      "source": "arxiv"
+    },
+    "cost_usd": 0.182,
+    "id": "17929954530444060",
+    "url": "https://www.threads.com/@human__behavior__decode/post/DgnxSZAifl-"
   }
 ]
