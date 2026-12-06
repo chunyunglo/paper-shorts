@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-06
+
+- **短影音 Short** · [搭乘比例沒變，馬德里開車多12% / Same Transit Share, 12% More Driving in Madrid](https://youtube.com/shorts/lIv2PlUnz4E)
+  - 論文 Paper: [Forecasting metropolitan modal split through machine learning: an aggregate hybrid model from mobile phone data based on accessibility and territorial typology in Madrid](https://arxiv.org/abs/2612.05408) (arXiv physics.soc-ph)
+  - 為什麼 Why: It uses Madrid mobile-phone origin-destination data and machine learning to forecast how people choose to travel, a relatable daily-commute topic that fits a 3-4 step visual explanation. Signals: Notes say the Tokyo commuter-train short drew the largest Instagram reach and favor concrete everyday non-AI topics, so a commuting-choice paper fits; AI-related topics are well covered in recent episodes.
+
 ## 2026-12-05
 
 - **股市篇 Stock series** · evening · question · [link](https://www.threads.com/@human__behavior__decode/post/DglMl4yI2_X)

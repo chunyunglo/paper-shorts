@@ -14591,5 +14591,402 @@
       "region": "US",
       "link": "The paper examines conspiracy theories that emerge after major events and how to counter them, which relates to disinformation claims in the news."
     }
+  },
+  {
+    "episode": "20261206-forecasting-metropolitan-modal-split-thr",
+    "created": "2026-12-06T06:15:57+00:00",
+    "paper": {
+      "id": "arxiv:2612.05408",
+      "title": "Forecasting metropolitan modal split through machine learning: an aggregate hybrid model from mobile phone data based on accessibility and territorial typology in Madrid",
+      "abstract": "Transport mode choice forecasting in metropolitan areas remains a challenge requiring data-intensive methodologies. This paper proposes a framework to build aggregate models by separating urban form and accessibility conditions, to estimate modal split at small areas from mobile phone origin-destination data. The use of accessibility and territorial typology to infer travel behaviour is tested, addressing two problems of planning practice: the reliance on costly individual survey data in classic logit models, and the lack of modal labels in mobile phone data. In the Madrid region, 1,259 transport analysis zones are profiled into six territorial types by urban morphology and socioeconomics. Location is introduced through a competitive accessibility indicator, multimodal spatial availability, which feeds a random forest conditioned on territorial type to predict motorised mode shares. The 2018 Household Mobility Survey provides the ground truth to calibrate and validate the model out of sample against a classical individual logit and aggregate benchmarks, and mobile phone data extend its estimates to 2025. Aggregate models approach the accuracy of the individual logit at zone level without microdata and outperform it at municipal and ring scales, and the accessibility improvement required to reduce car kilometres differs about fourfold between types. A single survey, combined with passive data, can thus support modal split estimation beyond the survey year, although behavioural change still requires new surveys. In Madrid, modal shares remain stable between 2018 and 2025, while daily car kilometres grow by about six million (+12%), faster than population, reflecting growing car dependency: a sustainability concern that modal shares alone conceal.",
+      "authors": [
+        "Carlos Marigil Alba",
+        "Gustavo Romanillos Arroyo"
+      ],
+      "venue": "arXiv physics.soc-ph",
+      "url": "https://arxiv.org/abs/2612.05408",
+      "pdf_url": "https://arxiv.org/pdf/2612.05408v1",
+      "doi": null,
+      "published": "2026-12-03",
+      "source": "arxiv"
+    },
+    "script": {
+      "title_zh": "搭乘比例沒變，馬德里開車多12%",
+      "title_en": "Same Transit Share, 12% More Driving in Madrid",
+      "paper_title_zh": "以機器學習預測都會運具比例：馬德里手機資料的可及性與地域類型混合模型",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "重點",
+          "heading_en": "THE HOOK",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "開車多12%",
+          "big_text_en": "12% more driving",
+          "lines": [
+            {
+              "zh": "比例沒變，開車卻多12%？",
+              "en": "Same car share, 12% more driving?"
+            },
+            {
+              "zh": "只靠舊調查加手機資料，怎麼估出來的？",
+              "en": "Here's how they estimated it from an old survey and phone data."
+            }
+          ]
+        },
+        {
+          "visual": "paper",
+          "heading_zh": "研究",
+          "heading_en": "THE STUDY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "馬德里大學團隊的預印本，還沒經同行審查。",
+              "en": "A Madrid university team's preprint, not yet peer reviewed."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "手機資料",
+            "2018問卷",
+            "開車",
+            "大眾運輸"
+          ],
+          "labels_en": [
+            "Phone data",
+            "2018 survey",
+            "Car",
+            "Public transit"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "手機資料知道人去哪，卻不知道怎麼去。",
+              "en": "Phone data shows where people go, but not how they get there."
+            },
+            {
+              "zh": "只有2018年的問卷，記錄了開車還是搭車。",
+              "en": "Only a 2018 survey recorded whether trips were by car or transit."
+            }
+          ]
+        },
+        {
+          "visual": "clusters",
+          "heading_zh": "分類",
+          "heading_en": "SORTING",
+          "labels": [
+            "富裕市中心",
+            "密集平價區",
+            "富裕郊區",
+            "新興郊區"
+          ],
+          "labels_en": [
+            "Rich center",
+            "Dense, modest",
+            "Rich suburbs",
+            "New suburbs"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "他們把馬德里一千多個小區，分成六種社區。",
+              "en": "They sorted Madrid's 1,259 small zones into six neighborhood types."
+            },
+            {
+              "zh": "依人口密度、收入、每人有幾輛車來分。",
+              "en": "Using density, income, and how many cars people own."
+            }
+          ]
+        },
+        {
+          "visual": "predict",
+          "heading_zh": "預測",
+          "heading_en": "PREDICTING",
+          "labels": [
+            "交通便利度",
+            "區域類型",
+            "搭乘比例"
+          ],
+          "labels_en": [
+            "Ease of access",
+            "Area type",
+            "Transit share"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "再算每個小區，開車和搭車各自多容易到達各處。",
+              "en": "They scored how easy it is to reach places by car or transit."
+            },
+            {
+              "zh": "電腦用問卷學會，這些和搭車比例的關係。",
+              "en": "A computer learned from the survey how these link to transit use."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "測試",
+          "heading_en": "THE TEST",
+          "labels": [
+            "傳統方法",
+            "新方法"
+          ],
+          "labels_en": [
+            "Classic method",
+            "New method"
+          ],
+          "values": [],
+          "big_text": "不需個人資料",
+          "big_text_en": "No personal data needed",
+          "lines": [
+            {
+              "zh": "測試時，他們把一些小區藏起來，讓電腦猜。",
+              "en": "To test it, they hid some zones and made the computer guess."
+            },
+            {
+              "zh": "以市鎮來看，它比需要個人資料的傳統方法更準。",
+              "en": "At town level, it beat the classic method that needs personal data."
+            },
+            {
+              "zh": "但看單一小區，傳統方法還是略勝。",
+              "en": "But zone by zone, the classic method still did slightly better."
+            }
+          ]
+        },
+        {
+          "visual": "bars",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [
+            "人口",
+            "開車"
+          ],
+          "labels_en": [
+            "Population",
+            "Driving distance"
+          ],
+          "values": [
+            8.1,
+            11.8
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "套用到2025年手機資料，搭車比例估計幾乎沒變。",
+              "en": "Applied to 2025 phone data, transit share barely moved."
+            },
+            {
+              "zh": "但每天開車總里程，估計多了六百萬公里。",
+              "en": "But daily driving was estimated to rise by about 6 million km."
+            },
+            {
+              "zh": "增加約12%，比人口增加的8%還快。",
+              "en": "That's about 12%, faster than population growth of 8%."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "但書",
+          "heading_en": "CAVEAT",
+          "labels": [
+            "2024電話問卷",
+            "搭乘升約3點",
+            "模型：微降"
+          ],
+          "labels_en": [
+            "2024 phone survey",
+            "Transit up ~3 pts",
+            "Model: slight dip"
+          ],
+          "values": [],
+          "big_text": "看不出習慣改變",
+          "big_text_en": "Can't see habit change",
+          "lines": [
+            {
+              "zh": "但2024年電話調查發現，搭車比例升了約三點。",
+              "en": "But a 2024 phone survey found transit share rose about 3 points."
+            },
+            {
+              "zh": "所以它算得出人口搬遷，卻看不到習慣改變。",
+              "en": "So it captures where people moved, not changes in habits."
+            },
+            {
+              "zh": "想知道習慣，還是得再做調查。",
+              "en": "To see habits, you still need new surveys."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "帶走",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "比例不變，開車變多",
+          "big_text_en": "Steady shares can hide more driving",
+          "lines": [
+            {
+              "zh": "搭車比例看起來穩，總里程卻可能悄悄變多。",
+              "en": "Transit share can look steady while total driving quietly grows."
+            },
+            {
+              "zh": "留言區有一題自我檢查，先收藏。",
+              "en": "There's a quick self-check in the comments. Save this."
+            }
+          ]
+        }
+      ],
+      "description_zh": "馬德里的搭乘比例幾乎沒變，每天開車的總里程卻估計多了約12%。研究團隊只用一份2018年的問卷，加上手機位置資料，就估出這個數字。不過這是還沒經過同行審查的預印本，而且模型看不出人們習慣的改變。",
+      "description_en": "In Madrid, the split between car and transit trips was estimated to stay almost the same from 2018 to 2025, yet daily driving distance rose by about 12%. The team used one 2018 survey plus mobile phone data to get there. This is a preprint that has not been peer reviewed, and it cannot capture changes in people's habits.",
+      "hashtags": [
+        "馬德里",
+        "交通",
+        "開車",
+        "大眾運輸",
+        "手機資料",
+        "機器學習",
+        "UrbanMobility",
+        "TransportPlanning"
+      ],
+      "keep_zh": "自我檢查：想想你上週的通勤，一共開了或搭了多少公里？只數「幾次」可能看不出變化，把距離也算進去，看到的樣子也許不同。",
+      "keep_en": "Self-check: think of last week's commute. How many kilometers did you travel in total? Counting trips alone can hide change; add distance and the picture may differ.",
+      "share_zh": "天天開車通勤的朋友",
+      "share_en": "the friend who drives to work every day",
+      "method_summary": "The authors built a way to estimate how people split between car and public transport in the Madrid region without surveying everyone again. They divided 1,259 transport zones into six territorial types using four zone traits: population density, income, cars per inhabitant, and how much of the zone's traffic is non-home activity. For each zone they computed a competitive accessibility score by car and by public transport, showing how many opportunities a zone can effectively reach once competition from other zones is counted. A random forest, which is a flexible prediction method, learned from the 2018 Household Mobility Survey how accessibility and territorial type relate to the public transport share of motorised trips of at least 2 km. They tested it by hiding whole zones and municipalities during training and compared it with a classic individual-level logit model. They then applied it to October 2025 mobile phone origin–destination data, with sources harmonised, and distributed trips by mode with a gravity model to estimate car kilometres. The transit share was estimated to change by about -0.5 points, while daily car kilometres rose about 11.8%, versus population growth of 8.1%.",
+      "limitations": "This is a preprint, not peer reviewed, and covers only Madrid. The 2025 results are model estimates that hold 2018 travel behavior fixed, so they cannot capture habit changes. A 2024 synthetic survey showed transit share rising about 3 points while the model predicted a slight fall. Phone data and survey definitions differ and needed harmonising. The kilometre figures are scaled estimates, not direct measurements, and one year of phone data cannot separate real changes from source differences.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "搭車比例沒變，開車卻多12%？",
+          "靠舊問卷加手機資料，怎麼估出來的？"
+        ],
+        [
+          "馬德里大學團隊的預印本，還沒經過同行審查。"
+        ],
+        [
+          "手機資料看得到人去哪，看不到怎麼去。",
+          "只有2018年的問卷，記了開車還是搭車。"
+        ],
+        [
+          "馬德里1,259個小區域，分成六種社區。",
+          "依據是人口密度、收入、每人有幾輛車。"
+        ],
+        [
+          "他們算出每區開車、搭車到各地有多方便。",
+          "電腦再從問卷學：這些跟搭乘有什麼關係。"
+        ],
+        [
+          "測試時，先藏起一些區域，讓電腦去猜。",
+          "在鄉鎮層級，它贏過需要個人資料的傳統方法。",
+          "但逐區來看，傳統方法還是略勝一籌。"
+        ],
+        [
+          "套用2025年手機資料，搭乘比例幾乎沒動。",
+          "但每天開車里程，估計多了約600萬公里。",
+          "約增12%，比人口成長的8%還快。"
+        ],
+        [
+          "但2024年電話問卷，搭乘比例升了約3個百分點。",
+          "所以它抓得到人搬去哪，抓不到習慣改變。",
+          "要看習慣，還是得做新問卷。"
+        ],
+        [
+          "搭乘比例看似穩定，總開車量卻悄悄增加。",
+          "留言有個小自我檢查，記得存起來。"
+        ]
+      ],
+      "icons": [
+        [],
+        [],
+        [
+          "device-mobile",
+          "clipboard-list",
+          "car",
+          "bus"
+        ],
+        [
+          "building-skyscraper",
+          "buildings",
+          "home",
+          "trees"
+        ],
+        [
+          "road",
+          "map-pin",
+          "chart-pie"
+        ],
+        [
+          "calculator",
+          "cpu"
+        ],
+        [
+          "users",
+          "road"
+        ],
+        [
+          "phone",
+          "trending-up",
+          "trending-down"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 73.26,
+        "cover_offset_ms": 7867,
+        "tts": "gemini Achird"
+      },
+      "en": {
+        "file": "video_en.mp4",
+        "duration": 65.99,
+        "cover_offset_ms": 6946,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "lIv2PlUnz4E",
+          "url": "https://youtube.com/shorts/lIv2PlUnz4E"
+        },
+        "instagram": {
+          "id": "18481935643140959",
+          "url": "https://www.instagram.com/reel/Dgms98iBoUV/"
+        },
+        "threads": {
+          "id": "18453359869133727",
+          "url": "https://www.threads.com/@human__behavior__decode/post/DgmtG67BDJ3"
+        }
+      },
+      "en": {
+        "instagram": {
+          "id": "18111811949340921",
+          "url": "https://www.instagram.com/reel/DgmtSlVvtou/"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261206-forecasting-metropolitan-modal-split-thr",
+    "pick_reason": "It uses Madrid mobile-phone origin-destination data and machine learning to forecast how people choose to travel, a relatable daily-commute topic that fits a 3-4 step visual explanation. Signals: Notes say the Tokyo commuter-train short drew the largest Instagram reach and favor concrete everyday non-AI topics, so a commuting-choice paper fits; AI-related topics are well covered in recent episodes."
   }
 ]
