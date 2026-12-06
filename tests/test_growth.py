@@ -80,3 +80,56 @@ def test_publish_langs_repo_variable_parses(monkeypatch):
     assert config.publish_langs() == ("zh", "en")
     monkeypatch.setenv("PUBLISH_LANGS", "")
     assert config.publish_langs() == ("zh",)
+
+
+def test_both_formats_start_from_the_viewers_question_and_a_zero_context_hook():
+    for fmt in sm.FORMATS:
+        text = sm.system(fmt)
+        assert "core_question_zh" in text and "Zero-context test" in text and "At most 4 numbers" in text
+        assert "heart of the channel" not in text  # the method serves the question (method_depth=deep says otherwise)
+        z = sm.zh_system(fmt)
+        assert "Zero-context test" in z and "core_question_zh" in z
+    # old episodes load without the new fields
+    old = sm.Script.model_validate({k: v for k, v in _script().model_dump().items()
+                                    if k not in ("core_question_zh", "answer_zh")})
+    assert old.core_question_zh == ""
+
+
+def _script(lines=("看不懂的開場", "第二句")):
+    scene = lambda v: sm.Scene(visual=v, heading_zh="h", heading_en="H", labels=[], labels_en=[], values=[],
+                               big_text="", big_text_en="", lines=[sm.Line(zh=l, en="x") for l in lines])
+    return sm.Script(core_question_zh="定了目標會偷挑薄書嗎？", answer_zh="會，年底特別明顯", title_zh="t",
+                     title_en="t", paper_title_zh="t", scenes=[scene(v) for v in ("hook", "funnel", "bars", "spotlight",
+                     "takeaway")], description_zh="d", description_en="d", hashtags=["a"],
+                     method_summary="m", limitations="l")
+
+
+def test_clarity_check_reads_only_the_chinese_video_and_revises_once_when_unclear(monkeypatch):
+    seen, revised = [], []
+
+    def ask(schema, system, content, **k):
+        seen.append(content)
+        return sm.Clarity(hook_problem="unknown name Goodreads", question="", answer="",
+                          confusing=["「比對照組少7分」 7 points of what"], off_track=[])
+
+    monkeypatch.setattr(sm.llm, "ask", ask)
+    monkeypatch.setattr(sm, "revise", lambda paper, s, fb: (revised.append(fb), (s, ""))[1])
+    sm.clarity_pass(object(), _script())
+    assert len(seen) == 1 and "看不懂的開場" in seen[0] and "Abstract" not in seen[0]  # no paper: a viewer's view
+    assert len(revised) == 1 and "zero-context" in revised[0] and "7 points" in revised[0]
+    assert "定了目標會偷挑薄書嗎" in revised[0]  # the viewer missed the question, so the writer is reminded of it
+
+
+def test_clear_video_or_failed_check_is_left_alone(monkeypatch):
+    revised = []
+    monkeypatch.setattr(sm, "revise", lambda *a: revised.append(1))
+    monkeypatch.setattr(sm.llm, "ask", lambda *a, **k: sm.Clarity(hook_problem="", question="q", answer="a",
+                                                                  confusing=[], off_track=[]))
+    sm.clarity_pass(object(), _script())
+
+    def boom(*a, **k):
+        raise RuntimeError("down")
+
+    monkeypatch.setattr(sm.llm, "ask", boom)
+    sm.clarity_pass(object(), _script())
+    assert revised == []

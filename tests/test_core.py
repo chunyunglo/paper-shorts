@@ -383,14 +383,16 @@ def test_write_shortens_a_script_over_the_narration_budget(monkeypatch):
                         values=[], big_text="", big_text_en="", lines=[line, line])
 
     def draft(line):
-        return sm.ScriptDraft(title_zh="t", title_en="t", paper_title_zh="t",
+        return sm.ScriptDraft(core_question_zh="q", answer_zh="a", title_zh="t", title_en="t", paper_title_zh="t",
                               scenes=[scene("hook", line), scene("paper", line)] +
                                      [scene("icons", line) for _ in range(4)] + [scene("takeaway", line)],
                               description_zh="d", description_en="d", hashtags=["a"],
                               keep_zh="k", keep_en="k", share_zh="s", share_en="s",
                               method_summary="m", limitations="l")
 
-    monkeypatch.setattr(sm.llm, "ask", lambda *a, **k: sm.PaperOutput(script=draft(long_line)))
+    clear = sm.Clarity(hook_problem="", question="q", answer="a", confusing=[], off_track=[])
+    monkeypatch.setattr(sm.llm, "ask", lambda schema, *a, **k: clear if schema is sm.Clarity
+                        else sm.PaperOutput(script=draft(long_line)))
     asked = []
 
     def fake_revise(paper, script, feedback):

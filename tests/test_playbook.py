@@ -29,7 +29,9 @@ def test_defaults_keep_todays_behaviour(state):
     assert pb.script_format == "alternate" and pb.threads_daily_cap == 2 and pb.ig_per_week == 3
     assert pb.stock_slots == ["morning", "noon", "evening"]
     notes = pbm.script_notes("classic")
-    assert pb.max_seconds == 120 and "at most 120 seconds" in notes and notes.count("\n- ") == 1
+    assert pb.max_seconds == 120 and "at most 120 seconds" in notes
+    # method_depth defaults to "brief" since 2026-12-06 (videos were hard to follow): length rule + brief rule
+    assert pb.method_depth == "brief" and "at most 2 scenes" in notes and notes.count("\n- ") == 2
     # everyday_relevance defaults to "major" since the 2026-12-02 growth experiment
     assert pb.everyday_relevance == "major" and "Taiwanese viewer" in pbm.pick_notes()
     assert threads_budget.daily_cap() == 2 and social.max_threads_per_day() == 2

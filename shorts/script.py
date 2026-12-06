@@ -35,6 +35,15 @@ class Scene(BaseModel):
 
 
 class ScriptDraft(BaseModel):
+    core_question_zh: str = Field(description="Decide this FIRST. The question from a Taiwanese viewer's own life that "
+                                              "this study answers, in their words, as they would ask a friend, in "
+                                              "Traditional Chinese, at most 24 characters, with no names or terms from "
+                                              "the paper (e.g. 「定了閱讀目標，我會偷挑薄的書嗎？」 not 「閱讀挑戰如何影響"
+                                              "書籍長度」). When the paper is about how to measure something, the "
+                                              "question is whether that thing can be known about people like the viewer")
+    answer_zh: str = Field(description="The study's answer to core_question_zh in one plain Traditional Chinese "
+                                       "sentence a 12-year-old would get, at most 30 characters, no numbers needed, "
+                                       "no stronger than the paper")
     title_zh: str = Field(description="Catchy Traditional Chinese title, at most 28 characters")
     title_en: str = Field(description="Catchy English title for the English video, at most 60 characters")
     paper_title_zh: str = Field(description="Faithful Traditional Chinese translation of the paper title, at most 40 characters")
@@ -93,6 +102,8 @@ class ZhVersion(BaseModel):
 
 
 class Script(ScriptDraft):
+    core_question_zh: str = ""  # empty in episodes made before 2026-12-06
+    answer_zh: str = ""
     # empty in episodes made before these existed; the video then ends on the follow card
     keep_zh: str = ""
     keep_en: str = ""
@@ -110,10 +121,18 @@ class IconPick(BaseModel):
 
 
 _INTRO = """You write short vertical explainer (up to two minutes) videos for "行為解碼 Behavior Decoded". \
-Each episode explains HOW one new study used a computational method to learn something about \
-human behavior. Audience: curious Taiwanese and international viewers scrolling on a phone. \
-They have never read the paper, know nothing about the field, and hear each line only once, so \
-being easy to follow matters more than covering every detail (see Clarity below).
+Each episode answers ONE question from the viewer's own life with one new study of human \
+behavior, and shows the clever way the study found out (usually a computational method). The \
+question and its answer carry the video; the method is the "how do they know?" that makes it \
+believable and interesting, not a list of steps. Audience: curious Taiwanese viewers scrolling on \
+a phone. They have never read the paper, have never heard of the platforms, places or projects \
+in it, know nothing about the field, and hear each line only once, so being easy to follow \
+matters more than covering every detail (see Clarity below).
+
+Start from core_question_zh and answer_zh: the everyday question this study answers and its \
+answer in plain words. Every scene serves that question. A paper usually has several results; \
+pick the ONE that answers the question and leave the others out (extra comparisons, subgroups, \
+robustness checks, side analyses), even when they are interesting.
 
 Each episode is made as TWO videos from the same scene plan: a Chinese video narrated in \
 Traditional Chinese (Taiwan usage and vocabulary, e.g. 資料 not 数据, 網路, 演算法, 影片) and an \
@@ -132,21 +151,28 @@ _CLASSIC = """Structure (length: follow the Length rule at the end; take the tim
 unhurried pace, and never pad):
 1. hook. Viewers decide in the first 3 seconds whether to keep watching, and the video starts \
 directly on this scene (no intro card), so it carries the episode. Two lines:
-   - Line 1 (spoken in under 3 seconds: at most ~15 Chinese characters / ~10 English words) lands \
-the most surprising, counterintuitive or personally relevant point at once: a direct question \
-about the viewer's own behavior ("你以為你滑手機是自己選的嗎？"), or the striking result stated \
-as a tension. Never open with "a new study", "researchers", the channel, the authors, a date, \
-or background.
-   - Line 2 opens a loop: promise what viewers will find out by the end (e.g. the twist is in how \
-they measured it), and pay it off in the finding scene.
+   - Line 1 (spoken in under 3 seconds: at most ~15 Chinese characters / ~10 English words) is \
+core_question_zh made sharp: a direct question about the viewer's own behavior ("定了閱讀目標，\
+你會偷挑薄書嗎？"), or the answer stated as a tension the viewer feels. Never open with "a new \
+study", "researchers", the channel, the authors, a date, or background.
+   Zero-context test for line 1: a stranger who hears ONLY this line knows what it is about and \
+why they might care. So no names the viewer would not already know (a website, app, dataset, \
+city or project from the paper: say what it is instead, e.g. "讀書記錄網站" not "Goodreads"), \
+no study-internal words (對照組、實驗組、分數、比例、指標、光譜、模型), and no number unless what \
+it counts is obvious in the same line ("少信約7分" fails: 7 points of what?).
+   - Line 2 gives the one piece of context needed (who or what, in plain words) and opens a loop: \
+promise what viewers will find out by the end, and pay it off in the finding scene.
    big_text = the core of line 1 in at most 8 Chinese characters (a number or a sharp phrase), \
 readable at a glance; the English and pt big text are just as short.
 2. paper: who did this study and where it was published (keep it to one line).
-3-6. the method, step by step: what data, what the computer did with it, how they tested it. \
+3-5. how they found out: what they looked at, what the computer did with it, how they could tell. \
+Tell it as the one clever idea a viewer can picture, and only the steps needed to believe the answer. \
 """
 
-_CLASSIC_END = """7. the finding, and one honest caveat.
-8. takeaway: one sentence to remember (big_text), then one short line saying the keep item (keep_zh / keep_en) is in the comments and \
+_CLASSIC_END = """6-7. the finding: the answer to the hook's question, said plainly, then one honest caveat in one \
+line (not a list of limitations).
+8. takeaway: one sentence that answers core_question_zh for the viewer's own life (big_text), not a \
+repeat of a number, then one short line saying the keep item (keep_zh / keep_en) is in the comments and \
 to save the video (e.g. "留言區有一題自我檢查，先收藏" / "There's a quick self-check in the comments. Save this."). \
 No follow request, schedule or paper count: the fixed end card shows those.
 
@@ -156,31 +182,42 @@ _ANSWER_FIRST = """Structure (length: follow the Length rule at the end; take th
 pad). Most viewers swipe away within a few \
 seconds, so the answer comes first and the rest of the video earns the rewatch by showing how they knew:
 1. hook. The video starts directly on this scene (no intro card). Two lines:
-   - Line 1 (spoken in under 3 seconds: at most ~15 Chinese characters / ~10 English words) states the \
-study's main finding as a concrete, surprising claim, ideally carried by its one number or contrast \
-("罰款變兩倍，超速只少一點點" / "Double the fine, barely slower drivers"). It is the answer, not a \
-question whose answer comes later. Never open with "a new study", "researchers", the channel, the \
-authors, a date, or background.
-   - Line 2 opens a loop about HOW anyone could know this ("問題是，這要怎麼算出來？" / "So how do you \
-even measure that?"); the method scenes pay it off.
-   big_text = the finding's number or sharpest contrast in at most 8 Chinese characters, readable at a \
-glance (e.g. "只少3%", "2倍"); the English and pt big text are just as short.
+   - Line 1 (spoken in under 3 seconds: at most ~15 Chinese characters / ~10 English words) is \
+answer_zh as a concrete, surprising claim about people like the viewer, in everyday words \
+("罰款變兩倍，超速只少一點點" / "Double the fine, barely slower drivers"; "年底趕目標，大家偷挑薄\
+的書"). It is the answer, not a question whose answer comes later. A number belongs in it only \
+when a viewer can picture it without context. Never open with "a new study", "researchers", the \
+channel, the authors, a date, or background.
+   Zero-context test for line 1: a stranger who hears ONLY this line knows what it is about and \
+why they might care. So no names the viewer would not already know (a website, app, dataset, \
+city or project from the paper: say what it is instead, e.g. "讀書記錄網站" not "Goodreads"), \
+no study-internal words (對照組、實驗組、分數、比例、指標、光譜、模型), and no number unless what \
+it counts is obvious in the same line ("少信約7分" fails: 7 points of what?).
+   - Line 2 opens a loop about HOW anyone could know this, naming in plain words what was \
+looked at ("六十萬人的讀書紀錄，怎麼看出來的？" / "So how do you even measure that?"); the method \
+scenes pay it off.
+   big_text = the answer's sharpest picturable phrase or number in at most 8 Chinese characters, \
+readable at a glance without the narration (e.g. "只少3%", "年底挑薄書"); the English and pt big \
+text are just as short.
 There is NO scene for who did the study or where it was published: that goes in the descriptions and the \
 citation comment. Never use the 'paper' visual. If naming the team helps trust, do it in a few words \
 inside a method line ("東京大學團隊用了…").
-2-4. the method, step by step, in 2-3 scenes: what data, what the computer did with it, how they tested it. \
+2-4. how they found out, in 2-3 scenes: what they looked at, what the computer did with it, how they \
+could tell. Tell it as the one clever idea a viewer can picture, and only the steps needed to believe \
+the answer. \
 """
 
 _ANSWER_FIRST_END = """5. the finding in a little more detail (only what the hook did not already say) and one \
-honest caveat. One scene, 1-3 lines.
-6. takeaway: one sentence to remember (big_text), then one short line saying the keep item (keep_zh / keep_en) is in the comments \
+honest caveat in one line. One scene, 1-3 lines.
+6. takeaway: one sentence that answers core_question_zh for the viewer's own life (big_text), not a \
+repeat of a number, then one short line saying the keep item (keep_zh / keep_en) is in the comments \
 and to save the video (e.g. "留言區有一題自我檢查，先收藏" / "There's a quick self-check in the comments. Save \
 this."). No follow request, schedule or paper count: the fixed end card shows those.
-In total 5-9 scenes.
+In total 5-8 scenes.
 
 """
 
-_METHOD = """This is the heart of the channel; spend the most time here. Pick visuals that fit each step: \
+_METHOD = """Pick visuals that fit each step: \
 crowd (people/participants/accounts, or many of the things studied), network (connections, \
 spread, communities), pipeline (a 2-4 step process; labels = the step names), bars (comparing \
 groups), timeline (change over time), scatter (a relationship between two measures), contrast \
@@ -246,12 +283,17 @@ so, it turned out, but).
 - On-screen labels and big text must be understandable without the narration: plain words, no \
 abbreviations or jargon. Keep their length limits: a heading is 2-6 Chinese characters and 1-3 \
 English words, never a sentence.
+- Most episodes need only 45-75 seconds (about 200-340 Chinese characters, 6-8 scenes). Go \
+longer only when the one answer cannot be made believable otherwise; never spend the time on a \
+second finding.
+- At most 4 numbers spoken in the whole video, the hook included; pick the ones that carry the \
+answer. Dataset sizes and exact percentages are the first to go: "幾百萬則推文" is enough.
 - Clear does not mean longer: stay inside the narration budget above. Get clarity by telling \
 fewer things well; drop secondary details (extra groups, sub-results, exact statistics) rather \
 than squeezing them in.
-- Before finishing, reread the script as a friend who has never heard of this study: could they \
-retell what was done and what was found after one viewing? If not, simplify, even if it means \
-dropping a detail.
+- Before finishing, reread the script as a friend who has never heard of this study: after one \
+viewing, could they say the question, the answer, and roughly how anyone knew? If not, simplify, \
+even if it means dropping a detail. (A reader who has not seen the paper checks this after you.)
 
 Accuracy rules: use only facts from the provided paper. Never invent numbers, sample sizes, or \
 effects; values must be empty unless the exact numbers are in the paper. Do not overstate \
@@ -264,7 +306,7 @@ def system(fmt: str = "classic") -> str:
     """The script-writing instructions for one episode format."""
     if fmt == "answer_first":
         return _INTRO + _ANSWER_FIRST + _METHOD.format(min_visuals="three", after="hook") + _ANSWER_FIRST_END + _REST
-    return _INTRO + _CLASSIC + _METHOD.format(min_visuals="four", after="paper") + _CLASSIC_END + _REST
+    return _INTRO + _CLASSIC + _METHOD.format(min_visuals="three", after="paper") + _CLASSIC_END + _REST
 
 
 SYSTEM = system("classic")
@@ -379,7 +421,81 @@ def write(paper: Paper, news: dict | None = None, notes: str = "", fmt: str | No
             "making lines harder to follow. Keep every line clear to someone who never read the paper."))
         n, w = length(script)
         log(f"Script shortened: {n} Chinese characters, {w} English words")
-    return write_zh(paper, script, notes=notes)
+    return clarity_pass(paper, write_zh(paper, script, notes=notes))
+
+
+CLARITY_SYSTEM = """You are a curious Taiwanese viewer who has never heard of this study, its field, or any \
+website, app, place or project in it. You watch a short video once on your phone: you get only \
+its Chinese narration and on-screen text, scene by scene, in order. Report honestly what you took \
+away, the way a real first-time viewer would; do not guess from outside knowledge.
+- hook_problem: empty if the first spoken line alone tells you what this is about and why you might \
+care. Otherwise say in one short English sentence what stops it (an unknown name, a study word like \
+對照組/分數/比例/光譜, a number whose meaning is unclear, no link to your own life).
+- question / answer: in your own words (Traditional Chinese), the everyday question the video \
+answers and its answer, as you would retell it to a friend. Empty if you could not tell.
+- confusing: each line you would not understand on one hearing (quote it, then say why in a few \
+English words): unexplained terms, unknown names, numbers you cannot picture, a step that \
+assumes you read the paper, too many facts at once. At most 6, the worst first.
+- off_track: lines or whole scenes that do not help answer the question (side results, extra \
+comparisons, lists of caveats); quote their start. At most 4.
+Leave out style nitpicks. If the video is clear, return empty lists."""
+
+
+class Clarity(BaseModel):
+    hook_problem: str = Field(description="Empty if line 1 alone is clear and relevant; else one short sentence why not")
+    question: str = Field(description="The everyday question you think the video answers, in your words; empty if unclear")
+    answer: str = Field(description="Its answer as you understood it; empty if unclear")
+    confusing: list[str] = Field(description="Lines a first-time viewer would not follow, each quoted with why")
+    off_track: list[str] = Field(description="Lines or scenes that do not serve the question, quoted")
+
+
+def clarity_check(script: Script) -> Clarity | None:
+    """A first-time viewer's read of the Chinese video, without the paper (so it sees what viewers see)."""
+    zh = [{"scene": i + 1, "heading": s.heading_zh, "big_text": s.big_text, "labels": s.labels, "lines": lines}
+          for i, (s, lines) in enumerate(zip(script.scenes, spoken_zh(script)))]
+    text = (f"Video title: {script.title_zh}\n\nThe video (JSON):\n" + json.dumps(zh, ensure_ascii=False, indent=1)
+            + "\n\nWhat did you take away?")
+    try:
+        return llm.ask(Clarity, CLARITY_SYSTEM, text, effort="medium", max_tokens=4000)
+    except Exception as exc:  # a check, not a step the episode needs
+        log(f"Clarity check failed: {exc}")
+        return None
+
+
+def clarity_feedback(c: Clarity | None, script: Script) -> str:
+    """Revision notes from a clarity check; empty when a first-time viewer followed the video."""
+    if c is None:
+        return ""
+    notes = []
+    if c.hook_problem.strip():
+        notes.append(f"Hook line 1 fails the zero-context test: {c.hook_problem.strip()}")
+    if script.core_question_zh and not (c.question.strip() and c.answer.strip()):
+        notes.append(f"A first-time viewer could not tell the question and answer (they took away: "
+                     f"{c.question.strip() or '?'} / {c.answer.strip() or '?'}); the video should answer "
+                     f"{script.core_question_zh} with {script.answer_zh}")
+    notes += [f"Hard to follow: {x}" for x in c.confusing[:6] if x.strip()]
+    notes += [f"Does not serve the question, cut or shorten: {x}" for x in c.off_track[:4] if x.strip()]
+    if not notes:
+        return ""
+    return ("A first-time viewer (who never saw the paper) watched the Chinese video. Fix these so they follow "
+            "it on one viewing, by saying things in plain words or dropping them, never by adding length:\n- "
+            + "\n- ".join(notes))
+
+
+def clarity_pass(paper: Paper, script: Script) -> Script:
+    """One first-time-viewer check and, if needed, one revision. The fact check runs after this."""
+    c = clarity_check(script)
+    if c is not None:
+        log(f"Clarity check: viewer took away {c.question!r} -> {c.answer!r}; hook problem {c.hook_problem!r}; "
+            f"{len(c.confusing)} confusing, {len(c.off_track)} off-track lines")
+    feedback = clarity_feedback(c, script)
+    if not feedback:
+        return script
+    try:
+        script, _ = revise(paper, script, feedback)
+    except Exception as exc:  # keep the first draft rather than lose the episode
+        log(f"Clarity revision failed ({exc}); keeping the draft")
+    return script
 
 
 MAX_ZH, MAX_EN = 540, 312   # the ceiling at 120 seconds (see budget(); the playbook can lower it)
@@ -420,7 +536,11 @@ literal English idioms. Prefer short sentences and verbs over abstract nouns (�
 "意願的提升").
 - Each scene says the same facts as its English version, no more and no fewer, but you choose how: \
 split, merge or reorder ideas within the scene. 1-4 lines per scene, 6-22 characters each.
-- Hook: {hook}
+- The episode answers this everyday question: the plan's core_question_zh, with the answer \
+answer_zh. Every scene serves it.
+- Hook: {hook} Zero-context test: someone who hears only line 1 knows what it is about. No names \
+viewers would not know (say what the website, app or place is instead), no study words (對照組、\
+分數、比例、指標、光譜), no number whose unit or meaning is not clear in the same line.
 - {length}
 - Plain words: no research jargon (中位數、顯著、迴歸、樣本、模型…) without saying what it means.
 - On screen: each scene's heading is 2-6 characters; labels keep the plan's count and order, each at \
@@ -433,13 +553,15 @@ LENGTH_ZH = ("Length: follow the Length rule at the end, counting characters (th
              "characters a second). As long as the story needs and no longer; cut details rather than run over.")
 
 ZH_FORMAT = {
-    "classic": ("line 1 at most ~15 characters, lands the surprising point at once (a question to the \
-viewer or the striking result); never open with 研究、一項新研究 or background. Line 2 opens a loop \
-that the finding scene pays off.",
+    "classic": ("line 1 at most ~15 characters, is the everyday question made sharp (a question to the \
+viewer about their own life, or the answer as a tension they feel); never open with 研究、一項新研究 \
+or background. Line 2 gives the one context needed in plain words and opens a loop that the finding \
+scene pays off.",
                 LENGTH_ZH),
-    "answer_first": ("line 1 at most ~15 characters says the study's finding itself, as a concrete claim \
-(with its number or contrast when the plan has one), not a question; never open with 研究、一項新研究 or \
-background. Line 2 asks how anyone could know that, and the method scenes answer it.",
+    "answer_first": ("line 1 at most ~15 characters says the answer itself in everyday words, as a \
+concrete claim about people like the viewer (with a number only when it can be pictured without \
+context), not a question; never open with 研究、一項新研究 or background. Line 2 asks how anyone could \
+know that, naming in plain words what was looked at, and the method scenes answer it.",
                      LENGTH_ZH),
 }
 
@@ -457,7 +579,8 @@ def write_zh(paper: Paper, script: Script, feedback: str = "", notes: str = "", 
     plan = [{"scene": i + 1, "visual": s.visual, "values": s.values, "heading_en": s.heading_en,
              "labels_en": s.labels_en or s.labels, "big_text_en": s.big_text_en, "english_lines": [l.en for l in s.lines]}
             for i, s in enumerate(script.scenes)]
-    text = (meta + f"\n\nEnglish title: {script.title_en}\n\nScene plan with the English video (JSON):\n"
+    text = (meta + f"\n\nEnglish title: {script.title_en}\ncore_question_zh: {script.core_question_zh}\n"
+            f"answer_zh: {script.answer_zh}\n\nScene plan with the English video (JSON):\n"
             + json.dumps(plan, ensure_ascii=False, indent=1))
     if notes:
         text += CHANNEL_NOTES.format(notes=notes)
