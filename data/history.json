@@ -14988,5 +14988,319 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261206-forecasting-metropolitan-modal-split-thr",
     "pick_reason": "It uses Madrid mobile-phone origin-destination data and machine learning to forecast how people choose to travel, a relatable daily-commute topic that fits a 3-4 step visual explanation. Signals: Notes say the Tokyo commuter-train short drew the largest Instagram reach and favor concrete everyday non-AI topics, so a commuting-choice paper fits; AI-related topics are well covered in recent episodes."
+  },
+  {
+    "episode": "20261207-resume-optimization-with-large-language",
+    "created": "2026-12-07T06:10:33+00:00",
+    "paper": {
+      "id": "arxiv:2612.05930",
+      "title": "Resume optimization with large language models disrupts candidate rankings in recruitment",
+      "abstract": "Job applicants can now use generative AI to tailor their resumes to any posting, while employers increasingly screen applicants with automated similarity scores. If many applicants optimize for the same posting, what remains of the information that sets them apart? Earlier work has studied aggregate hiring outcomes, fairness under strategic AI use, and hallucinated content in rewritten resumes, but not how rewriting changes who ranks at the top, or how much of that change comes from content the original resume does not support. Using real resumes and job postings that predate ChatGPT, we simulate ten successive rewriting steps by three open-weight language models, under four prompting strategies, for eight occupations, with resume-job similarity as a proxy for algorithmic screening. Rewriting makes each resume look like a better match to its posting, makes competing resumes more alike, and, after a single step, replaces more than half of the five top-ranked candidates in a pool of 20. Checking every rewritten sentence against the original resume flags 37 to 74 percent as unsupported. Replacing or removing this content undoes nearly all of the apparent gain in match and the similarity among applicants, yet more than a third of the original top five are still displaced. Verifying what resumes say is therefore not enough to preserve similarity-based rankings, with implications for how algorithmic hiring is audited and governed as AI-assisted applications become widespread.",
+      "authors": [
+        "Marzio Di Vece",
+        "Fosca Giannotti",
+        "Dino Pedreschi",
+        "Luca Pappalardo"
+      ],
+      "venue": "arXiv cs.CY",
+      "url": "https://arxiv.org/abs/2612.05930",
+      "pdf_url": "https://arxiv.org/pdf/2612.05930v2",
+      "doi": null,
+      "published": "2026-12-03",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "大家都用AI改履歷，誰會被選上？",
+      "answer_zh": "AI改履歷讓大家變很像，排名前段大洗牌",
+      "title_zh": "大家都用AI改履歷，相似度排名會洗牌",
+      "title_en": "When Everyone Uses AI on Resumes, Rankings Reshuffle",
+      "paper_title_zh": "用大型語言模型優化履歷，會打亂招募中的候選人排名",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "答案",
+          "heading_en": "THE ANSWER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "配對排名洗牌",
+          "big_text_en": "Match ranks reshuffle",
+          "lines": [
+            {
+              "zh": "人人用AI改履歷，配對排名大洗牌",
+              "en": "Everyone's AI-polishing resumes, and match rankings reshuffle."
+            },
+            {
+              "zh": "拿真履歷讓AI重寫，怎麼看出來的？",
+              "en": "So how do you test that with real resumes?"
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "實驗設計",
+          "heading_en": "THE SETUP",
+          "labels": [
+            "真實履歷",
+            "職缺內容",
+            "AI改寫"
+          ],
+          "labels_en": [
+            "Real resumes",
+            "Job posting",
+            "AI rewrite"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "研究者拿ChatGPT出現前的真履歷和真職缺。",
+              "en": "They took real resumes and job ads from before ChatGPT."
+            },
+            {
+              "zh": "每個職缺配二十份履歷，讓AI照職缺改寫。",
+              "en": "For each job, 20 resumes were rewritten by AI to fit the ad."
+            },
+            {
+              "zh": "電腦比對履歷和職缺的內容，越接近就排越前面。",
+              "en": "A computer compared each resume to the ad: closer match ranks higher."
+            }
+          ]
+        },
+        {
+          "visual": "ranking",
+          "heading_zh": "排名變化",
+          "heading_en": "THE RANKING",
+          "labels": [
+            "原本第1",
+            "原本第2",
+            "原本第3",
+            "原本更後面"
+          ],
+          "labels_en": [
+            "Was #1",
+            "Was #2",
+            "Was #3",
+            "Was lower"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "假設每個職缺只面試排名前五名。",
+              "en": "Say only the five best matches get interviews."
+            },
+            {
+              "zh": "先記下改寫前，最像職缺的前五名。",
+              "en": "First, note the top five before any rewriting."
+            },
+            {
+              "zh": "AI只改寫一次，其中超過一半被擠出前五。",
+              "en": "After one AI rewrite, over half of them dropped out of the top five."
+            },
+            {
+              "zh": "而且這二十份履歷，開始愈來愈像。",
+              "en": "And the 20 resumes started to look more alike."
+            }
+          ]
+        },
+        {
+          "visual": "magnify",
+          "heading_zh": "查核內容",
+          "heading_en": "FACT CHECK",
+          "labels": [
+            "原文無依據"
+          ],
+          "labels_en": [
+            "Unsupported"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "另一個AI拿改好的履歷，一句一句對照原版。",
+              "en": "A second AI checked each rewritten sentence against the original."
+            },
+            {
+              "zh": "結果好幾成的句子，原版找不到依據。",
+              "en": "Many sentences had no support in the original."
+            },
+            {
+              "zh": "舉個例子：有份履歷被加了一整段工作經歷。",
+              "en": "One example: a rewritten resume got a whole extra job entry."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [
+            "改寫後",
+            "清理後"
+          ],
+          "labels_en": [
+            "Rewritten",
+            "Cleaned up"
+          ],
+          "values": [],
+          "big_text": "超過三分之一",
+          "big_text_en": "Still over a third",
+          "lines": [
+            {
+              "zh": "把查出沒有依據的整句，換回原文或刪掉。",
+              "en": "They swapped each unsupported sentence back to the original, or cut it."
+            },
+            {
+              "zh": "結果履歷變得更像職缺的效果，幾乎不見了。",
+              "en": "The boost in matching the job nearly disappeared."
+            },
+            {
+              "zh": "但跟改寫前比，前五名還是有超過三分之一被換掉。",
+              "en": "But versus before, over a third of the top five were still out."
+            },
+            {
+              "zh": "不過整句替換可能誤刪好改寫，也不是真實招募。",
+              "en": "Whole-sentence swaps may cut fair rewording too. Not real hiring."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "相似度排名洗牌",
+          "big_text_en": "Simulated rankings reshuffle",
+          "lines": [
+            {
+              "zh": "模擬中，大家都用AI改履歷，相似度排名就洗牌。",
+              "en": "In simulation, everyone AI-polishing reshuffles similarity rankings."
+            },
+            {
+              "zh": "留言區有改完履歷的檢查法，先收藏。",
+              "en": "There's a self-check for your edited resume in the comments. Save this."
+            }
+          ]
+        }
+      ],
+      "description_zh": "如果大家都用AI照職缺改履歷，會發生什麼事？研究團隊用ChatGPT出現前的真履歷和真職缺做模擬，拿履歷和職缺的相似度當排名。只改寫一次，原本前五名就有超過一半掉出去。把原文找不到依據的句子換回原文或刪掉後，更像職缺的效果幾乎消失，但仍有超過三分之一被擠出前五。這只是電腦模擬，不是真實招募。",
+      "description_en": "What happens when everyone uses AI to tailor their resume to a job ad? Italian researchers simulated it with real pre-ChatGPT resumes and job postings. Rewriting made resumes more alike and shuffled most of the top five. Even after replacing or removing the sentences an automated checker flagged as unsupported by the original resume, over a third of the original top five were still displaced. It's a similarity-score simulation, not real hiring outcomes. Paper: Di Vece et al., arXiv 2026.",
+      "hashtags": [
+        "AI履歷",
+        "求職",
+        "履歷",
+        "ChatGPT",
+        "演算法",
+        "行為解碼",
+        "resume",
+        "AIhiring"
+      ],
+      "keep_zh": "自我檢查：讓AI改完履歷後，逐句問自己「這句我面試時說得出證據嗎？」沒把握的，就改回你原本的寫法。",
+      "keep_en": "Self-check: after AI rewrites your resume, ask of each sentence, 'Could I back this up in an interview?' Change back anything you can't.",
+      "share_zh": "正在投履歷的朋友",
+      "share_en": "the friend who's job hunting with AI help",
+      "method_summary": "The authors built a simulation using real resumes and job postings from two public Kaggle datasets that predate ChatGPT. They covered eight occupations (such as teacher, accountant, sales representative). For each occupation they used one fixed job description and drew 20 resumes with a matching job title, repeated for 10 random samples, giving 80 pools and 1,600 resume-job pairs. Each resume was rewritten ten times in a row by one of three open-weight language models (Llama 3-8B, Mistral-7B, Qwen 2.5-7B) under four prompting strategies, all told to preserve factual content. Resume-job similarity, measured with text embeddings, served as a proxy for algorithmic screening. Rewriting raised resume-job similarity by roughly 24 to 48 percent, lowered lexical diversity, and made resumes competing for the same job more alike. After a single rewriting step, 55 to 71 percent of the original top five in a pool of 20 were displaced. A fact-checking model compared each rewritten sentence with the original resume and flagged 37 to 74 percent as unsupported after ten steps; models with greater alignment gains added more unsupported content. Replacing unsupported sentences with the closest original sentence, or deleting them, removed nearly all gains in match and in similarity among applicants, yet about 35 to 38 percent of the original top five were still displaced.",
+      "limitations": "The study uses text similarity as a simplified stand-in for algorithmic screening. It measures no candidate qualifications, recruiter judgments or actual hiring outcomes, so ranking changes do not prove that hiring became less accurate or less fair. It covers three small open-weight models, four prompts, eight occupations and one fixed job posting per occupation. Larger models may add less unsupported content, so the 37 to 74 percent figure may not generalize. The automated fact-checker is imperfect, and the correction replaces whole sentences, which may remove legitimate rewording too. Screening criteria were held fixed.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "都用AI改履歷，配對排名大洗牌。",
+          "怎麼知道？拿真履歷丟給AI改改看。"
+        ],
+        [
+          "用的是ChatGPT出現前的真履歷和真職缺。",
+          "每個職缺配20份履歷，讓AI照職缺改寫。",
+          "再用電腦比對：內容越像職缺，排越前面。"
+        ],
+        [
+          "假設20份履歷裡，只有前五名能面試。",
+          "先記下改寫前，電腦排出的前五名。",
+          "AI只改寫一次，其中超過一半掉出前五。",
+          "而且這20份履歷，開始愈來愈像。"
+        ],
+        [
+          "再讓另一個AI，逐句對照原本的履歷。",
+          "很多句子，原本的履歷找不到依據。",
+          "例如有一份，多出原本沒有的整段工作經歷。"
+        ],
+        [
+          "把原文找不到依據的句子，換回原文或刪掉。",
+          "改寫後更像職缺的效果，幾乎消失。",
+          "但跟改寫前比，仍有超過三分之一被擠掉。",
+          "整句替換可能連合理改寫也刪了，也不是真招募。"
+        ],
+        [
+          "模擬中，大家都用AI改履歷，",
+          "只看相似度的排名就會洗牌。",
+          "留言有題改完履歷的自我檢查，先存起來。"
+        ]
+      ],
+      "icons": [
+        [],
+        [
+          "file-text",
+          "briefcase",
+          "robot"
+        ],
+        [
+          "trophy",
+          "medal",
+          "award",
+          "trending-down"
+        ],
+        [
+          "search"
+        ],
+        [
+          "pencil",
+          "sparkles"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 60.52,
+        "cover_offset_ms": 7285,
+        "tts": "gemini Achird"
+      },
+      "en": {
+        "file": "video_en.mp4",
+        "duration": 64.4,
+        "cover_offset_ms": 7911,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "u1qGpeaFTIU",
+          "url": "https://youtube.com/shorts/u1qGpeaFTIU"
+        },
+        "instagram": {
+          "id": "18131183398917209",
+          "url": "https://www.instagram.com/reel/DgpRxfOsSoq/"
+        },
+        "threads": {
+          "id": "18133201750846341",
+          "url": "https://www.threads.com/@human__behavior__decode/post/DgpR5EXAqAT"
+        }
+      },
+      "en": {
+        "instagram": {
+          "id": "18052925447823796",
+          "url": "https://www.instagram.com/reel/DgpSCO_P2xp/"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261207-resume-optimization-with-large-language",
+    "pick_reason": "A computational study of resume optimization with LLMs shows how applicants' use of AI to tailor resumes scrambles the rankings employers rely on, a concrete job-hunting behavior with a clear measurement method that can be shown in 3-4 visual steps. Signals: Notes favor concrete everyday-life topics with a clear comparison and a close tie to viewers' own work and daily life, and an earlier hiring-related post drew interest; this pick avoids the recently covered political and persuasion topics."
   }
 ]

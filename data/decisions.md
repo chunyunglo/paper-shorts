@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-07
+
+- **短影音 Short** · [大家都用AI改履歷，相似度排名會洗牌 / When Everyone Uses AI on Resumes, Rankings Reshuffle](https://youtube.com/shorts/u1qGpeaFTIU)
+  - 論文 Paper: [Resume optimization with large language models disrupts candidate rankings in recruitment](https://arxiv.org/abs/2612.05930) (arXiv cs.CY)
+  - 為什麼 Why: A computational study of resume optimization with LLMs shows how applicants' use of AI to tailor resumes scrambles the rankings employers rely on, a concrete job-hunting behavior with a clear measurement method that can be shown in 3-4 visual steps. Signals: Notes favor concrete everyday-life topics with a clear comparison and a close tie to viewers' own work and daily life, and an earlier hiring-related post drew interest; this pick avoids the recently covered political and persuasion topics.
+
 ## 2026-12-06
 
 - **股市篇 Stock series** · evening · question · [link](https://www.threads.com/@human__behavior__decode/post/DgnxSZAifl-)
