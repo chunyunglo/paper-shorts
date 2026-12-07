@@ -579,5 +579,19 @@
     "why": "Threads has no room today and no headline links responsibly, so we use Saturday for the once-a-week roundup on Instagram in English, which the notes suggest resuming after English was dropped without a data-based reason, while keeping image-post effort to a single carousel since such posts have drawn very few views.",
     "id": "18115464284180781",
     "url": "https://www.instagram.com/p/DgkRi_Qkcru/"
+  },
+  {
+    "posted": "2026-12-07T13:59:04+00:00",
+    "platform": "instagram",
+    "lang": "zh",
+    "kind": "follow_up",
+    "episodes": [
+      "20261207-resume-optimization-with-large-language"
+    ],
+    "text": "如果每個人都用AI改履歷，誰會排在前面？\n\n我們今天介紹的研究（arXiv, 2026）做了一個模擬。研究者從兩份公開的Kaggle資料取出真實履歷和職缺，資料都早於ChatGPT。研究涵蓋8種職業，例如老師、會計、業務。每種職業固定一則職缺，抽20份履歷，重複10次，共1,600組履歷和職缺的配對。\n\n每份履歷由三個開源小模型之一（Llama 3-8B、Mistral-7B、Qwen 2.5-7B）連續改寫10次。研究者用了四種提示方式，都要求保留事實。研究者用「履歷和職缺的文字相似度」來代替演算法篩選。\n\n發現：\n・改寫後相似度提高約24%到48%，同一職缺的履歷彼此變得更像\n・只改寫一次，20份裡原本的前五名，就有55%到71%被擠下\n・改寫10次後，事實查核模型把37%到74%的句子標為原履歷沒有根據\n・把這些句子換回原句或刪掉，相似度的增幅幾乎消失，但原前五名仍有約35%到38%被擠下\n\n要注意：這是用文字相似度簡化的篩選，沒有看求職者的實際能力、招募者的判斷或錄取結果。所以排名變動不代表招募變得不準或不公平。研究只用三個小模型；作者也提到，較大的模型可能較少加入沒根據的內容。\n\n完整說明在我們的影片裡，論文連結：https://arxiv.org/abs/2612.05930\n\n#行為解碼 #AI #求職 #履歷 #研究",
+    "news": null,
+    "why": "Threads has no room today and none of the headlines (mostly elections, violence, conflict and markets) can be linked responsibly, so the one Instagram slot goes to a single follow-up on today's new resume episode, which has clear stated numbers for stat slides; we keep it to one carousel because the notes say image posts draw very few views and effort there should stay low, and we use Chinese since our Chinese image posts have done slightly better than English ones.",
+    "id": "18119484365112175",
+    "url": "https://www.instagram.com/p/Dgpl6HOEZDb/"
   }
 ]

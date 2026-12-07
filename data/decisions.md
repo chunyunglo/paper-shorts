@@ -7,6 +7,10 @@ Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the we
 
 ## 2026-12-07
 
+- **自由發文 Free post** · instagram/zh · follow_up · [link](https://www.instagram.com/p/Dgpl6HOEZDb/)
+  - 內容 Text: 如果每個人都用AI改履歷，誰會排在前面？ 我們今天介紹的研究（arXiv, 2026）做了一個模擬。研究者從兩份公開的Kaggle資料取出真實履歷和職缺，資料都早於ChatGPT。研究涵蓋8種職業，例如老師、會計、業務。每種職業固定一則職缺…
+  - 為什麼 Why: Threads has no room today and none of the headlines (mostly elections, violence, conflict and markets) can be linked responsibly, so the one Instagram slot goes to a single follow-up on today's new resume episode, which has clear stated numbers for stat slides; we keep it to one carousel because the notes say image posts draw very few views and effort there should stay low, and we use Chinese since our Chinese image posts have done slightly better than English ones.
+  - 根據的集數 Based on: 20261207-resume-optimization-with-large-language
 - **短影音 Short** · [大家都用AI改履歷，相似度排名會洗牌 / When Everyone Uses AI on Resumes, Rankings Reshuffle](https://youtube.com/shorts/u1qGpeaFTIU)
   - 論文 Paper: [Resume optimization with large language models disrupts candidate rankings in recruitment](https://arxiv.org/abs/2612.05930) (arXiv cs.CY)
   - 為什麼 Why: A computational study of resume optimization with LLMs shows how applicants' use of AI to tailor resumes scrambles the rankings employers rely on, a concrete job-hunting behavior with a clear measurement method that can be shown in 3-4 visual steps. Signals: Notes favor concrete everyday-life topics with a clear comparison and a close tie to viewers' own work and daily life, and an earlier hiring-related post drew interest; this pick avoids the recently covered political and persuasion topics.
