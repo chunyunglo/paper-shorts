@@ -5,6 +5,14 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-08
+
+- **股市篇 Stock series** · evening · question · [link](https://www.threads.com/@human__behavior__decode/post/Dgq9NJujFTz)
+  - 內容 Text: 🌙 盤後研究室｜「我早就喜歡他了」：藝人突然爆紅，最早的粉絲會轉身離開嗎？ 研究分析 Last.fm 約 59 萬名用戶、2005–2013 年的聽歌紀錄，找出 78 次沒有新專輯、新聽眾卻暴增三倍以上的時刻（例如歌曲被用在電影裡），再追蹤…
+  - 論文 Paper: [Before They Were Cool: Do Early Fans Abandon Artists Who Suddenly Become Popular? Evidence from Online Music Listening](https://arxiv.org/abs/2611.33619) (arXiv cs.HC)
+  - 為什麼 Why: 近期盤後多是抽象市場機制，這篇是真實行為資料、貼近讀者自身習慣，和今早的主題不同，也避開跟大盤新聞硬連結。
+  - 花費 Claude cost: US$0.247
+
 ## 2026-12-07
 
 - **自由發文 Free post** · instagram/zh · follow_up · [link](https://www.instagram.com/p/Dgpl6HOEZDb/)

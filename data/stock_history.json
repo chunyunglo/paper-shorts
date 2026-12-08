@@ -1541,5 +1541,34 @@
     "cost_usd": 0.182,
     "id": "17929954530444060",
     "url": "https://www.threads.com/@human__behavior__decode/post/DgnxSZAifl-"
+  },
+  {
+    "posted": "2026-12-08T02:42:30+00:00",
+    "platform": "threads",
+    "lang": "zh",
+    "slot": "evening",
+    "kind": "question",
+    "text": "🌙 盤後研究室｜「我早就喜歡他了」：藝人突然爆紅，最早的粉絲會轉身離開嗎？\n\n研究分析 Last.fm 約 59 萬名用戶、2005–2013 年的聽歌紀錄，找出 78 次沒有新專輯、新聽眾卻暴增三倍以上的時刻（例如歌曲被用在電影裡），再追蹤爆紅前就常聽的老粉絲。\n\n研究發現，老粉絲沒有退場。原本還在聽的人，半年內停聽的比例是 25.8%，對照藝人的老粉絲是 29.1%。已經不聽的人，回頭的比例是 29.6%，對照組是 25.0%。繼續聽的人，也把更多播放給了吸引新聽眾的那首歌。\n\n這只是 2013 年前音樂愛好者的聽歌紀錄，看不到他們心裡有沒有「我先來的」小得意，也不能直接套到投資行為。\n\n你自己面對大家都在追的東西，是想拉開距離，還是被提醒再看一眼？\n\n（研究分享，不是投資建議）",
+    "why": "近期盤後多是抽象市場機制，這篇是真實行為資料、貼近讀者自身習慣，和今早的主題不同，也避開跟大盤新聞硬連結。",
+    "news": null,
+    "paper": {
+      "id": "arxiv:2611.33619",
+      "title": "Before They Were Cool: Do Early Fans Abandon Artists Who Suddenly Become Popular? Evidence from Online Music Listening",
+      "abstract": "Identity-signalling theory, echoed in the hipster's \"I liked them before they were cool\", expects an artist's first fans to pull away once the artist becomes popular, by leaving or by avoiding what the newcomers play. A rival account expects the event that brings the crowd to renew existing listeners' attention to the artist. We test both in the Last.fm listening histories of 594,415 users (21.1 billion plays, 2005-2013), where every play appears on the user's profile. Study 1 detects 78 crowd arrivals: months in which the number of people discovering an artist tripled without a new album, single or EP, for example after a song appeared in a film. Study 2 compares Grammy and Mercury Prize winners with nominees who won nothing. We compare listeners who had played the artist before the crowd arrived (early fans) with early fans of comparison artists. Early fans did not withdraw. Those still listening stopped less often (25.8% vs. 29.1% over six months), and those who had drifted away returned more often (29.6% vs. 25.0%). Those who kept listening converged on the crowd: the song most newcomers played took a larger share of their plays, with no turn to deep cuts. More lapsed fans returned after larger surges, and neither fans with the most distinctive tastes nor fans facing a more mainstream crowd quit more. Award wins brought few new listeners and no clear change. Where listening is displayed by default, early fans moved towards the crowd after sudden popularity, not away from it.",
+      "authors": [
+        "Zihan Chen",
+        "Lei Nico Zheng",
+        "Di Zhu"
+      ],
+      "venue": "arXiv cs.HC",
+      "url": "https://arxiv.org/abs/2611.33619",
+      "pdf_url": "https://arxiv.org/pdf/2611.33619v1",
+      "doi": null,
+      "published": "2026-11-25",
+      "source": "arxiv"
+    },
+    "cost_usd": 0.2469,
+    "id": "17914268466604030",
+    "url": "https://www.threads.com/@human__behavior__decode/post/Dgq9NJujFTz"
   }
 ]
