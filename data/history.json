@@ -15302,5 +15302,373 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261207-resume-optimization-with-large-language",
     "pick_reason": "A computational study of resume optimization with LLMs shows how applicants' use of AI to tailor resumes scrambles the rankings employers rely on, a concrete job-hunting behavior with a clear measurement method that can be shown in 3-4 visual steps. Signals: Notes favor concrete everyday-life topics with a clear comparison and a close tie to viewers' own work and daily life, and an earlier hiring-related post drew interest; this pick avoids the recently covered political and persuasion topics."
+  },
+  {
+    "episode": "20261208-interevent-time-distributions-of-team-co",
+    "created": "2026-12-08T06:12:45+00:00",
+    "paper": {
+      "id": "arxiv:2612.07353",
+      "title": "Interevent time distributions of team communication in online games",
+      "abstract": "Team chat in multiplayer online games is many-to-many communication embedded in a shared task of limited duration. We analyze timestamped team chat from 10{,}000 Dota~2 matches in five game modes and test three hypotheses about how the timing of messages is generated: a single renewal process, a two-regime process of conversational bursts and silences, and a separate process for the first message of a match. A single process is rejected. The exponential distribution fails by a wide margin in every mode, and even the best single distribution, the lognormal, is outperformed by a two-regime model. Gaps within bursts follow a narrow lognormal distribution with a typical value of 3.5-4.7s, and silences between bursts follow a broader lognormal distribution with a typical value of 2.5-3.5min. Together, the two regimes reproduce the full inter-event-time distribution, which is heavy-tailed but not a power law. The time to the first message is light-tailed and close to Weibull in untruncated fits, with a median of 5.5-10.4min; its hazard decreases in 5 modes and $\\hat{k}$ is sensitive to match duration truncation. Team chat is therefore best described by three phases, namely initiation, exchange within bursts and silence between bursts. All game modes share this structure but differ in parameter values, and the results are robust to the threshold used to detect bursts. Heavy-tailed time statistics in group communication can thus arise from a mixture of regimes that are not memoryless rather than from a single generative mechanism.",
+      "authors": [
+        "Jin Han",
+        "Petter Holme"
+      ],
+      "venue": "arXiv physics.soc-ph",
+      "url": "https://arxiv.org/abs/2612.07353",
+      "pdf_url": "https://arxiv.org/pdf/2612.07353v1",
+      "doi": null,
+      "published": "2026-12-04",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "玩團隊線上遊戲，隊友什麼時候才會開口？",
+      "answer_zh": "先安靜好幾分鐘，開口後快速聊，再沉默一陣。",
+      "title_zh": "Dota 2 隊友先安靜，再一陣一陣聊",
+      "title_en": "Dota 2 Teammates: A Long Wait, Then Chat in Bursts",
+      "paper_title_zh": "線上遊戲團隊溝通的事件間隔時間分布",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "何時開口",
+          "heading_en": "SPEAKING UP",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "何時開口？",
+          "big_text_en": "When do they type?",
+          "lines": [
+            {
+              "zh": "玩 Dota 2，隊友何時才開口？",
+              "en": "In Dota 2, when do teammates start typing?"
+            },
+            {
+              "zh": "只看有人打字的對戰，先等多久、聊多快？",
+              "en": "In matches with chat, how long is the wait, and how fast the talk?"
+            }
+          ]
+        },
+        {
+          "visual": "paper",
+          "heading_zh": "論文",
+          "heading_en": "THE PAPER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "這是一篇分析 Dota 2 隊伍聊天時間的新研究。",
+              "en": "A new study of team chat timing in the game Dota 2."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "隊友",
+            "聊天訊息",
+            "第幾秒"
+          ],
+          "labels_en": [
+            "Teammates",
+            "Chat messages",
+            "Seconds in"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "每則聊天訊息，都記著是開賽後第幾秒打的。",
+              "en": "Every message is stamped with the second it was typed."
+            },
+            {
+              "zh": "研究者只量時間，不看內容。",
+              "en": "They measured only timing, not what was said."
+            },
+            {
+              "zh": "沒人打字的對戰不算進來，最多的一種玩法超過一半。",
+              "en": "Matches with no chat are skipped; in one mode that was over half."
+            }
+          ]
+        },
+        {
+          "visual": "clusters",
+          "heading_zh": "方法",
+          "heading_en": "THE METHOD",
+          "labels": [
+            "幾秒一則",
+            "長時間沉默",
+            "第一句"
+          ],
+          "labels_en": [
+            "Seconds apart",
+            "Long silences",
+            "First message"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "他們量出相鄰兩則訊息之間隔了多久。",
+              "en": "They measured the gap between each pair of messages."
+            },
+            {
+              "zh": "結果間隔分成兩群：幾秒內，或好幾分鐘。",
+              "en": "The gaps fell into two groups: a few seconds, or several minutes."
+            },
+            {
+              "zh": "第一句前面沒有訊息，所以另外算開賽後等多久。",
+              "en": "The first message has nothing before it, so they timed it from the match start."
+            }
+          ]
+        },
+        {
+          "visual": "journey",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [
+            "開賽",
+            "第一句",
+            "快速聊",
+            "沉默"
+          ],
+          "labels_en": [
+            "Match starts",
+            "First message",
+            "Rapid chat",
+            "Silence"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "有人開口的比賽裡，第一句大約等五到十分鐘。",
+              "en": "In matches where anyone typed, the first message took about 5 to 10 minutes."
+            },
+            {
+              "zh": "所以聊天有三段：等第一句、快速聊、再沉默。",
+              "en": "So chat has three phases: waiting for the first message, rapid talk, then silence."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "快聊與沉默",
+          "heading_en": "BURSTS VS SILENCE",
+          "labels": [
+            "快速聊",
+            "沉默"
+          ],
+          "labels_en": [
+            "Quick chat",
+            "Silence"
+          ],
+          "values": [],
+          "big_text": "幾秒 vs 幾分鐘",
+          "big_text_en": "Seconds vs minutes",
+          "lines": [
+            {
+              "zh": "一旦聊起來，隊伍每隔幾秒就出現一則訊息。",
+              "en": "Once chat starts, a new message shows up every few seconds."
+            },
+            {
+              "zh": "然後安靜幾分鐘，再開始下一輪。",
+              "en": "Then it goes quiet for a few minutes before the next round."
+            },
+            {
+              "zh": "也就是說，聊天是一陣一陣的。",
+              "en": "So chat comes in waves."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "但書",
+          "heading_en": "CAVEAT",
+          "labels": [
+            "打字聊天",
+            "語音",
+            "地圖記號"
+          ],
+          "labels_en": [
+            "Typed chat",
+            "Voice",
+            "Map signals"
+          ],
+          "values": [],
+          "big_text": "安靜不等於沒合作",
+          "big_text_en": "Silence ≠ no teamwork",
+          "lines": [
+            {
+              "zh": "但研究只看打字，沒看語音和地圖記號。",
+              "en": "But the study saw only typed chat, not voice or map signals."
+            },
+            {
+              "zh": "那是按一下就能提醒隊友的記號。",
+              "en": "Those are marks you tap to alert teammates in the game."
+            },
+            {
+              "zh": "所以安靜，不代表隊友沒在配合。",
+              "en": "So quiet doesn't mean teammates aren't coordinating."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "Dota 2 裡，安靜幾分鐘很常見",
+          "big_text_en": "In Dota 2, quiet spells are common",
+          "lines": [
+            {
+              "zh": "在 Dota 2 裡，隊友安靜幾分鐘很常見。",
+              "en": "In Dota 2, a few quiet minutes from teammates is common."
+            },
+            {
+              "zh": "聊天是一陣一陣的。",
+              "en": "Chat comes in waves."
+            },
+            {
+              "zh": "留言區有自我檢查，先收藏。",
+              "en": "There's a quick self-check in the comments. Save this."
+            }
+          ]
+        }
+      ],
+      "description_zh": "玩 Dota 2 的時候，隊友什麼時候才會開口打字？一份新研究看了一萬場比賽的聊天時間，發現聊天分三段：先等好幾分鐘才有第一句，開口後幾秒一則快速聊，接著又安靜幾分鐘。不過研究只看打字，沒看語音和地圖記號，所以安靜不代表沒在配合。",
+      "description_en": "When do teammates start typing in Dota 2? Researchers collected 10,000 matches, though many had no chat at all. In matches where people did type, chat fell into three phases: a long wait for the first message, a new message every few seconds, then a few quiet minutes. The study describes the timing pattern but does not test why it happens, and it covers typed chat only, so silence doesn't mean no teamwork.",
+      "hashtags": [
+        "線上遊戲",
+        "團隊溝通",
+        "Dota2",
+        "行為科學",
+        "行為解碼",
+        "TeamChat",
+        "OnlineGames",
+        "HumanBehavior"
+      ],
+      "keep_zh": "自我檢查：隊友安靜時，我是不是把沉默當成不配合？先看看他有沒有用地圖上的提醒記號在溝通，再決定要不要開口。",
+      "keep_en": "Self-check: when a teammate goes quiet, am I assuming they're not cooperating? Look for pings or screen cues before deciding to speak up.",
+      "share_zh": "常嫌隊友不講話的朋友",
+      "share_en": "the friend who hates silent teammates",
+      "method_summary": "The researchers analyzed timestamped team chat from 10,000 Dota 2 matches, 2,000 in each of five game modes (Captains Mode, Ranked All Pick, Random Draft, Single Draft, All Pick). Each message is recorded with its time in seconds from the match start. Between 20.7% and 58.3% of matches (depending on mode) had no chat at all; only Captains Mode had more than half of its matches without chat. First-message timing uses only matches with at least one message, and gap analysis needs at least two. They treated the time to the first message and the gaps between later messages separately, and fitted exponential, Weibull, lognormal and power-law distributions by maximum likelihood, comparing them with AIC, BIC, likelihood-ratio tests and plots of the tail. They tested three hypotheses: H1, one single process generates all gaps; H2, two regimes (rapid exchanges within bursts and long silences between bursts, split at a 30-second threshold); H3, the first message follows its own process. H1 was rejected: the exponential fails in every mode and even the best single distribution (lognormal) is beaten by the two-regime model. Within-burst gaps are typically 3.5-4.7 seconds; silences between bursts typically 2.5-3.5 minutes. The first message arrives after a median of about 5.5-10.4 minutes, with a light-tailed, near-exponential or Weibull shape. Results were stable for burst thresholds from 10 to 60 seconds and similar across the five modes, which differ mainly in tempo. Uncertainty came from bootstrapping whole matches.",
+      "limitations": "The analysis covers Dota 2 only and treats gaps as independent, pooling all messages in a match, ignoring who sent them and which conversation thread they belong to; gaps are therefore not individual replies. Only text chat is observed; pings, voice and the shared game view are not, so silence does not mean no coordination. Observation windows end with the match, so first-message times are right-truncated and estimates are sensitive to that. The paper does not link chat to game events or team performance, offers only speculative explanations for the pattern, and cannot say what causes differences between modes. Timing results are only for matches with chat; many matches had none.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "Dota 2 隊友何時才打字？",
+          "這款團隊遊戲，有聊天的比賽要等多久？"
+        ],
+        [
+          "一項新研究，看團隊遊戲 Dota 2 的聊天時間。"
+        ],
+        [
+          "每則訊息，都記下是第幾秒打的。",
+          "只量時間，不看說了什麼。",
+          "沒人打字的比賽不算，有個模式就超過一半。"
+        ],
+        [
+          "他們量每兩則訊息之間隔了多久。",
+          "間隔分成兩群：幾秒，或好幾分鐘。",
+          "第一句前面沒有訊息，就從開賽那刻算起。"
+        ],
+        [
+          "有人開口的比賽裡，第一句大約等五到十分鐘。",
+          "所以聊天有三段：先等第一句，快速聊，再沉默。"
+        ],
+        [
+          "一開始聊，每隔幾秒就冒出一則訊息。",
+          "然後安靜幾分鐘，才進下一輪。",
+          "所以聊天是一波一波的。"
+        ],
+        [
+          "但研究只看打字，沒看語音和地圖記號。",
+          "那是遊戲裡點一下，就能提醒隊友的標記。",
+          "所以安靜，不代表沒在配合。"
+        ],
+        [
+          "Dota 2 隊友安靜好幾分鐘很常見，聊天一波一波。",
+          "留言有個小練習，先收藏。"
+        ]
+      ],
+      "icons": [
+        [],
+        [],
+        [
+          "users",
+          "messages",
+          "stopwatch"
+        ],
+        [
+          "clock",
+          "mood-silence",
+          "message"
+        ],
+        [
+          "flag",
+          "message",
+          "bubble-text",
+          "mood-silence"
+        ],
+        [
+          "bubble-text",
+          "mood-silence"
+        ],
+        [
+          "keyboard",
+          "microphone",
+          "map-pin"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 62.66,
+        "cover_offset_ms": 6373,
+        "tts": "gemini Achird"
+      },
+      "en": {
+        "file": "video_en.mp4",
+        "duration": 65.71,
+        "cover_offset_ms": 7944,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "qbGQAqBG08g",
+          "url": "https://youtube.com/shorts/qbGQAqBG08g"
+        },
+        "instagram": {
+          "id": "18089747702550034",
+          "url": "https://www.instagram.com/reel/Dgr2kosTj9v/"
+        },
+        "threads": {
+          "id": "18185280316427498",
+          "url": "https://www.threads.com/@human__behavior__decode/post/Dgr2rwsRja9"
+        }
+      },
+      "en": {
+        "instagram": {
+          "id": "18139210562493523",
+          "url": "https://www.instagram.com/reel/Dgr21I7ufWx/"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261208-interevent-time-distributions-of-team-co",
+    "pick_reason": "Analyzes timestamped team chat from 10,000 Dota 2 matches to test how message timing is generated (bursts vs. silence), a clear computational study of everyday online behavior that can be shown in 3-4 visual steps and is relatable to gamers in Taiwan and the US. Signals: Notes favor concrete, non-AI everyday-behavior topics with clear comparisons, and this avoids topics close to recent episodes; weak Instagram and Threads numbers were not used to steer the pick."
   }
 ]

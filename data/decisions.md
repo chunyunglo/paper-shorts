@@ -7,6 +7,9 @@ Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the we
 
 ## 2026-12-08
 
+- **短影音 Short** · [Dota 2 隊友先安靜，再一陣一陣聊 / Dota 2 Teammates: A Long Wait, Then Chat in Bursts](https://youtube.com/shorts/qbGQAqBG08g)
+  - 論文 Paper: [Interevent time distributions of team communication in online games](https://arxiv.org/abs/2612.07353) (arXiv physics.soc-ph)
+  - 為什麼 Why: Analyzes timestamped team chat from 10,000 Dota 2 matches to test how message timing is generated (bursts vs. silence), a clear computational study of everyday online behavior that can be shown in 3-4 visual steps and is relatable to gamers in Taiwan and the US. Signals: Notes favor concrete, non-AI everyday-behavior topics with clear comparisons, and this avoids topics close to recent episodes; weak Instagram and Threads numbers were not used to steer the pick.
 - **股市篇 Stock series** · evening · question · [link](https://www.threads.com/@human__behavior__decode/post/Dgq9NJujFTz)
   - 內容 Text: 🌙 盤後研究室｜「我早就喜歡他了」：藝人突然爆紅，最早的粉絲會轉身離開嗎？ 研究分析 Last.fm 約 59 萬名用戶、2005–2013 年的聽歌紀錄，找出 78 次沒有新專輯、新聽眾卻暴增三倍以上的時刻（例如歌曲被用在電影裡），再追蹤…
   - 論文 Paper: [Before They Were Cool: Do Early Fans Abandon Artists Who Suddenly Become Popular? Evidence from Online Music Listening](https://arxiv.org/abs/2611.33619) (arXiv cs.HC)
