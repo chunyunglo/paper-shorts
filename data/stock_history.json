@@ -1570,5 +1570,35 @@
     "cost_usd": 0.2469,
     "id": "17914268466604030",
     "url": "https://www.threads.com/@human__behavior__decode/post/Dgq9NJujFTz"
+  },
+  {
+    "posted": "2026-12-08T23:52:15+00:00",
+    "platform": "threads",
+    "lang": "zh",
+    "slot": "evening",
+    "kind": "question",
+    "text": "🌙 盤後研究室｜你在社群上看到一檔股票被聊得很熱，有幾分只是因為它本來就愛被討論？\n\n有研究分析 2012 年 1 月到 2024 年 10 月、超過 5 億則中國投資人平台（股吧、雪球）的貼文，涵蓋 5,489 家 A 股公司。研究發現：用 415 個公司特徵加上公司固定效應，樣本外約能解釋 48% 的討論熱度變化，但情緒只解釋 7.7%（股吧）和 1.5%（雪球）。兩個平台的熱度變化彼此相近（公司層級平均相關 0.52），情緒卻幾乎各說各話（0.12）。\n\n這代表：在這組特徵下，熱度有一大塊可預測，情緒則難得多。但這是中國 A 股的資料，不能直接套到台股，也不是任何操作訊號。\n\n（研究分享，不是投資建議）",
+    "why": "近期盤後多為抽象機制題，這篇是投資人實際貼文的行為資料，貼近讀者自己看社群的習慣，也避開本週已用過的情緒預測、天氣和基金題材。",
+    "news": null,
+    "paper": {
+      "id": "arxiv:2612.09376",
+      "title": "Structural Attention and Sentiment",
+      "abstract": "Using more than 500 million posts from Guba and Xueqiu, two major Chinese investor platforms, we decompose attention and sentiment into characteristic-explained and residual components. Attention is strongly correlated across platforms, both across firms and within firms over time, whereas sentiment exhibits nearly zero correlations. A set of 415 firm characteristics and estimated firm fixed effects explains nearly half of attention variation but less than one-tenth of sentiment variation out of sample, a contrast that holds across machine-learning models. Yet explained variation and incremental return predictability diverge. Characteristic-explained attention adds little predictive power beyond characteristic-based return forecasts. By contrast, although the models explain little of sentiment variation, characteristic-explained sentiment remains strongly predictive of future returns, negatively on Guba and positively on Xueqiu. Residual sentiment predicts higher returns on both platforms. The opposing return implications of characteristic-explained sentiment are associated with differences in how investor communities weight firm characteristics, particularly profitability and investment. These findings suggest that sentiment's asset-pricing content depends on how investor communities interpret observable firm information: similar expressed evaluations can embed different characteristic weights and carry different implications for subsequent returns.",
+      "authors": [
+        "Minyi Hu",
+        "Yan Liu",
+        "Zheyuan Yang",
+        "Wu Zhu"
+      ],
+      "venue": "arXiv q-fin.ST",
+      "url": "https://arxiv.org/abs/2612.09376",
+      "pdf_url": "https://arxiv.org/pdf/2612.09376v1",
+      "doi": null,
+      "published": "2026-12-06",
+      "source": "arxiv"
+    },
+    "cost_usd": 0.2697,
+    "id": "18209989333373465",
+    "url": "https://www.threads.com/@human__behavior__decode/post/DgtOiQCmbx3"
   }
 ]

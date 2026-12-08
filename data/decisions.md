@@ -7,6 +7,11 @@ Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the we
 
 ## 2026-12-08
 
+- **股市篇 Stock series** · evening · question · [link](https://www.threads.com/@human__behavior__decode/post/DgtOiQCmbx3)
+  - 內容 Text: 🌙 盤後研究室｜你在社群上看到一檔股票被聊得很熱，有幾分只是因為它本來就愛被討論？ 有研究分析 2012 年 1 月到 2024 年 10 月、超過 5 億則中國投資人平台（股吧、雪球）的貼文，涵蓋 5,489 家 A 股公司。研究發現：用…
+  - 論文 Paper: [Structural Attention and Sentiment](https://arxiv.org/abs/2612.09376) (arXiv q-fin.ST)
+  - 為什麼 Why: 近期盤後多為抽象機制題，這篇是投資人實際貼文的行為資料，貼近讀者自己看社群的習慣，也避開本週已用過的情緒預測、天氣和基金題材。
+  - 花費 Claude cost: US$0.270
 - **短影音 Short** · [Dota 2 隊友先安靜，再一陣一陣聊 / Dota 2 Teammates: A Long Wait, Then Chat in Bursts](https://youtube.com/shorts/qbGQAqBG08g)
   - 論文 Paper: [Interevent time distributions of team communication in online games](https://arxiv.org/abs/2612.07353) (arXiv physics.soc-ph)
   - 為什麼 Why: Analyzes timestamped team chat from 10,000 Dota 2 matches to test how message timing is generated (bursts vs. silence), a clear computational study of everyday online behavior that can be shown in 3-4 visual steps and is relatable to gamers in Taiwan and the US. Signals: Notes favor concrete, non-AI everyday-behavior topics with clear comparisons, and this avoids topics close to recent episodes; weak Instagram and Threads numbers were not used to steer the pick.
