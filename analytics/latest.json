@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-07T10:25:56+00:00",
+ "collected_at": "2026-12-08T12:16:36+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 5,
-   "viewCount": 3635,
-   "videoCount": 77
+   "viewCount": 3699,
+   "videoCount": 79
   }
  },
  "notes": [],
@@ -3779,7 +3779,7 @@
    "paper": "AI Deactivation Reduces Loneliness and Increases Social Interaction",
    "created": "2026-11-22T06:09:27+00:00",
    "metrics": {
-    "views": 19,
+    "views": 20,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -3845,7 +3845,7 @@
    "paper": "AI Deactivation Reduces Loneliness and Increases Social Interaction",
    "created": "2026-11-22T06:09:27+00:00",
    "metrics": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -3865,7 +3865,7 @@
    "paper": "The Times They Are A-Changin': Tracking Global Trends through the Lens of Web Search",
    "created": "2026-11-23T06:18:51+00:00",
    "metrics": {
-    "views": 302,
+    "views": 303,
     "likes": 2,
     "comments": 1,
     "duration": "PT46S",
@@ -4327,15 +4327,15 @@
    "paper": "Proverbs As A Window On Collective Prescriptions",
    "created": "2026-11-27T06:10:15+00:00",
    "metrics": {
-    "views": 29,
+    "views": 31,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M19S",
     "privacy": "public",
     "published": "2026-11-27T11:03:45Z",
     "estimatedMinutesWatched": 2,
-    "averageViewDuration": 19,
-    "averageViewPercentage": 24.6,
+    "averageViewDuration": 16,
+    "averageViewPercentage": 21.36,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4723,7 +4723,7 @@
    "paper": "When the Count Becomes the Goal: How Reading Challenges Shift Readers Toward Shorter Books",
    "created": "2026-12-03T06:11:06+00:00",
    "metrics": {
-    "views": 25,
+    "views": 26,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M13S",
@@ -4789,15 +4789,15 @@
    "paper": "Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement",
    "created": "2026-12-04T06:10:06+00:00",
    "metrics": {
-    "views": 28,
+    "views": 57,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M22S",
     "privacy": "public",
     "published": "2026-12-04T11:03:48Z",
-    "estimatedMinutesWatched": 3,
-    "averageViewDuration": 15,
-    "averageViewPercentage": 19.19,
+    "estimatedMinutesWatched": 4,
+    "averageViewDuration": 13,
+    "averageViewPercentage": 16.1,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4876,12 +4876,17 @@
    "paper": "Reducing belief in conspiracy theories as they unfold using large language models",
    "created": "2026-12-05T06:15:00+00:00",
    "metrics": {
-    "views": 107,
+    "views": 82,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M13S",
     "privacy": "public",
-    "published": "2026-12-05T11:03:33Z"
+    "published": "2026-12-05T11:03:33Z",
+    "estimatedMinutesWatched": 11,
+    "averageViewDuration": 20,
+    "averageViewPercentage": 28.550000000000004,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4958,7 +4963,7 @@
    "paper": "Forecasting metropolitan modal split through machine learning: an aggregate hybrid model from mobile phone data based on accessibility and territorial typology in Madrid",
    "created": "2026-12-06T06:15:57+00:00",
    "metrics": {
-    "views": 31,
+    "views": 32,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M14S",
@@ -5019,13 +5024,177 @@
    "paper": "Forecasting metropolitan modal split through machine learning: an aggregate hybrid model from mobile phone data based on accessibility and territorial typology in Madrid",
    "created": "2026-12-06T06:15:57+00:00",
    "metrics": {
-    "views": 33,
-    "reach": 27,
+    "views": 34,
+    "reach": 28,
     "likes": 1,
     "comments": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261207-resume-optimization-with-large-language",
+   "title": "When Everyone Uses AI on Resumes, Rankings Reshuffle",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "youtube",
+   "id": "u1qGpeaFTIU",
+   "url": "https://youtube.com/shorts/u1qGpeaFTIU",
+   "paper": "Resume optimization with large language models disrupts candidate rankings in recruitment",
+   "created": "2026-12-07T06:10:33+00:00",
+   "metrics": {
+    "views": 96,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT1M1S",
+    "privacy": "public",
+    "published": "2026-12-07T11:03:51Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261207-resume-optimization-with-large-language",
+   "title": "When Everyone Uses AI on Resumes, Rankings Reshuffle",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "instagram",
+   "id": "18131183398917209",
+   "url": "https://www.instagram.com/reel/DgpRxfOsSoq/",
+   "paper": "Resume optimization with large language models disrupts candidate rankings in recruitment",
+   "created": "2026-12-07T06:10:33+00:00",
+   "metrics": {
+    "views": 144,
+    "reach": 131,
+    "likes": 1,
+    "comments": 1,
+    "saved": 1,
+    "shares": 1,
+    "total_interactions": 4
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261207-resume-optimization-with-large-language",
+   "title": "When Everyone Uses AI on Resumes, Rankings Reshuffle",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "threads",
+   "id": "18133201750846341",
+   "url": "https://www.threads.com/@human__behavior__decode/post/DgpR5EXAqAT",
+   "paper": "Resume optimization with large language models disrupts candidate rankings in recruitment",
+   "created": "2026-12-07T06:10:33+00:00",
+   "metrics": {
+    "views": 18,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261207-resume-optimization-with-large-language",
+   "title": "When Everyone Uses AI on Resumes, Rankings Reshuffle",
+   "lang": "en",
+   "format": "answer_first",
+   "platform": "instagram",
+   "id": "18052925447823796",
+   "url": "https://www.instagram.com/reel/DgpSCO_P2xp/",
+   "paper": "Resume optimization with large language models disrupts candidate rankings in recruitment",
+   "created": "2026-12-07T06:10:33+00:00",
+   "metrics": {
+    "views": 11,
+    "reach": 10,
+    "likes": 1,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261208-interevent-time-distributions-of-team-co",
+   "title": "Dota 2 Teammates: A Long Wait, Then Chat in Bursts",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "youtube",
+   "id": "qbGQAqBG08g",
+   "url": "https://youtube.com/shorts/qbGQAqBG08g",
+   "paper": "Interevent time distributions of team communication in online games",
+   "created": "2026-12-08T06:12:45+00:00",
+   "metrics": {
+    "views": 0,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT1M3S",
+    "privacy": "public",
+    "published": "2026-12-08T11:04:14Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261208-interevent-time-distributions-of-team-co",
+   "title": "Dota 2 Teammates: A Long Wait, Then Chat in Bursts",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "instagram",
+   "id": "18089747702550034",
+   "url": "https://www.instagram.com/reel/Dgr2kosTj9v/",
+   "paper": "Interevent time distributions of team communication in online games",
+   "created": "2026-12-08T06:12:45+00:00",
+   "metrics": {
+    "views": 4,
+    "reach": 2,
+    "likes": 0,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261208-interevent-time-distributions-of-team-co",
+   "title": "Dota 2 Teammates: A Long Wait, Then Chat in Bursts",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "threads",
+   "id": "18185280316427498",
+   "url": "https://www.threads.com/@human__behavior__decode/post/Dgr2rwsRja9",
+   "paper": "Interevent time distributions of team communication in online games",
+   "created": "2026-12-08T06:12:45+00:00",
+   "metrics": {
+    "views": 5,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261208-interevent-time-distributions-of-team-co",
+   "title": "Dota 2 Teammates: A Long Wait, Then Chat in Bursts",
+   "lang": "en",
+   "format": "classic",
+   "platform": "instagram",
+   "id": "18139210562493523",
+   "url": "https://www.instagram.com/reel/Dgr21I7ufWx/",
+   "paper": "Interevent time distributions of team communication in online games",
+   "created": "2026-12-08T06:12:45+00:00",
+   "metrics": {
+    "views": 25,
+    "reach": 17,
+    "likes": 0,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1
    }
   },
   {
@@ -5751,7 +5920,7 @@
    "paper": "20261123-the-times-they-are-a-changin-tracking-gl",
    "created": "2026-11-23T13:26:59+00:00",
    "metrics": {
-    "views": 9,
+    "views": 10,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -5835,6 +6004,26 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 1
+   }
+  },
+  {
+   "kind": "social",
+   "episode": "social-41",
+   "title": "如果每個人都用AI改履歷，誰會排在前面？\n\n我們今天介紹的研究（arXiv, 2026）做了一個模擬。研究者從兩份公開的Kaggle資料取出真實履歷和職缺，資料",
+   "lang": "zh",
+   "platform": "instagram",
+   "id": "18119484365112175",
+   "url": "https://www.instagram.com/p/Dgpl6HOEZDb/",
+   "paper": "20261207-resume-optimization-with-large-language",
+   "created": "2026-12-07T13:59:04+00:00",
+   "metrics": {
+    "views": 11,
+    "reach": 3,
+    "likes": 0,
+    "comments": 0,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
    }
   },
   {
@@ -5943,7 +6132,7 @@
    "paper": "The cross-section of speculator skill: Evidence from day trading",
    "created": "2026-11-12T20:33:52+00:00",
    "metrics": {
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6038,7 +6227,7 @@
    "paper": "Speed-to-Power Dominates Energy Costs for AI Data Centers: Technoeconomic Analysis of Powering AI in the Continental United States",
    "created": "2026-11-14T11:10:57+00:00",
    "metrics": {
-    "views": 36,
+    "views": 37,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6285,7 +6474,7 @@
    "paper": "Huge If True: Learning from the Size of the Surprise",
    "created": "2026-11-18T20:59:16+00:00",
    "metrics": {
-    "views": 45,
+    "views": 46,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6456,7 +6645,7 @@
    "paper": "Explaining Realized Returns: Roll's $R^2$ 40 Years Later",
    "created": "2026-11-21T19:53:32+00:00",
    "metrics": {
-    "views": 37,
+    "views": 38,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6494,7 +6683,7 @@
    "paper": "Scaling classical hardware for accurate real-time quantum error correction",
    "created": "2026-11-22T12:15:17+00:00",
    "metrics": {
-    "views": 24,
+    "views": 25,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6817,7 +7006,7 @@
    "paper": "Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels",
    "created": "2026-12-05T21:01:22+00:00",
    "metrics": {
-    "views": 23,
+    "views": 33,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6836,7 +7025,26 @@
    "paper": "The AI Disclosure Paradox: Operational Disclosure and the Rise of Corporate AI Narratives",
    "created": "2026-12-06T21:00:39+00:00",
    "metrics": {
-    "views": 16,
+    "views": 20,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "stock",
+   "episode": "stock-53",
+   "title": "🌙 盤後研究室｜「我早就喜歡他了」：藝人突然爆紅，最早的粉絲會轉身離開嗎？\n\n研究分析 Last.fm 約 59 萬名用戶、2005–2013 年的聽歌紀錄，找",
+   "lang": "zh",
+   "platform": "threads",
+   "id": "17914268466604030",
+   "url": "https://www.threads.com/@human__behavior__decode/post/Dgq9NJujFTz",
+   "paper": "Before They Were Cool: Do Early Fans Abandon Artists Who Suddenly Become Popular? Evidence from Online Music Listening",
+   "created": "2026-12-08T02:42:30+00:00",
+   "metrics": {
+    "views": 4,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
