@@ -7,6 +7,10 @@ Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the we
 
 ## 2026-12-09
 
+- **自由發文 Free post** · threads/zh · follow_up · [link](https://www.threads.com/@human__behavior__decode/post/DgvFV0plAGH)
+  - 內容 Text: 推文用字比較負面，就代表大家對這個族群有敵意嗎？ 我們今天介紹的研究（arXiv, 2026）分析了2012到2022年的推文。資料來自一個隨機抽取10%公開推文的存檔，只看談到八個族群的貼文：穆斯林、自由派、保守派、移民、猶太人、LGBT…
+  - 為什麼 Why: This is today's new short and the channel notes ask for a Chinese Threads follow-up with every new short, since that has been the cheapest reach on Threads; leading with the limitation people tend to miss keeps it neutral, and none of today's headlines link to our papers responsibly.
+  - 根據的集數 Based on: 20261209-when-we-talk-about-them-linguistic-frami
 - **短影音 Short** · [推特上談這八個族群，用字比較負面？ / Tweets About Eight Groups Used More Negative Words](https://youtube.com/shorts/FI2m-VNNAA0)
   - 論文 Paper: [When "We" talk about "Them": Linguistic framing of social groups on Twitter](https://arxiv.org/abs/2612.09256) (arXiv cs.SI)
   - 為什麼 Why: A large-scale computational analysis of how Twitter language frames eight social groups from 2012 to 2022 uses LLM annotation and temporal modeling to measure real behavior, and the result can be shown in 3-4 visual steps. Signals: Notes favor concrete findings with a clear comparison, and this one steers clear of recent episode topics; the low-view results on abstract topics were a minor caution.

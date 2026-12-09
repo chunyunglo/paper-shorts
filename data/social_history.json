@@ -593,5 +593,19 @@
     "why": "Threads has no room today and none of the headlines (mostly elections, violence, conflict and markets) can be linked responsibly, so the one Instagram slot goes to a single follow-up on today's new resume episode, which has clear stated numbers for stat slides; we keep it to one carousel because the notes say image posts draw very few views and effort there should stay low, and we use Chinese since our Chinese image posts have done slightly better than English ones.",
     "id": "18119484365112175",
     "url": "https://www.instagram.com/p/Dgpl6HOEZDb/"
+  },
+  {
+    "posted": "2026-12-09T17:10:17+00:00",
+    "platform": "threads",
+    "lang": "zh",
+    "kind": "follow_up",
+    "episodes": [
+      "20261209-when-we-talk-about-them-linguistic-frami"
+    ],
+    "text": "推文用字比較負面，就代表大家對這個族群有敵意嗎？\n\n我們今天介紹的研究（arXiv, 2026）分析了2012到2022年的推文。資料來自一個隨機抽取10%公開推文的存檔，只看談到八個族群的貼文：穆斯林、自由派、保守派、移民、猶太人、LGBTQ+、美國黑人、難民。研究者用一份詞彙表，給每個英文字1到9的「開心分數」，再算平均。\n\n一般推文約6.06。八個族群都比較低，例如保守派5.54、自由派5.48，難民最低，是4.85。拉低分數的字包括racist、fraud、violence、terrorist。\n\n但作者提醒：負面用字不等於敵意。批評歧視、表達聲援、描述壞消息，也都會用到這些字。另外，AI標記的準確度只算中等，資料也只來自一個平台，看不出原因。\n\n你覺得，光看用字能讀出多少態度？",
+    "news": null,
+    "why": "This is today's new short and the channel notes ask for a Chinese Threads follow-up with every new short, since that has been the cheapest reach on Threads; leading with the limitation people tend to miss keeps it neutral, and none of today's headlines link to our papers responsibly.",
+    "id": "17925865086454962",
+    "url": "https://www.threads.com/@human__behavior__decode/post/DgvFV0plAGH"
   }
 ]
