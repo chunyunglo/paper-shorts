@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-09
+
+- **短影音 Short** · [推特上談這八個族群，用字比較負面？ / Tweets About Eight Groups Used More Negative Words](https://youtube.com/shorts/FI2m-VNNAA0)
+  - 論文 Paper: [When "We" talk about "Them": Linguistic framing of social groups on Twitter](https://arxiv.org/abs/2612.09256) (arXiv cs.SI)
+  - 為什麼 Why: A large-scale computational analysis of how Twitter language frames eight social groups from 2012 to 2022 uses LLM annotation and temporal modeling to measure real behavior, and the result can be shown in 3-4 visual steps. Signals: Notes favor concrete findings with a clear comparison, and this one steers clear of recent episode topics; the low-view results on abstract topics were a minor caution.
+
 ## 2026-12-08
 
 - **股市篇 Stock series** · evening · question · [link](https://www.threads.com/@human__behavior__decode/post/DgtOiQCmbx3)

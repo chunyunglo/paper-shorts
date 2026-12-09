@@ -15670,5 +15670,332 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261208-interevent-time-distributions-of-team-co",
     "pick_reason": "Analyzes timestamped team chat from 10,000 Dota 2 matches to test how message timing is generated (bursts vs. silence), a clear computational study of everyday online behavior that can be shown in 3-4 visual steps and is relatable to gamers in Taiwan and the US. Signals: Notes favor concrete, non-AI everyday-behavior topics with clear comparisons, and this avoids topics close to recent episodes; weak Instagram and Threads numbers were not used to steer the pick."
+  },
+  {
+    "episode": "20261209-when-we-talk-about-them-linguistic-frami",
+    "created": "2026-12-09T06:12:20+00:00",
+    "paper": {
+      "id": "arxiv:2612.09256",
+      "title": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
+      "abstract": "Language about social groups reflects broader social and political narratives. We examine the linguistic framing of eight social groups--- Muslims, Liberals, Conservatives, Immigrants, Jews, LGBTQ+ individuals, Black Americans, and Refugees---on Twitter (X) from 2012 to 2022. Combining LLM-assisted annotation, temporal modeling, semantic projections, and thematic clustering, we investigate linguistic variation across identities and over time. We find nonlinear, event-associated patterns of group-referencing posts, with discriminatory framing more prevalent than supportive or neutral framing. All eight group-referencing corpora exhibit lower lexical happiness than general Twitter posts, with conflict-, discrimination-, and violence-related vocabulary contributing to these differences. Natural language processing reveals substantial lexical diversity across groups, including distinct political, religious, racial, and migration-related associations. Ousiometric analyses reveal shifts toward greater Power, Danger, and Aggression in political posts around 2015--2016, with four significant Liberal--Conservative differences. Baseline semantic projections associate Conservatives with Power, Liberals with Danger, Muslims with Goodness, and Refugees, Immigrants, and Black Americans with Weakness. Thematic analysis reveals strong group--topic associations (Cramer's V=0.599) and significant differences in lexical happiness across themes after controlling for group and year. Together, these findings describe how negativity, linguistic associations, and thematic framing differ across social identities in online discourse.",
+      "authors": [
+        "Tabia Tanzin Prama",
+        "Julia Witte Zimmerman",
+        "Michael V. Arnold",
+        "Christopher M. Danforth",
+        "Peter Sheridan Dodds"
+      ],
+      "venue": "arXiv cs.SI",
+      "url": "https://arxiv.org/abs/2612.09256",
+      "pdf_url": "https://arxiv.org/pdf/2612.09256v1",
+      "doi": null,
+      "published": "2026-12-05",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "推特上談到某些族群的貼文，都在罵人嗎？",
+      "answer_zh": "提到這些族群的推文用字較負面，但未必是在罵人。",
+      "title_zh": "推特上談這八個族群，用字比較負面？",
+      "title_en": "Tweets About Eight Groups Used More Negative Words",
+      "paper_title_zh": "當「我們」談論「他們」：推特上對社會群體的語言框架",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "答案",
+          "heading_en": "THE ANSWER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "用字較負面",
+          "big_text_en": "More negative words",
+          "lines": [
+            {
+              "zh": "談八個族群的推文，用字比較負面。",
+              "en": "Tweets about eight groups used more negative words."
+            },
+            {
+              "zh": "推特上的貼文，怎麼看出來的？",
+              "en": "So how can you tell, just from tweets?"
+            }
+          ]
+        },
+        {
+          "visual": "funnel",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "推特抽樣貼文",
+            "十幾萬則貼文"
+          ],
+          "labels_en": [
+            "Sampled tweets",
+            "Over 100,000 posts"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "他們從約十一年的抽樣推文，挑出談八個族群的。",
+              "en": "They took sampled tweets from 2012–2022 about eight groups."
+            },
+            {
+              "zh": "穆斯林、猶太人、移民、難民、黑人，",
+              "en": "Muslims, Jews, immigrants, refugees, Black Americans,"
+            },
+            {
+              "zh": "還有性少數、保守派、自由派。",
+              "en": "plus LGBTQ+ people, conservatives and liberals."
+            },
+            {
+              "zh": "再讓AI逐則判斷，是不是真在談他們。",
+              "en": "An AI then checked each post: is it really about them?"
+            }
+          ]
+        },
+        {
+          "visual": "feed",
+          "heading_zh": "打分數",
+          "heading_en": "SCORING",
+          "labels": [
+            "愛",
+            "暴力"
+          ],
+          "labels_en": [
+            "Love",
+            "Violence"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "有一份字典，替許多常見英文字打開心分數。",
+              "en": "A word list gives many common English words a happiness score."
+            },
+            {
+              "zh": "「愛」分數高，「暴力」分數低。",
+              "en": "Love scores high, violence scores low."
+            },
+            {
+              "zh": "把貼文裡有分數的字平均，再跟一般推文比。",
+              "en": "Average the scored words, then compare with ordinary tweets."
+            },
+            {
+              "zh": "分數越低，用字越沉重。",
+              "en": "The lower the score, the heavier the wording."
+            }
+          ]
+        },
+        {
+          "visual": "bars",
+          "heading_zh": "結果",
+          "heading_en": "THE RESULT",
+          "labels": [
+            "一般推文",
+            "移民",
+            "穆斯林",
+            "難民"
+          ],
+          "labels_en": [
+            "Ordinary tweets",
+            "Immigrants",
+            "Muslims",
+            "Refugees"
+          ],
+          "values": [
+            6.06,
+            5.54,
+            5.41,
+            4.85
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "一般推文平均6.06分。",
+              "en": "Ordinary tweets averaged 6.06."
+            },
+            {
+              "zh": "八個族群全都更低。",
+              "en": "All eight groups came in lower."
+            },
+            {
+              "zh": "談難民的貼文最低，只有4.85分。",
+              "en": "Posts about refugees were lowest, at 4.85."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "但是",
+          "heading_en": "THE CATCH",
+          "labels": [
+            "負面用字",
+            "指出歧視",
+            "報導壞消息"
+          ],
+          "labels_en": [
+            "Negative words",
+            "Calling out bias",
+            "Reporting bad news"
+          ],
+          "values": [],
+          "big_text": "不等於偏見",
+          "big_text_en": "Not the same as bias",
+          "lines": [
+            {
+              "zh": "AI還把貼文分成歧視、支持、中立。",
+              "en": "The AI also sorted posts into discriminatory, supportive or neutral."
+            },
+            {
+              "zh": "AI標成歧視的貼文，比標成支持或中立的多。",
+              "en": "More posts were AI-tagged discriminatory than supportive or neutral."
+            },
+            {
+              "zh": "但負面字眼，也可能是在批評歧視。",
+              "en": "But negative words can also be calling out discrimination."
+            },
+            {
+              "zh": "而且這個AI的標記並不完美。",
+              "en": "And the AI's tagging isn't perfect."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "負面用字不等於攻擊",
+          "big_text_en": "Negative words aren't always an attack",
+          "lines": [
+            {
+              "zh": "字很負面，不代表在罵那群人。",
+              "en": "Negative words don't mean an attack on that group."
+            },
+            {
+              "zh": "怎麼分辨是不是在罵人，留言區有一題，先收藏。",
+              "en": "How to tell if it's an attack? A question's in the comments. Save this."
+            }
+          ]
+        }
+      ],
+      "description_zh": "談穆斯林、猶太人、移民、難民等八個族群的推特貼文，用字比一般推文負面。但負面的字不等於在攻擊，也可能是在批評歧視或報導壞事。這支影片用 2012 到 2022 年推特的隨機抽樣貼文，帶你看研究團隊怎麼量，還有這個結果的限制。",
+      "description_en": "Tweets about eight social groups used more negative words than ordinary tweets. This study looked at Twitter posts about these eight groups from 2012 to 2022 and found all of them scored lower on word happiness than general tweets, with refugees lowest. It only describes these groups, on this platform and period. And negative words are not the same as bias; they can also call bias out. By a University of Vermont team (arXiv, 2026).",
+      "hashtags": [
+        "社會心理",
+        "推特",
+        "語言分析",
+        "族群",
+        "網路言論",
+        "BehaviorDecoded",
+        "SocialMedia",
+        "行為解碼"
+      ],
+      "keep_zh": "自我檢查：看到一則很負面的貼文時，先問自己：它是在罵那群人、在批評罵人的人，還是只是在講一件壞事？先分清楚，再決定怎麼反應。",
+      "keep_en": "Self-check: next time you see a harsh post about a group, ask: is it attacking them, criticizing people who attack them, or just reporting something bad? Sort that out first.",
+      "share_zh": "常在網路上看到吵架的朋友",
+      "share_en": "the friend who gets pulled into online fights",
+      "method_summary": "The team studied tweets from January 2012 to December 2022 about eight social groups: Muslims, liberals, conservatives, immigrants, Jews, LGBTQ+ people, Black Americans and refugees. The data came from an archive holding a random 10% sample of public tweets. Candidate posts were found with group-specific keywords, then a language model (Llama-3.1-8B) kept only posts that really referred to one of the groups and tagged each as discriminatory, supportive or neutral. Two human annotators agreed substantially on 200 tweets (kappa 0.74), but the model matched their consensus only moderately (weighted F1 0.62 for target group, 0.77 for comment type). Discriminatory-tagged posts outnumbered supportive and neutral ones. To measure tone they used a word list that gives each English word a happiness score from 1 to 9 and averaged scores across each group's posts, ignoring neutral words. A general-tweet sample averaged 6.06; every group scored lower, for example conservatives 5.54, liberals 5.48, immigrants 5.54, Muslims 5.41 and refugees lowest at 4.85. Word-by-word breakdowns showed words such as racist, fraud, violence and terrorist driving the gap, and love, happy and friends appearing less. Post volume also rose and fell with major political events.",
+      "limitations": "Negative language does not show hostility toward a group; it can criticize discrimination, show solidarity or describe bad events. The AI labels were only moderately accurate, especially for identifying the target group, and errors may differ across groups. Keyword search can miss indirect references. The data are a 10% random sample from one platform in one period, with no user-level information, so the results do not generalize and show no causes. Time patterns only coincide with events.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "談這八個族群的推文，用字偏負面。",
+          "光看十一年的推特抽樣貼文，怎麼知道？"
+        ],
+        [
+          "從推特 2012 到 2022 年的隨機一成貼文，",
+          "AI 逐則確認真的在談八個族群，",
+          "剩下十幾萬則：穆斯林、猶太人、移民、",
+          "難民、美國黑人、LGBTQ+、保守派、自由派。"
+        ],
+        [
+          "有一份字表，替很多常見英文字打了 1 到 9 分。",
+          "「愛」分數高，「暴力」分數低。",
+          "把貼文用字的分數平均，再跟一般推文比。",
+          "分數越低，用字越沉重。"
+        ],
+        [
+          "一般推文平均 6.06 分。",
+          "八個族群全都比它低。",
+          "談難民的貼文最低，只有 4.85。"
+        ],
+        [
+          "AI 把貼文分三類：歧視、支持、中立。",
+          "AI 標成歧視的貼文，比另外兩類都多。",
+          "但負面的字，也可能在批評歧視、報導壞事。",
+          "而且 AI 的標記並不完美。"
+        ],
+        [
+          "用字負面，不代表是在攻擊那個族群。",
+          "那怎麼分辨是不是攻擊？",
+          "判斷的小問題放在留言，先存起來。"
+        ]
+      ],
+      "icons": [
+        [],
+        [
+          "bubble-text",
+          "database"
+        ],
+        [
+          "heart",
+          "skull"
+        ],
+        [
+          "bubble-text",
+          "users",
+          "building-mosque",
+          "users-group"
+        ],
+        [
+          "mood-angry",
+          "news"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 57.14,
+        "cover_offset_ms": 6624,
+        "tts": "gemini Achird"
+      },
+      "en": {
+        "file": "video_en.mp4",
+        "duration": 62.26,
+        "cover_offset_ms": 7232,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "FI2m-VNNAA0",
+          "url": "https://youtube.com/shorts/FI2m-VNNAA0"
+        },
+        "instagram": {
+          "id": "18136731235690811",
+          "url": "https://www.instagram.com/reel/DgubWvQJ5n6/"
+        },
+        "threads": {
+          "id": "18399046813225496",
+          "url": "https://www.threads.com/@human__behavior__decode/post/Dgubc9jh6Ts"
+        }
+      },
+      "en": {
+        "instagram": {
+          "id": "18112952951624312",
+          "url": "https://www.instagram.com/reel/DgubmqToiSp/"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261209-when-we-talk-about-them-linguistic-frami",
+    "pick_reason": "A large-scale computational analysis of how Twitter language frames eight social groups from 2012 to 2022 uses LLM annotation and temporal modeling to measure real behavior, and the result can be shown in 3-4 visual steps. Signals: Notes favor concrete findings with a clear comparison, and this one steers clear of recent episode topics; the low-view results on abstract topics were a minor caution."
   }
 ]
