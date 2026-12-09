@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-08T12:16:36+00:00",
+ "collected_at": "2026-12-09T13:27:36+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 5,
-   "viewCount": 3699,
-   "videoCount": 79
+   "viewCount": 3827,
+   "videoCount": 80
   }
  },
  "notes": [],
@@ -1362,7 +1362,7 @@
    "paper": "A prospective randomized study of patient-centered AI for clinical visit preparation",
    "created": "2026-11-02T17:25:26+00:00",
    "metrics": {
-    "views": 51,
+    "views": 52,
     "likes": 0,
     "comments": 0,
     "duration": "PT52S",
@@ -4723,7 +4723,7 @@
    "paper": "When the Count Becomes the Goal: How Reading Challenges Shift Readers Toward Shorter Books",
    "created": "2026-12-03T06:11:06+00:00",
    "metrics": {
-    "views": 26,
+    "views": 25,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M13S",
@@ -4769,7 +4769,7 @@
    "paper": "When the Count Becomes the Goal: How Reading Challenges Shift Readers Toward Shorter Books",
    "created": "2026-12-03T06:11:06+00:00",
    "metrics": {
-    "views": 8,
+    "views": 9,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -4789,15 +4789,15 @@
    "paper": "Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement",
    "created": "2026-12-04T06:10:06+00:00",
    "metrics": {
-    "views": 57,
+    "views": 58,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M22S",
     "privacy": "public",
     "published": "2026-12-04T11:03:48Z",
     "estimatedMinutesWatched": 4,
-    "averageViewDuration": 13,
-    "averageViewPercentage": 16.1,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 15.259999999999998,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4835,7 +4835,7 @@
    "paper": "Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement",
    "created": "2026-12-04T06:10:06+00:00",
    "metrics": {
-    "views": 11,
+    "views": 12,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -4876,15 +4876,15 @@
    "paper": "Reducing belief in conspiracy theories as they unfold using large language models",
    "created": "2026-12-05T06:15:00+00:00",
    "metrics": {
-    "views": 82,
+    "views": 110,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M13S",
     "privacy": "public",
     "published": "2026-12-05T11:03:33Z",
-    "estimatedMinutesWatched": 11,
-    "averageViewDuration": 20,
-    "averageViewPercentage": 28.550000000000004,
+    "estimatedMinutesWatched": 13,
+    "averageViewDuration": 19,
+    "averageViewPercentage": 27.37,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4922,7 +4922,7 @@
    "paper": "Reducing belief in conspiracy theories as they unfold using large language models",
    "created": "2026-12-05T06:15:00+00:00",
    "metrics": {
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -4963,12 +4963,17 @@
    "paper": "Forecasting metropolitan modal split through machine learning: an aggregate hybrid model from mobile phone data based on accessibility and territorial typology in Madrid",
    "created": "2026-12-06T06:15:57+00:00",
    "metrics": {
-    "views": 32,
+    "views": 31,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M14S",
     "privacy": "public",
-    "published": "2026-12-06T11:03:46Z"
+    "published": "2026-12-06T11:03:46Z",
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 7,
+    "averageViewPercentage": 10.55,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -5004,7 +5009,7 @@
    "paper": "Forecasting metropolitan modal split through machine learning: an aggregate hybrid model from mobile phone data based on accessibility and territorial typology in Madrid",
    "created": "2026-12-06T06:15:57+00:00",
    "metrics": {
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5045,8 +5050,8 @@
    "paper": "Resume optimization with large language models disrupts candidate rankings in recruitment",
    "created": "2026-12-07T06:10:33+00:00",
    "metrics": {
-    "views": 96,
-    "likes": 0,
+    "views": 236,
+    "likes": 1,
     "comments": 1,
     "duration": "PT1M1S",
     "privacy": "public",
@@ -5086,7 +5091,7 @@
    "paper": "Resume optimization with large language models disrupts candidate rankings in recruitment",
    "created": "2026-12-07T06:10:33+00:00",
    "metrics": {
-    "views": 18,
+    "views": 20,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5127,7 +5132,7 @@
    "paper": "Interevent time distributions of team communication in online games",
    "created": "2026-12-08T06:12:45+00:00",
    "metrics": {
-    "views": 0,
+    "views": 16,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M3S",
@@ -5147,13 +5152,13 @@
    "paper": "Interevent time distributions of team communication in online games",
    "created": "2026-12-08T06:12:45+00:00",
    "metrics": {
-    "views": 4,
-    "reach": 2,
-    "likes": 0,
+    "views": 16,
+    "reach": 15,
+    "likes": 1,
     "comments": 1,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 1
+    "total_interactions": 2
    }
   },
   {
@@ -5168,7 +5173,7 @@
    "paper": "Interevent time distributions of team communication in online games",
    "created": "2026-12-08T06:12:45+00:00",
    "metrics": {
-    "views": 5,
+    "views": 7,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5188,13 +5193,95 @@
    "paper": "Interevent time distributions of team communication in online games",
    "created": "2026-12-08T06:12:45+00:00",
    "metrics": {
-    "views": 25,
-    "reach": 17,
-    "likes": 0,
+    "views": 101,
+    "reach": 84,
+    "likes": 1,
     "comments": 1,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 1
+    "total_interactions": 2
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261209-when-we-talk-about-them-linguistic-frami",
+   "title": "Tweets About Eight Groups Used More Negative Words",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "youtube",
+   "id": "FI2m-VNNAA0",
+   "url": "https://youtube.com/shorts/FI2m-VNNAA0",
+   "paper": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
+   "created": "2026-12-09T06:12:20+00:00",
+   "metrics": {
+    "views": 1,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT58S",
+    "privacy": "public",
+    "published": "2026-12-09T11:03:41Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261209-when-we-talk-about-them-linguistic-frami",
+   "title": "Tweets About Eight Groups Used More Negative Words",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "instagram",
+   "id": "18136731235690811",
+   "url": "https://www.instagram.com/reel/DgubWvQJ5n6/",
+   "paper": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
+   "created": "2026-12-09T06:12:20+00:00",
+   "metrics": {
+    "views": 147,
+    "reach": 134,
+    "likes": 3,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 4
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261209-when-we-talk-about-them-linguistic-frami",
+   "title": "Tweets About Eight Groups Used More Negative Words",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "threads",
+   "id": "18399046813225496",
+   "url": "https://www.threads.com/@human__behavior__decode/post/Dgubc9jh6Ts",
+   "paper": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
+   "created": "2026-12-09T06:12:20+00:00",
+   "metrics": {
+    "views": 6,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261209-when-we-talk-about-them-linguistic-frami",
+   "title": "Tweets About Eight Groups Used More Negative Words",
+   "lang": "en",
+   "format": "answer_first",
+   "platform": "instagram",
+   "id": "18112952951624312",
+   "url": "https://www.instagram.com/reel/DgubmqToiSp/",
+   "paper": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
+   "created": "2026-12-09T06:12:20+00:00",
+   "metrics": {
+    "views": 7,
+    "reach": 7,
+    "likes": 1,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2
    }
   },
   {
@@ -6284,7 +6371,7 @@
    "paper": "LazyWeights: Decode-on-Demand Edge LLMs",
    "created": "2026-11-15T11:44:21+00:00",
    "metrics": {
-    "views": 16,
+    "views": 17,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6379,7 +6466,7 @@
    "paper": "Stock Market Literacy, Trust, and Participation",
    "created": "2026-11-17T07:18:21+00:00",
    "metrics": {
-    "views": 31,
+    "views": 33,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6474,7 +6561,7 @@
    "paper": "Huge If True: Learning from the Size of the Surprise",
    "created": "2026-11-18T20:59:16+00:00",
    "metrics": {
-    "views": 46,
+    "views": 48,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6493,7 +6580,7 @@
    "paper": "The Impact of Salience on Investor Behavior: Evidence from a Natural Experiment",
    "created": "2026-11-19T06:45:13+00:00",
    "metrics": {
-    "views": 47,
+    "views": 48,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6626,7 +6713,7 @@
    "paper": "From power to spectrum: an off-the-shelf photodiode turned into a spectrometer by its bias alone",
    "created": "2026-11-21T12:01:22+00:00",
    "metrics": {
-    "views": 31,
+    "views": 32,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6645,7 +6732,7 @@
    "paper": "Explaining Realized Returns: Roll's $R^2$ 40 Years Later",
    "created": "2026-11-21T19:53:32+00:00",
    "metrics": {
-    "views": 38,
+    "views": 39,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6759,7 +6846,7 @@
    "paper": "The Effects of Reporting Complexity on Small and Large Investor Trading",
    "created": "2026-11-24T00:29:09+00:00",
    "metrics": {
-    "views": 16,
+    "views": 17,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6892,7 +6979,7 @@
    "paper": "Investor Sentiment, Disagreement, and the Breadth–Return Relationship",
    "created": "2026-11-28T20:40:34+00:00",
    "metrics": {
-    "views": 12,
+    "views": 13,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -7006,7 +7093,7 @@
    "paper": "Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels",
    "created": "2026-12-05T21:01:22+00:00",
    "metrics": {
-    "views": 33,
+    "views": 34,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -7025,7 +7112,7 @@
    "paper": "The AI Disclosure Paradox: Operational Disclosure and the Rise of Corporate AI Narratives",
    "created": "2026-12-06T21:00:39+00:00",
    "metrics": {
-    "views": 20,
+    "views": 23,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -7044,7 +7131,26 @@
    "paper": "Before They Were Cool: Do Early Fans Abandon Artists Who Suddenly Become Popular? Evidence from Online Music Listening",
    "created": "2026-12-08T02:42:30+00:00",
    "metrics": {
-    "views": 4,
+    "views": 5,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "stock",
+   "episode": "stock-54",
+   "title": "🌙 盤後研究室｜你在社群上看到一檔股票被聊得很熱，有幾分只是因為它本來就愛被討論？\n\n有研究分析 2012 年 1 月到 2024 年 10 月、超過 5 億則",
+   "lang": "zh",
+   "platform": "threads",
+   "id": "18209989333373465",
+   "url": "https://www.threads.com/@human__behavior__decode/post/DgtOiQCmbx3",
+   "paper": "Structural Attention and Sentiment",
+   "created": "2026-12-08T23:52:15+00:00",
+   "metrics": {
+    "views": 5,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
