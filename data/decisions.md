@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-10
+
+- **短影音 Short** · [換個平台，轉貼的規律還管用嗎？ / On a New Platform, Can a Computer Still Guess Who Reposts?](https://youtube.com/shorts/v33tfEUQYFI)
+  - 論文 Paper: [User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X](https://arxiv.org/abs/2612.14227) (arXiv cs.SI)
+  - 為什麼 Why: A cross-platform study of reposting prediction on Bluesky and X uses large-scale digital traces and ML to test whether people's sharing behavior generalizes across platforms, which can be shown in 3-4 visual steps and touches something viewers do daily. Signals: Notes favor everyday, relatable behavior with a clear comparison over abstract mechanisms, and this reposting question fits that; recent episodes did not cover cross-platform sharing.
+
 ## 2026-12-09
 
 - **自由發文 Free post** · threads/zh · follow_up · [link](https://www.threads.com/@human__behavior__decode/post/DgvFV0plAGH)

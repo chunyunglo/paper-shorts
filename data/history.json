@@ -15997,5 +15997,342 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261209-when-we-talk-about-them-linguistic-frami",
     "pick_reason": "A large-scale computational analysis of how Twitter language frames eight social groups from 2012 to 2022 uses LLM annotation and temporal modeling to measure real behavior, and the result can be shown in 3-4 visual steps. Signals: Notes favor concrete findings with a clear comparison, and this one steers clear of recent episode topics; the low-view results on abstract topics were a minor caution."
+  },
+  {
+    "episode": "20261210-user-signals-transfer-across-platforms-a",
+    "created": "2026-12-10T06:12:21+00:00",
+    "paper": {
+      "id": "arxiv:2612.14227",
+      "title": "User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X",
+      "abstract": "Reposting is a core mechanism of information diffusion on online social networks, and predicting whether a recipient will repost a given post has been studied extensively, almost always within a single platform. It remains unclear whether reposting predictors generalise across platforms with different user populations, content cultures, and interaction dynamics. This study asks whether an individual-level reposting model learned on one platform can predict reposting behaviour on another. We compare Bluesky and X (formerly Twitter) on three shared hashtags (#Brexit, #Climatechange, #Covid), formulating the task as binary recipient-level prediction from 67 message-content features (M) and 182 user-behaviour features (U) using XGBoost. We conduct three experiments -- intra-platform, cross-platform (both directions, without target-platform training data), and joint-platform (fixed-size training sets mixing both platforms) -- and evaluate under mixed-hashtag, per-hashtag, and out-of-distribution (OOD) hashtag settings. Cross-platform prediction proves feasible: models trained on one platform retain substantial performance on the other, and user-behaviour features are far more transferable than message-content features. User-feature models retain mean F1 scores around 0.54-0.63 even under combined platform and topic shifts, whereas message-feature models collapse (F1$\\approx$0.02-0.19). Joint-platform training further shows that adding only 10% target-platform data substantially closes the gap to intra-platform performance, with diminishing returns thereafter. The results identify portable, platform-invariant patterns in user relationships and behaviour behind reposting decisions, and suggest a practical route to deploying reposting predictors on new platforms with limited labelled data.",
+      "authors": [
+        "Ziming Xu",
+        "Shi Zhou",
+        "Ingemar J. Cox"
+      ],
+      "venue": "arXiv cs.SI",
+      "url": "https://arxiv.org/abs/2612.14227",
+      "pdf_url": "https://arxiv.org/pdf/2612.14227v1",
+      "doi": null,
+      "published": "2026-12-09",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "別平台學來的轉貼規律，這裡還管用嗎？",
+      "answer_zh": "用戶的關係和過往紀錄，換平台還管用；只看貼文文字就不行",
+      "title_zh": "換個平台，轉貼的規律還管用嗎？",
+      "title_en": "On a New Platform, Can a Computer Still Guess Who Reposts?",
+      "paper_title_zh": "使用者訊號可跨平台轉移：Bluesky 與 X 的轉貼預測跨平台研究",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "問題",
+          "heading_en": "THE QUESTION",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "還管用嗎？",
+          "big_text_en": "Still works?",
+          "lines": [
+            {
+              "zh": "猜誰會轉貼，換個平台還準嗎？",
+              "en": "Can reposts be predicted on a brand-new platform?"
+            },
+            {
+              "zh": "電腦在一個平台學，換平台後靠什麼線索才準？",
+              "en": "It learns on one platform, then tries another. What carries over?"
+            }
+          ]
+        },
+        {
+          "visual": "paper",
+          "heading_zh": "論文",
+          "heading_en": "THE PAPER",
+          "labels": [
+            "倫敦大學學院"
+          ],
+          "labels_en": [
+            "UCL"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "這是倫敦大學學院的研究。",
+              "en": "A University College London study."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "X",
+            "Bluesky",
+            "貼文"
+          ],
+          "labels_en": [
+            "X",
+            "Bluesky",
+            "Posts"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "X 和 Bluesky，兩個都像推特的平台。",
+              "en": "X and Bluesky: two Twitter-like platforms."
+            },
+            {
+              "zh": "記下脫歐、氣候變遷、新冠話題下誰轉了哪則。",
+              "en": "They logged who reposted what on Brexit, climate change and Covid."
+            },
+            {
+              "zh": "兩邊是不同的人、不同時期，只有話題一樣。",
+              "en": "Different people, different time periods; only the topics match."
+            }
+          ]
+        },
+        {
+          "visual": "predict",
+          "heading_zh": "做法",
+          "heading_en": "THE METHOD",
+          "labels": [
+            "用戶資料",
+            "貼文文字",
+            "會轉貼嗎？"
+          ],
+          "labels_en": [
+            "User info",
+            "Post text",
+            "Will repost?"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "電腦只用一個平台的資料學，再去猜另一個平台。",
+              "en": "A computer learned on one platform, then guessed on the other."
+            },
+            {
+              "zh": "線索一：用戶資料，如追蹤關係和過去的紀錄。",
+              "en": "Clue one: user info, like follows and past activity."
+            },
+            {
+              "zh": "線索二：只看這則貼文本身寫了什麼。",
+              "en": "Clue two: only what the post itself says."
+            },
+            {
+              "zh": "考題：每個轉貼，配五則沒轉的相似貼文。",
+              "en": "Test: each repost paired with five similar posts not reposted."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [
+            "用戶資料",
+            "貼文文字"
+          ],
+          "labels_en": [
+            "User info",
+            "Post text"
+          ],
+          "values": [],
+          "big_text": "換平台，用戶資料較準",
+          "big_text_en": "Across platforms, user info wins",
+          "lines": [
+            {
+              "zh": "換平台後，只靠用戶資料，平均仍遠勝亂猜。",
+              "en": "On a new platform, user info alone still beat guessing by far."
+            },
+            {
+              "zh": "只靠貼文文字，換平台後幾乎失靈。",
+              "en": "Post text alone nearly fell apart on a new platform."
+            },
+            {
+              "zh": "有時甚至比亂猜還差。",
+              "en": "Sometimes it did worse than guessing."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "但書",
+          "heading_en": "THE CATCH",
+          "labels": [
+            "換平台",
+            "原平台"
+          ],
+          "labels_en": [
+            "New platform",
+            "Home platform"
+          ],
+          "values": [],
+          "big_text": "通常打折，仍有用",
+          "big_text_en": "Usually weaker, still useful",
+          "lines": [
+            {
+              "zh": "不過換平台後，通常比在原平台猜得差。",
+              "en": "Usually it's less accurate than on the platform it learned on."
+            },
+            {
+              "zh": "遇到沒看過的話題，這差距會縮小。",
+              "en": "On topics it hadn't seen, that gap shrank."
+            },
+            {
+              "zh": "同平台、話題重疊時，貼文文字也有用。",
+              "en": "On one platform with familiar topics, post text helps too."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "規律帶得走",
+          "big_text_en": "Patterns travel",
+          "lines": [
+            {
+              "zh": "換個平台、換一群人，轉貼的規律大致還在。",
+              "en": "New platform, different crowd: the patterns mostly held."
+            },
+            {
+              "zh": "靠的主要是用戶資料，而不是單看貼文。",
+              "en": "That came from user info, not post text alone."
+            },
+            {
+              "zh": "留言區有一題自我檢查，先收藏。",
+              "en": "There's a quick self-check in the comments. Save this."
+            }
+          ]
+        }
+      ],
+      "description_zh": "在 X 學會猜誰會轉貼，搬到 Bluesky 還準嗎？倫敦大學學院的研究團隊讓電腦在一個平台學習，再到另一個平台測試。結果是用戶資料帶得過去，只靠貼文文字就不行。要注意，兩邊是不同的人，考題也是特地配對過的。",
+      "description_en": "If a computer learns to guess who will repost on one platform, does it still work on another? A University College London team tested this on X and Bluesky, with different people on each side. User information, such as follows and past activity, still beat guessing by far on the new platform, while post text alone nearly fell apart. It was usually less accurate than on the home platform.",
+      "hashtags": [
+        "轉貼預測",
+        "社群平台",
+        "Bluesky",
+        "X",
+        "行為科學",
+        "reposting",
+        "socialmedia",
+        "BehaviorDecoded"
+      ],
+      "keep_zh": "自我檢查：下次想轉貼之前，先問自己一句：我是因為這則內容真的打動我，還是只因為發文的是我熟悉的人？",
+      "keep_en": "Self-check: Before you repost something, ask yourself: am I sharing this because of what it says, or because of who posted it?",
+      "share_zh": "愛轉貼文章的朋友",
+      "share_en": "the friend who reposts everything they see",
+      "method_summary": "The study asks whether a model that predicts individual reposting on one platform can work on another. Researchers compared Bluesky and X using three shared hashtags: #Brexit, #Climatechange and #Covid. Bluesky data came from a public dataset (July 2023 to March 2024); X data came from an earlier academic collection (August 2022). The users on the two platforms are different people, and no accounts were linked. For each observed repost (a recipient reposting a sender's post), they paired five similar posts the same recipient did not repost, within a 24-hour window, making the task harder. Each platform was subsampled to 3,900 positive and 19,500 negative cases, so random guessing would score an F1 of about 0.167. They used XGBoost with 67 message-content features and 182 user features (profile, past activity, sender-recipient interaction, and 134 features aggregating the content of users' past posts). Three experiments: train and test on the same platform; train on one platform and test on the other; and mix both platforms in fixed-size training sets. Each was evaluated pooling hashtags, per hashtag, and on a held-out hashtag. Results: with user features, cross-platform F1 stayed around 0.54 to 0.63 even with platform and topic shifts, while message-only features fell to about 0.02 to 0.19 (B to X far below random guessing, X to B roughly at random). Within a platform with overlapping topics, message features were competitive. Cross-platform performance was usually below same-platform performance, but the gap shrank under unseen-topic testing, and on Bluesky it reversed. Adding about 10% test-platform data improved results, with diminishing returns after.",
+      "limitations": "The study covers only two platforms and three hashtags, English posts and fairly active users. Data came from different time periods, and Bluesky repost times were approximated. The users on the two platforms are different people with no linkage, so the paper shows a model trained on one population transfers to another, not that an individual's own signals carry over. Negative cases were matched to positives at 1:5, so the numbers reflect a hard, constructed task, not real-world feeds, and the advantage over guessing varies by setting. The paper shows prediction, not why people repost, and does not test other platforms.}",
+      "pt": null,
+      "zh_lines": [
+        [
+          "換個平台，轉貼的規律還管用嗎？",
+          "電腦在一個平台學猜誰轉貼，再去另一個平台試。",
+          "哪種線索帶得過去？"
+        ],
+        [
+          "這是倫敦大學學院的研究。"
+        ],
+        [
+          "X 和 Bluesky，都是像推特的平台。",
+          "記錄脫歐、氣候變遷、新冠的轉貼。",
+          "兩邊的人不同、時間也不同，只有話題一樣。"
+        ],
+        [
+          "電腦在一個平台學，再拿去另一個平台猜。",
+          "線索一：用戶資料，像追蹤關係和過去發過的文。",
+          "線索二：只看這則貼文本身寫了什麼。",
+          "考題：每則被轉的，配五則很像卻沒被轉的。"
+        ],
+        [
+          "在這個考法下，換平台後只看用戶資料，仍遠勝亂猜。",
+          "只看貼文文字，幾乎崩盤。",
+          "有時甚至比亂猜還差。"
+        ],
+        [
+          "多數情況，換平台比在原平台學的準度低。",
+          "遇到沒學過的話題，差距縮小，有一個方向甚至追平。",
+          "同一平台、話題熟悉時，貼文文字也派得上用場。"
+        ],
+        [
+          "換了平台、換了一批人，規律多半還在。",
+          "帶得走的是用戶資料，不是光靠貼文文字。",
+          "留言有個小自我檢查，先存起來。"
+        ]
+      ],
+      "icons": [
+        [],
+        [],
+        [
+          "social",
+          "cloud",
+          "bubble-text"
+        ],
+        [
+          "user",
+          "bubble-text",
+          "help-circle"
+        ],
+        [
+          "user",
+          "bubble-text"
+        ],
+        [
+          "world",
+          "home"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 66.48,
+        "cover_offset_ms": 9559,
+        "tts": "gemini Achird"
+      },
+      "en": {
+        "file": "video_en.mp4",
+        "duration": 59.76,
+        "cover_offset_ms": 7905,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "v33tfEUQYFI",
+          "url": "https://youtube.com/shorts/v33tfEUQYFI"
+        },
+        "instagram": {
+          "id": "17915039514306474",
+          "url": "https://www.instagram.com/reel/DgxAH9XBI3l/"
+        },
+        "threads": {
+          "id": "18131147257931380",
+          "url": "https://www.threads.com/@human__behavior__decode/post/DgxANxZo_ve"
+        }
+      },
+      "en": {
+        "instagram": {
+          "id": "18111012923341667",
+          "url": "https://www.instagram.com/reel/DgxAULPBFEc/"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261210-user-signals-transfer-across-platforms-a",
+    "pick_reason": "A cross-platform study of reposting prediction on Bluesky and X uses large-scale digital traces and ML to test whether people's sharing behavior generalizes across platforms, which can be shown in 3-4 visual steps and touches something viewers do daily. Signals: Notes favor everyday, relatable behavior with a clear comparison over abstract mechanisms, and this reposting question fits that; recent episodes did not cover cross-platform sharing."
   }
 ]
