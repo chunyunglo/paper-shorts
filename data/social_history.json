@@ -607,5 +607,19 @@
     "why": "This is today's new short and the channel notes ask for a Chinese Threads follow-up with every new short, since that has been the cheapest reach on Threads; leading with the limitation people tend to miss keeps it neutral, and none of today's headlines link to our papers responsibly.",
     "id": "17925865086454962",
     "url": "https://www.threads.com/@human__behavior__decode/post/DgvFV0plAGH"
+  },
+  {
+    "posted": "2026-12-10T18:43:26+00:00",
+    "platform": "threads",
+    "lang": "zh",
+    "kind": "follow_up",
+    "episodes": [
+      "20261210-user-signals-transfer-across-platforms-a"
+    ],
+    "text": "0.54到0.63，對上0.02到0.19。\n\n我們今天介紹的研究（arXiv, 2026）問：在一個平台學會「猜誰會轉貼」的模型，換到另一個平台還管用嗎？研究者用Bluesky和X上三個共同的主題標籤：Brexit、氣候變遷、Covid。每一則真的被轉貼的貼文，都配上5則同一人在24小時內沒轉的相似貼文，所以亂猜的F1約0.167。\n\n結果：換平台測試時，加入使用者特徵（個人檔案、過去活動、彼此互動等）的模型，F1還有約0.54到0.63。只看貼文內容的模型，掉到約0.02到0.19，接近或低於亂猜。\n\n但要注意：兩個平台上是不同的人，帳號沒有連結。所以這不代表你自己的習慣會跟著你搬家，只代表用一群人訓練的模型，能用在另一群人身上。研究只有兩個平台、三個主題、英文貼文，而且是刻意設計的難題，不是真實的動態牆。它能預測，但不解釋人為什麼轉貼。\n\n論文：https://arxiv.org/abs/2612.14227",
+    "news": null,
+    "why": "This is today's new episode and the notes make a Chinese Threads follow-up for every new short the default (it usually outreaches the Threads short), yesterday's follow-up opened with a question so this one opens with numbers, Instagram has no room this week, and none of today's headlines (mostly partisan, crime or market news) connect responsibly to our studies.",
+    "id": "18152158519583589",
+    "url": "https://www.threads.com/@human__behavior__decode/post/Dgx0zD1GQ3V"
   }
 ]
