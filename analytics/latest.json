@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-09T13:27:36+00:00",
+ "collected_at": "2026-12-10T15:53:43+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 5,
-   "viewCount": 3827,
-   "videoCount": 80
+   "viewCount": 3926,
+   "videoCount": 81
   }
  },
  "notes": [],
@@ -4789,7 +4789,7 @@
    "paper": "Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement",
    "created": "2026-12-04T06:10:06+00:00",
    "metrics": {
-    "views": 58,
+    "views": 57,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M22S",
@@ -4876,7 +4876,7 @@
    "paper": "Reducing belief in conspiracy theories as they unfold using large language models",
    "created": "2026-12-05T06:15:00+00:00",
    "metrics": {
-    "views": 110,
+    "views": 109,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M13S",
@@ -4963,7 +4963,7 @@
    "paper": "Forecasting metropolitan modal split through machine learning: an aggregate hybrid model from mobile phone data based on accessibility and territorial typology in Madrid",
    "created": "2026-12-06T06:15:57+00:00",
    "metrics": {
-    "views": 31,
+    "views": 32,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M14S",
@@ -5050,12 +5050,17 @@
    "paper": "Resume optimization with large language models disrupts candidate rankings in recruitment",
    "created": "2026-12-07T06:10:33+00:00",
    "metrics": {
-    "views": 236,
-    "likes": 1,
+    "views": 88,
+    "likes": 0,
     "comments": 1,
     "duration": "PT1M1S",
     "privacy": "public",
-    "published": "2026-12-07T11:03:51Z"
+    "published": "2026-12-07T11:03:51Z",
+    "estimatedMinutesWatched": 14,
+    "averageViewDuration": 29,
+    "averageViewPercentage": 48.27,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -5070,8 +5075,8 @@
    "paper": "Resume optimization with large language models disrupts candidate rankings in recruitment",
    "created": "2026-12-07T06:10:33+00:00",
    "metrics": {
-    "views": 144,
-    "reach": 131,
+    "views": 145,
+    "reach": 132,
     "likes": 1,
     "comments": 1,
     "saved": 1,
@@ -5132,7 +5137,7 @@
    "paper": "Interevent time distributions of team communication in online games",
    "created": "2026-12-08T06:12:45+00:00",
    "metrics": {
-    "views": 16,
+    "views": 23,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M3S",
@@ -5214,7 +5219,7 @@
    "paper": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
    "created": "2026-12-09T06:12:20+00:00",
    "metrics": {
-    "views": 1,
+    "views": 39,
     "likes": 0,
     "comments": 1,
     "duration": "PT58S",
@@ -5234,13 +5239,13 @@
    "paper": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
    "created": "2026-12-09T06:12:20+00:00",
    "metrics": {
-    "views": 147,
-    "reach": 134,
-    "likes": 3,
+    "views": 1180,
+    "reach": 1043,
+    "likes": 17,
     "comments": 1,
     "saved": 0,
-    "shares": 0,
-    "total_interactions": 4
+    "shares": 1,
+    "total_interactions": 21
    }
   },
   {
@@ -5255,7 +5260,7 @@
    "paper": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
    "created": "2026-12-09T06:12:20+00:00",
    "metrics": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5275,13 +5280,95 @@
    "paper": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
    "created": "2026-12-09T06:12:20+00:00",
    "metrics": {
-    "views": 7,
-    "reach": 7,
+    "views": 32,
+    "reach": 26,
     "likes": 1,
     "comments": 1,
     "saved": 0,
     "shares": 0,
     "total_interactions": 2
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261210-user-signals-transfer-across-platforms-a",
+   "title": "On a New Platform, Can a Computer Still Guess Who Reposts?",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "youtube",
+   "id": "v33tfEUQYFI",
+   "url": "https://youtube.com/shorts/v33tfEUQYFI",
+   "paper": "User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X",
+   "created": "2026-12-10T06:12:21+00:00",
+   "metrics": {
+    "views": 4,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT1M7S",
+    "privacy": "public",
+    "published": "2026-12-10T11:03:32Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261210-user-signals-transfer-across-platforms-a",
+   "title": "On a New Platform, Can a Computer Still Guess Who Reposts?",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "instagram",
+   "id": "17915039514306474",
+   "url": "https://www.instagram.com/reel/DgxAH9XBI3l/",
+   "paper": "User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X",
+   "created": "2026-12-10T06:12:21+00:00",
+   "metrics": {
+    "views": 21,
+    "reach": 19,
+    "likes": 0,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261210-user-signals-transfer-across-platforms-a",
+   "title": "On a New Platform, Can a Computer Still Guess Who Reposts?",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "threads",
+   "id": "18131147257931380",
+   "url": "https://www.threads.com/@human__behavior__decode/post/DgxANxZo_ve",
+   "paper": "User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X",
+   "created": "2026-12-10T06:12:21+00:00",
+   "metrics": {
+    "views": 4,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261210-user-signals-transfer-across-platforms-a",
+   "title": "On a New Platform, Can a Computer Still Guess Who Reposts?",
+   "lang": "en",
+   "format": "classic",
+   "platform": "instagram",
+   "id": "18111012923341667",
+   "url": "https://www.instagram.com/reel/DgxAULPBFEc/",
+   "paper": "User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X",
+   "created": "2026-12-10T06:12:21+00:00",
+   "metrics": {
+    "views": 13,
+    "reach": 10,
+    "likes": 0,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 1
    }
   },
   {
@@ -6114,6 +6201,25 @@
    }
   },
   {
+   "kind": "social",
+   "episode": "social-42",
+   "title": "推文用字比較負面，就代表大家對這個族群有敵意嗎？\n\n我們今天介紹的研究（arXiv, 2026）分析了2012到2022年的推文。資料來自一個隨機抽取10%公開",
+   "lang": "zh",
+   "platform": "threads",
+   "id": "17925865086454962",
+   "url": "https://www.threads.com/@human__behavior__decode/post/DgvFV0plAGH",
+   "paper": "20261209-when-we-talk-about-them-linguistic-frami",
+   "created": "2026-12-09T17:10:17+00:00",
+   "metrics": {
+    "views": 7,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
    "kind": "stock",
    "episode": "stock-0",
    "title": "📈 盤前心理學｜帳上一檔股票小賺，另一檔還套著。今天只能賣一檔，你的手會先伸向哪一檔？\n\n有篇研究用台灣的真實交易紀錄看了這件事。研究者分析台灣證交所截至199",
@@ -6143,7 +6249,7 @@
    "paper": "The energetic cost of loading classical data in quantum computers",
    "created": "2026-11-11T11:40:33+00:00",
    "metrics": {
-    "views": 20,
+    "views": 21,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6276,7 +6382,7 @@
    "paper": "Attention-Induced Trading and Returns: Evidence from Robinhood Users",
    "created": "2026-11-13T20:10:40+00:00",
    "metrics": {
-    "views": 37,
+    "views": 38,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6371,7 +6477,7 @@
    "paper": "LazyWeights: Decode-on-Demand Edge LLMs",
    "created": "2026-11-15T11:44:21+00:00",
    "metrics": {
-    "views": 17,
+    "views": 18,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6428,7 +6534,7 @@
    "paper": "Fine-tuned atomistic foundation model for accurate sodium-carbon chemistry in Na-ion batteries",
    "created": "2026-11-16T12:23:52+00:00",
    "metrics": {
-    "views": 28,
+    "views": 29,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6485,7 +6591,7 @@
    "paper": "Multilevel AlScN Ferroelectric Diode Crossbar Arrays with Sub-200 nm Cells for Selector-Free Nonvolatile Memory",
    "created": "2026-11-17T12:43:59+00:00",
    "metrics": {
-    "views": 22,
+    "views": 23,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6561,7 +6667,7 @@
    "paper": "Huge If True: Learning from the Size of the Surprise",
    "created": "2026-11-18T20:59:16+00:00",
    "metrics": {
-    "views": 48,
+    "views": 50,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6637,7 +6743,7 @@
    "paper": "Sure Enough to Share? Overconfidence in GenAI Video Discernment is Associated with Sharing Intentions",
    "created": "2026-11-20T06:32:36+00:00",
    "metrics": {
-    "views": 14,
+    "views": 15,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6713,7 +6819,7 @@
    "paper": "From power to spectrum: an off-the-shelf photodiode turned into a spectrometer by its bias alone",
    "created": "2026-11-21T12:01:22+00:00",
    "metrics": {
-    "views": 32,
+    "views": 34,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6732,7 +6838,7 @@
    "paper": "Explaining Realized Returns: Roll's $R^2$ 40 Years Later",
    "created": "2026-11-21T19:53:32+00:00",
    "metrics": {
-    "views": 39,
+    "views": 41,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6827,7 +6933,7 @@
    "paper": "FOREST: Coordinating Tree-based HBF, RRAM, and HBM for Efficient Speculative LLM Inference",
    "created": "2026-11-23T13:58:10+00:00",
    "metrics": {
-    "views": 39,
+    "views": 40,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6846,7 +6952,7 @@
    "paper": "The Effects of Reporting Complexity on Small and Large Investor Trading",
    "created": "2026-11-24T00:29:09+00:00",
    "metrics": {
-    "views": 17,
+    "views": 20,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
