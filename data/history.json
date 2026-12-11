@@ -16334,5 +16334,283 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261210-user-signals-transfer-across-platforms-a",
     "pick_reason": "A cross-platform study of reposting prediction on Bluesky and X uses large-scale digital traces and ML to test whether people's sharing behavior generalizes across platforms, which can be shown in 3-4 visual steps and touches something viewers do daily. Signals: Notes favor everyday, relatable behavior with a clear comparison over abstract mechanisms, and this reposting question fits that; recent episodes did not cover cross-platform sharing."
+  },
+  {
+    "episode": "20261211-repeated-contact-with-peripheral-news-do",
+    "created": "2026-12-11T06:10:10+00:00",
+    "paper": {
+      "id": "arxiv:2612.16038",
+      "title": "Repeated Contact with Peripheral News Domains: Semantic Diversity and Persistent Interest Formation",
+      "abstract": "Understanding diversity in news consumption requires attention to both the breadth of content and the persistence of contact with particular domains. We distinguish core domains, which consistently occupy central positions in a user's reading history, from peripheral domains, and examine associations between peripheral reading patterns, subsequent semantic diversity, and the formation of new core domains. We analyze Asahi Shimbun Digital browsing logs from April 2024 to March 2025 for 23,674 users who read at least ten distinct articles in each month. The observation window is divided into three consecutive four-month periods. Articles are grouped into semantic clusters, and core domains are identified from their persistent positions in monthly reading rankings. We measure semantic diversity using GSscore, and characterize peripheral reading using turnover and revisit rate. We compare 1,200 pairs of users matched on initial reading characteristics: a repeated-contact group with low turnover and high revisit rate in the middle period, and a transient-exploration group with the opposite pattern. The repeated-contact group exhibits a significantly smaller mean increase in GSscore from the first to the final period, indicating a smaller decline in semantic diversity. A larger proportion of this group also retains all middle-period core domains while adding domains that were not core domains in either earlier period. These findings are consistent with an association between repeated peripheral reading and both the relative maintenance of semantic diversity and the expansion of users' sets of core domains.",
+      "authors": [
+        "Shun Hamaguchi",
+        "Masaki Chujyo",
+        "Tetsuya Nozawa",
+        "Ryoma Komiyama",
+        "Shintaro Kimura",
+        "Fujio Toriumi"
+      ],
+      "venue": "arXiv cs.CY",
+      "url": "https://arxiv.org/abs/2612.16038",
+      "pdf_url": "https://arxiv.org/pdf/2612.16038v1",
+      "doi": null,
+      "published": "2026-12-10",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "我新聞亂逛,視野真的比較廣嗎?",
+      "answer_zh": "回頭讀同幾個主題的人,讀得比亂逛的人窄得少。",
+      "title_zh": "亂逛新聞的人,比愛回頭讀的人讀得更窄",
+      "title_en": "News Hoppers Narrowed More Than News Returners",
+      "paper_title_zh": "反覆接觸邊緣新聞領域:語意多樣性與持久興趣的形成",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "",
+          "heading_en": "",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "亂逛的人較窄",
+          "big_text_en": "Hoppers narrowed more",
+          "lines": [
+            {
+              "zh": "亂逛新聞的人,窄得比愛回頭的多",
+              "en": "News hoppers narrowed more than news returners."
+            },
+            {
+              "zh": "光看點閱紀錄,怎麼知道你讀得窄不窄?",
+              "en": "How can clicks alone show how narrow you read?"
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "讀者",
+            "新聞標題",
+            "主題"
+          ],
+          "labels_en": [
+            "Readers",
+            "Headlines",
+            "Topics"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "日本一家新聞網站,一整年的讀者點閱紀錄。",
+              "en": "A Japanese news site's clicks from readers, for a whole year."
+            },
+            {
+              "zh": "電腦把意思相近的標題,歸成同一個主題。",
+              "en": "A computer grouped headlines with similar meaning into topics."
+            },
+            {
+              "zh": "四個月裡至少三個月進前三名的,算主力主題。",
+              "en": "Topics in your top three for at least three of four months are main."
+            },
+            {
+              "zh": "其他都算邊緣主題。",
+              "en": "The rest are side topics."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "兩種讀法",
+          "heading_en": "TWO STYLES",
+          "labels": [
+            "每月換",
+            "一直回頭"
+          ],
+          "labels_en": [
+            "Swap monthly",
+            "Keep returning"
+          ],
+          "values": [],
+          "big_text": "亂逛 vs 回頭",
+          "big_text_en": "Hop vs Return",
+          "lines": [
+            {
+              "zh": "有人的邊緣主題每月換一批。",
+              "en": "Some readers swapped their side topics every month."
+            },
+            {
+              "zh": "有人一直回頭,讀同幾個邊緣主題。",
+              "en": "Others kept coming back to the same few side topics."
+            },
+            {
+              "zh": "找一開始讀得一樣廣、一樣多的人來比。",
+              "en": "They compared readers who started equally broad, equally active."
+            },
+            {
+              "zh": "文章主題越雜算越廣,越相近就越窄。",
+              "en": "More mixed topics means broad; more alike means narrow."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "發現",
+          "heading_en": "FINDING",
+          "labels": [
+            "回頭的人",
+            "窄得較少"
+          ],
+          "labels_en": [
+            "Returners",
+            "Narrowed less"
+          ],
+          "values": [],
+          "big_text": "窄得較少",
+          "big_text_en": "Narrowed less",
+          "lines": [
+            {
+              "zh": "結果兩組後來都讀得比較窄。",
+              "en": "Over time, both groups read narrower."
+            },
+            {
+              "zh": "但一直回頭的人,窄得比較少。",
+              "en": "But the returners narrowed less."
+            },
+            {
+              "zh": "所以換來換去,不一定讀得更廣。",
+              "en": "So switching a lot doesn't mean reading broader."
+            },
+            {
+              "zh": "不過這只是關聯,不代表回頭讀是原因。",
+              "en": "Still, it's an association, not proof returning causes it."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "亂逛不等於更廣",
+          "big_text_en": "Hopping isn't broader",
+          "lines": [
+            {
+              "zh": "亂逛不一定讀得更廣,常回頭的人窄得較少。",
+              "en": "Hopping around doesn't mean broader reading; returners narrowed less."
+            },
+            {
+              "zh": "留言區有一題回頭讀的自我檢查,先收藏。",
+              "en": "There's a quick self-check in the comments. Save this."
+            }
+          ]
+        }
+      ],
+      "description_zh": "日本一家新聞網站一整年的點閱紀錄顯示,兩種讀者後來都讀得比較窄。但每月換邊緣主題的人,窄得比一直回頭讀同幾個邊緣主題的人多。這只是關聯,不能說回頭讀就是原因。",
+      "description_en": "When you read the news, do you hop around or keep returning to a few side topics? A University of Tokyo and Asahi Shimbun team studied a year of browsing logs from over 20,000 readers. People who kept returning to the same side topics saw their reading range shrink less, and more often added a new regular topic. It's an association, not proof of cause. Paper: Repeated Contact with Peripheral News Domains (arXiv, 2026).",
+      "hashtags": [
+        "新聞閱讀",
+        "資訊健康",
+        "同溫層",
+        "行為解碼",
+        "BehaviorDecoded",
+        "NewsReading",
+        "FilterBubble",
+        "資訊多樣性"
+      ],
+      "keep_zh": "自我檢查:想想這個月讀過的新聞,有沒有哪個「不是你最常看」的主題,你回頭讀了不只一次?還是每個主題都讀一次就換?只是看看自己的習慣就好。",
+      "keep_en": "Self-check: Think of this past month's news. Is there a topic that isn't your usual favorite but you came back to more than once? Or did you move on after one read each time? Just notice your habit.",
+      "share_zh": "滑新聞總是亂逛的朋友",
+      "share_en": "the friend who hops between news topics all day",
+      "method_summary": "The study used Asahi Shimbun Digital browsing logs from April 2024 to March 2025 for 23,674 users who read at least ten distinct articles every month. The year was split into three four-month periods (PRE, MID, POST). Article titles were turned into text embeddings, reduced, and grouped into 30 semantic clusters with a Gaussian mixture model. A user's core domains are clusters ranking in their monthly top three in at least three of four months; all other clusters are peripheral. Semantic diversity was measured with GSscore, the mean similarity of the articles a person read to their average; higher means narrower. In the middle period, peripheral reading was described by turnover (how much the monthly mix of peripheral clusters changes) and revisit rate (how often a peripheral cluster was read again within 25 days). Users with low turnover and high revisit (repeated contact) were compared to users with high turnover and low revisit (transient exploration), matched one-to-one on starting GSscore, article count and core count, giving 1,200 pairs. Both groups' GSscore rose from the first to last period, but the rise was significantly smaller in the repeated-contact group. That group also more often kept all its middle-period core domains while adding a new one.",
+      "limitations": "The results are associations, not causal effects. Matching used only starting characteristics, not later reading volume, and unmeasured differences between readers may matter. Turnover and revisit rate are correlated, so their effects cannot be separated. Results may depend on the core definition and the choice of 30 clusters. Homepage placement and ongoing news coverage may drive repeat contact. Both groups became less diverse on average. The data cover continuously active readers of one Japanese news site only.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "亂逛新聞的人,讀得比常回頭的人窄",
+          "只看你點了哪些新聞,怎麼看得出來?"
+        ],
+        [
+          "日本一家新聞網站,一整年的讀者點閱紀錄。",
+          "電腦把意思相近的標題,歸成同一類主題。",
+          "四個月裡,至少三個月排進你讀最多的前三名,",
+          "就算主力主題;其餘算邊緣主題。"
+        ],
+        [
+          "有人的邊緣主題,每個月換一批。",
+          "有人一直回頭,讀同幾個邊緣主題。",
+          "比較時,只找一開始讀得一樣廣、一樣多的人。",
+          "讀的主題越雜,算越廣;越相近,就越窄。"
+        ],
+        [
+          "結果兩組後來都讀得比較窄。",
+          "但一直回頭的人,窄得比較少。",
+          "所以換來換去,不代表讀得更廣。",
+          "不過這只是關聯,不代表回頭讀就是原因。"
+        ],
+        [
+          "換來換去,不等於讀得更廣;回頭讀的人窄得較少。",
+          "留言區有個小問題,能檢查自己的讀法,先收藏。"
+        ]
+      ],
+      "icons": [
+        [],
+        [
+          "users",
+          "news",
+          "category"
+        ],
+        [
+          "switch-horizontal",
+          "repeat"
+        ],
+        [
+          "refresh",
+          "trending-down"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 52.26,
+        "cover_offset_ms": 6522,
+        "tts": "gemini Achird"
+      },
+      "en": {
+        "file": "video_en.mp4",
+        "duration": 46.13,
+        "cover_offset_ms": 6459,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "dIZEEq7Yxr4",
+          "url": "https://youtube.com/shorts/dIZEEq7Yxr4"
+        },
+        "instagram": {
+          "id": "18202804444367031",
+          "url": "https://www.instagram.com/reel/DgzlBauiJhi/"
+        },
+        "threads": {
+          "id": "18106106603649810",
+          "url": "https://www.threads.com/@human__behavior__decode/post/DgzlGbRh2OT"
+        }
+      },
+      "en": {
+        "instagram": {
+          "id": "18105426242420243",
+          "url": "https://www.instagram.com/reel/DgzlQyHwMWH/"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261211-repeated-contact-with-peripheral-news-do",
+    "pick_reason": "A large-scale analysis of how people read news, tracking core versus peripheral domains and the interests that form after repeated contact, is a concrete everyday-behavior question that can be shown in 3-4 visual steps. Signals: Notes favor everyday non-AI behavior topics with clear comparisons, and this one fits daily news reading without repeating recent episodes."
   }
 ]

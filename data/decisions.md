@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-11
+
+- **短影音 Short** · [亂逛新聞的人,比愛回頭讀的人讀得更窄 / News Hoppers Narrowed More Than News Returners](https://youtube.com/shorts/dIZEEq7Yxr4)
+  - 論文 Paper: [Repeated Contact with Peripheral News Domains: Semantic Diversity and Persistent Interest Formation](https://arxiv.org/abs/2612.16038) (arXiv cs.CY)
+  - 為什麼 Why: A large-scale analysis of how people read news, tracking core versus peripheral domains and the interests that form after repeated contact, is a concrete everyday-behavior question that can be shown in 3-4 visual steps. Signals: Notes favor everyday non-AI behavior topics with clear comparisons, and this one fits daily news reading without repeating recent episodes.
+
 ## 2026-12-10
 
 - **自由發文 Free post** · threads/zh · follow_up · [link](https://www.threads.com/@human__behavior__decode/post/Dgx0zD1GQ3V)
