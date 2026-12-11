@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-10T15:53:43+00:00",
+ "collected_at": "2026-12-11T17:00:47+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 5,
-   "viewCount": 3926,
-   "videoCount": 81
+   "viewCount": 3982,
+   "videoCount": 82
   }
  },
  "notes": [],
@@ -4789,7 +4789,7 @@
    "paper": "Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement",
    "created": "2026-12-04T06:10:06+00:00",
    "metrics": {
-    "views": 57,
+    "views": 58,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M22S",
@@ -4963,7 +4963,7 @@
    "paper": "Forecasting metropolitan modal split through machine learning: an aggregate hybrid model from mobile phone data based on accessibility and territorial typology in Madrid",
    "created": "2026-12-06T06:15:57+00:00",
    "metrics": {
-    "views": 32,
+    "views": 33,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M14S",
@@ -4971,7 +4971,7 @@
     "published": "2026-12-06T11:03:46Z",
     "estimatedMinutesWatched": 1,
     "averageViewDuration": 7,
-    "averageViewPercentage": 10.55,
+    "averageViewPercentage": 10.57,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -5050,15 +5050,15 @@
    "paper": "Resume optimization with large language models disrupts candidate rankings in recruitment",
    "created": "2026-12-07T06:10:33+00:00",
    "metrics": {
-    "views": 88,
-    "likes": 0,
+    "views": 232,
+    "likes": 1,
     "comments": 1,
     "duration": "PT1M1S",
     "privacy": "public",
     "published": "2026-12-07T11:03:51Z",
-    "estimatedMinutesWatched": 14,
-    "averageViewDuration": 29,
-    "averageViewPercentage": 48.27,
+    "estimatedMinutesWatched": 38,
+    "averageViewDuration": 28,
+    "averageViewPercentage": 46,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -5137,12 +5137,17 @@
    "paper": "Interevent time distributions of team communication in online games",
    "created": "2026-12-08T06:12:45+00:00",
    "metrics": {
-    "views": 23,
+    "views": 15,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M3S",
     "privacy": "public",
-    "published": "2026-12-08T11:04:14Z"
+    "published": "2026-12-08T11:04:14Z",
+    "estimatedMinutesWatched": 4,
+    "averageViewDuration": 45,
+    "averageViewPercentage": 72.08,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -5157,8 +5162,8 @@
    "paper": "Interevent time distributions of team communication in online games",
    "created": "2026-12-08T06:12:45+00:00",
    "metrics": {
-    "views": 16,
-    "reach": 15,
+    "views": 17,
+    "reach": 16,
     "likes": 1,
     "comments": 1,
     "saved": 0,
@@ -5219,8 +5224,8 @@
    "paper": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
    "created": "2026-12-09T06:12:20+00:00",
    "metrics": {
-    "views": 39,
-    "likes": 0,
+    "views": 53,
+    "likes": 1,
     "comments": 1,
     "duration": "PT58S",
     "privacy": "public",
@@ -5239,8 +5244,8 @@
    "paper": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
    "created": "2026-12-09T06:12:20+00:00",
    "metrics": {
-    "views": 1180,
-    "reach": 1043,
+    "views": 1192,
+    "reach": 1054,
     "likes": 17,
     "comments": 1,
     "saved": 0,
@@ -5301,7 +5306,7 @@
    "paper": "User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X",
    "created": "2026-12-10T06:12:21+00:00",
    "metrics": {
-    "views": 4,
+    "views": 9,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M7S",
@@ -5321,13 +5326,13 @@
    "paper": "User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X",
    "created": "2026-12-10T06:12:21+00:00",
    "metrics": {
-    "views": 21,
-    "reach": 19,
-    "likes": 0,
+    "views": 68,
+    "reach": 69,
+    "likes": 1,
     "comments": 1,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 1
+    "total_interactions": 2
    }
   },
   {
@@ -5342,7 +5347,7 @@
    "paper": "User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X",
    "created": "2026-12-10T06:12:21+00:00",
    "metrics": {
-    "views": 4,
+    "views": 7,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -5362,13 +5367,95 @@
    "paper": "User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X",
    "created": "2026-12-10T06:12:21+00:00",
    "metrics": {
-    "views": 13,
-    "reach": 10,
-    "likes": 0,
+    "views": 37,
+    "reach": 35,
+    "likes": 1,
     "comments": 1,
     "saved": 0,
     "shares": 0,
-    "total_interactions": 1
+    "total_interactions": 2
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261211-repeated-contact-with-peripheral-news-do",
+   "title": "News Hoppers Narrowed More Than News Returners",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "youtube",
+   "id": "dIZEEq7Yxr4",
+   "url": "https://youtube.com/shorts/dIZEEq7Yxr4",
+   "paper": "Repeated Contact with Peripheral News Domains: Semantic Diversity and Persistent Interest Formation",
+   "created": "2026-12-11T06:10:10+00:00",
+   "metrics": {
+    "views": 18,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT53S",
+    "privacy": "public",
+    "published": "2026-12-11T11:03:31Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261211-repeated-contact-with-peripheral-news-do",
+   "title": "News Hoppers Narrowed More Than News Returners",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "instagram",
+   "id": "18202804444367031",
+   "url": "https://www.instagram.com/reel/DgzlBauiJhi/",
+   "paper": "Repeated Contact with Peripheral News Domains: Semantic Diversity and Persistent Interest Formation",
+   "created": "2026-12-11T06:10:10+00:00",
+   "metrics": {
+    "views": 145,
+    "reach": 133,
+    "likes": 2,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 3
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261211-repeated-contact-with-peripheral-news-do",
+   "title": "News Hoppers Narrowed More Than News Returners",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "threads",
+   "id": "18106106603649810",
+   "url": "https://www.threads.com/@human__behavior__decode/post/DgzlGbRh2OT",
+   "paper": "Repeated Contact with Peripheral News Domains: Semantic Diversity and Persistent Interest Formation",
+   "created": "2026-12-11T06:10:10+00:00",
+   "metrics": {
+    "views": 11,
+    "likes": 0,
+    "replies": 1,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261211-repeated-contact-with-peripheral-news-do",
+   "title": "News Hoppers Narrowed More Than News Returners",
+   "lang": "en",
+   "format": "answer_first",
+   "platform": "instagram",
+   "id": "18105426242420243",
+   "url": "https://www.instagram.com/reel/DgzlQyHwMWH/",
+   "paper": "Repeated Contact with Peripheral News Domains: Semantic Diversity and Persistent Interest Formation",
+   "created": "2026-12-11T06:10:10+00:00",
+   "metrics": {
+    "views": 17,
+    "reach": 17,
+    "likes": 1,
+    "comments": 1,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 2
    }
   },
   {
@@ -5923,7 +6010,7 @@
    "paper": "20261115-the-rebundling-of-freelance-work-in-the",
    "created": "2026-11-15T11:21:26+00:00",
    "metrics": {
-    "views": 43,
+    "views": 45,
     "likes": 1,
     "replies": 0,
     "reposts": 0,
@@ -6211,7 +6298,26 @@
    "paper": "20261209-when-we-talk-about-them-linguistic-frami",
    "created": "2026-12-09T17:10:17+00:00",
    "metrics": {
-    "views": 7,
+    "views": 8,
+    "likes": 0,
+    "replies": 0,
+    "reposts": 0,
+    "quotes": 0,
+    "shares": 0
+   }
+  },
+  {
+   "kind": "social",
+   "episode": "social-43",
+   "title": "0.54到0.63，對上0.02到0.19。\n\n我們今天介紹的研究（arXiv, 2026）問：在一個平台學會「猜誰會轉貼」的模型，換到另一個平台還管用嗎？研究",
+   "lang": "zh",
+   "platform": "threads",
+   "id": "18152158519583589",
+   "url": "https://www.threads.com/@human__behavior__decode/post/Dgx0zD1GQ3V",
+   "paper": "20261210-user-signals-transfer-across-platforms-a",
+   "created": "2026-12-10T18:43:26+00:00",
+   "metrics": {
+    "views": 12,
     "likes": 0,
     "replies": 0,
     "reposts": 0,
@@ -6477,7 +6583,7 @@
    "paper": "LazyWeights: Decode-on-Demand Edge LLMs",
    "created": "2026-11-15T11:44:21+00:00",
    "metrics": {
-    "views": 18,
+    "views": 20,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6534,7 +6640,7 @@
    "paper": "Fine-tuned atomistic foundation model for accurate sodium-carbon chemistry in Na-ion batteries",
    "created": "2026-11-16T12:23:52+00:00",
    "metrics": {
-    "views": 29,
+    "views": 30,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6667,7 +6773,7 @@
    "paper": "Huge If True: Learning from the Size of the Surprise",
    "created": "2026-11-18T20:59:16+00:00",
    "metrics": {
-    "views": 50,
+    "views": 51,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
@@ -6838,7 +6944,7 @@
    "paper": "Explaining Realized Returns: Roll's $R^2$ 40 Years Later",
    "created": "2026-11-21T19:53:32+00:00",
    "metrics": {
-    "views": 41,
+    "views": 42,
     "likes": 0,
     "replies": 1,
     "reposts": 0,
