@@ -621,5 +621,19 @@
     "why": "This is today's new episode and the notes make a Chinese Threads follow-up for every new short the default (it usually outreaches the Threads short), yesterday's follow-up opened with a question so this one opens with numbers, Instagram has no room this week, and none of today's headlines (mostly partisan, crime or market news) connect responsibly to our studies.",
     "id": "18152158519583589",
     "url": "https://www.threads.com/@human__behavior__decode/post/Dgx0zD1GQ3V"
+  },
+  {
+    "posted": "2026-12-11T19:57:25+00:00",
+    "platform": "threads",
+    "lang": "zh",
+    "kind": "follow_up",
+    "episodes": [
+      "20261211-repeated-contact-with-peripheral-news-do"
+    ],
+    "text": "在新聞網站東點一則、西點一則，讀的範圍就會比較廣嗎？\n\n我們今天影片介紹的研究（arXiv, 2026）用了日本朝日新聞數位版2024年4月到2025年3月的瀏覽紀錄。對象是每個月都讀至少10篇不同文章的23,674位讀者。研究者把文章標題分成30個主題群。每人長期常讀的叫「核心」，其他叫「邊緣」。\n\n接著配成1,200對起點相近的讀者來比較：\n・亂逛型：邊緣主題一直換，很少回頭讀\n・回頭型：邊緣主題比較固定，25天內常再讀\n\n結果：一年下來，兩組讀的內容都變窄了，但亂逛型變窄得更多。回頭型也比較常保住原本所有核心主題，同時多出一個新的。\n\n但書：這是相關，不是因果。首頁怎麼排、新聞是否持續報導，都可能讓人回頭讀。資料也只來自一個日本新聞網站的長期活躍讀者。\n\n你讀新聞比較像哪一型？",
+    "news": null,
+    "why": "The news-reading paper is today's new short and the channel notes say every new short should get a Chinese Threads follow-up (which has beaten same-day shorts in recent weeks), while Instagram image posts stay paused for averaging about 3 views and today's headlines are mostly partisan, tragic or unrelated, so none link responsibly.",
+    "id": "18462099712120041",
+    "url": "https://www.threads.com/@human__behavior__decode/post/Dg0iDwEiXsT"
   }
 ]

@@ -7,6 +7,10 @@ Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the we
 
 ## 2026-12-11
 
+- **自由發文 Free post** · threads/zh · follow_up · [link](https://www.threads.com/@human__behavior__decode/post/Dg0iDwEiXsT)
+  - 內容 Text: 在新聞網站東點一則、西點一則，讀的範圍就會比較廣嗎？ 我們今天影片介紹的研究（arXiv, 2026）用了日本朝日新聞數位版2024年4月到2025年3月的瀏覽紀錄。對象是每個月都讀至少10篇不同文章的23,674位讀者。研究者把文章標題分…
+  - 為什麼 Why: The news-reading paper is today's new short and the channel notes say every new short should get a Chinese Threads follow-up (which has beaten same-day shorts in recent weeks), while Instagram image posts stay paused for averaging about 3 views and today's headlines are mostly partisan, tragic or unrelated, so none link responsibly.
+  - 根據的集數 Based on: 20261211-repeated-contact-with-peripheral-news-do
 - **短影音 Short** · [亂逛新聞的人,比愛回頭讀的人讀得更窄 / News Hoppers Narrowed More Than News Returners](https://youtube.com/shorts/dIZEEq7Yxr4)
   - 論文 Paper: [Repeated Contact with Peripheral News Domains: Semantic Diversity and Persistent Interest Formation](https://arxiv.org/abs/2612.16038) (arXiv cs.CY)
   - 為什麼 Why: A large-scale analysis of how people read news, tracking core versus peripheral domains and the interests that form after repeated contact, is a concrete everyday-behavior question that can be shown in 3-4 visual steps. Signals: Notes favor everyday non-AI behavior topics with clear comparisons, and this one fits daily news reading without repeating recent episodes.
