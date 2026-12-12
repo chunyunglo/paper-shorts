@@ -16612,5 +16612,360 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261211-repeated-contact-with-peripheral-news-do",
     "pick_reason": "A large-scale analysis of how people read news, tracking core versus peripheral domains and the interests that form after repeated contact, is a concrete everyday-behavior question that can be shown in 3-4 visual steps. Signals: Notes favor everyday non-AI behavior topics with clear comparisons, and this one fits daily news reading without repeating recent episodes."
+  },
+  {
+    "episode": "20261212-when-asking-becomes-scarce-participation",
+    "created": "2026-12-12T06:13:09+00:00",
+    "paper": {
+      "id": "arxiv:2612.14424",
+      "title": "When Asking Becomes Scarce: Participation, Trust, and Governance in Online Knowledge Communities after Generative AI",
+      "abstract": "Online knowledge communities operate as a public good in which members answer strangers' questions without direct reciprocity, sustained by intrinsic enjoyment, generalized exchange, and reputation. With instant chatbot answers now a prompt away, prior work has documented post-ChatGPT question drops and rising query complexity on technical sites like Stack Overflow. Nonetheless, how diverse community archetypes adapt to this disruption--across participation, remaining human labor, and governance--remains underexplored. We address this gap through a mixed-methods study combining interrupted time series analyses across 19 Reddit communities spanning five archetypes, survey (N=172), and 13 interviews. Our findings reveal that asking declined along archetype lines whereas reply depth held or intensified: posts fell in Content Generation, Topical Q&A, and Social Support communities, while remaining Q&A posts surprisingly drew 27% more replies. Members routed routine queries to AI yet reserved questions needing citations, context, or accountability for peers, noting that well-formed questions have become scarcer than answers. Meanwhile, volunteer moderators sustaining this generalized reciprocity were consulted on platform AI trials without the option to refuse, undermining collective stewardship. These results then reframe well-crafted inquiry as the scarce contribution of the AI era and inform ADAPT, a design agenda for human knowledge stewardship.",
+      "authors": [
+        "Ching Christie Pang",
+        "Yuk Hang Tsui",
+        "Xuetong Wang",
+        "Pan Hui"
+      ],
+      "venue": "arXiv cs.HC",
+      "url": "https://arxiv.org/abs/2612.14424",
+      "pdf_url": "https://arxiv.org/pdf/2612.14424v1",
+      "doi": null,
+      "published": "2026-12-09",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "我都先問AI，論壇還有人在問嗎？",
+      "answer_zh": "簡單問題給AI，留給人的問題討論反而更熱",
+      "title_zh": "我都先問AI，論壇還有人在問嗎？",
+      "title_en": "I Ask AI First. Do Forums Still Get Questions?",
+      "paper_title_zh": "當提問變稀缺：生成式AI之後線上知識社群的參與、信任與治理",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "先問AI？",
+          "heading_en": "ASK AI FIRST?",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "先問AI？",
+          "big_text_en": "Ask AI first?",
+          "lines": [
+            {
+              "zh": "你有問題，都先問AI嗎？",
+              "en": "Do you ask AI before you ask people?"
+            },
+            {
+              "zh": "有研究看了十九個英文論壇，答案有點意外。",
+              "en": "A study of 19 English-language forums found a surprise."
+            }
+          ]
+        },
+        {
+          "visual": "paper",
+          "heading_zh": "論文",
+          "heading_en": "THE PAPER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "這是香港科技大學的研究。",
+              "en": "This comes from HKUST in Hong Kong."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "問答區",
+            "支持區",
+            "辯論區",
+            "在地區"
+          ],
+          "labels_en": [
+            "Q&A",
+            "Support",
+            "Debate",
+            "Local"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "它們都在國外的Reddit網站，話題類型各不同。",
+              "en": "All on the website Reddit, covering different kinds of topics."
+            },
+            {
+              "zh": "他們從好幾年的資料，每個月數一次發文。",
+              "en": "They counted each forum's posts month by month over years."
+            }
+          ]
+        },
+        {
+          "visual": "pipeline",
+          "heading_zh": "方法",
+          "heading_en": "THE METHOD",
+          "labels": [
+            "舊走勢",
+            "預期線",
+            "對比實際"
+          ],
+          "labels_en": [
+            "Old trend",
+            "Expected line",
+            "Compare real"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "先看ChatGPT出現前，發文數本來怎麼走。",
+              "en": "First, how posts were trending before ChatGPT."
+            },
+            {
+              "zh": "把那條走勢往後延伸，當成沒有ChatGPT的樣子。",
+              "en": "They extended that line forward: the no-ChatGPT version."
+            },
+            {
+              "zh": "再看實際發文，比這條線低多少。",
+              "en": "Then they checked how far real posts fell below it."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [
+            "發文比預期少",
+            "回覆比預期多"
+          ],
+          "labels_en": [
+            "Q&A posts",
+            "Replies each"
+          ],
+          "values": [
+            -40.0,
+            27.0
+          ],
+          "big_text": "發文少，回覆多",
+          "big_text_en": "Fewer posts, more replies",
+          "lines": [
+            {
+              "zh": "結果兩年後，問答討論區的發文比預期少約四成。",
+              "en": "Two years on, Q&A forums had about 40 percent fewer posts than expected."
+            },
+            {
+              "zh": "但留下來的每個問題，回覆比預期多27%。",
+              "en": "But each remaining question got 27 percent more replies than expected."
+            },
+            {
+              "zh": "問的人變少，討論反而更熱。",
+              "en": "Fewer people asking, yet more discussion."
+            }
+          ]
+        },
+        {
+          "visual": "chat",
+          "heading_zh": "為什麼",
+          "heading_en": "WHY",
+          "labels": [
+            "語法錯誤？",
+            "問AI",
+            "要實際經驗",
+            "問論壇"
+          ],
+          "labels_en": [
+            "Syntax error?",
+            "Ask AI",
+            "Needs real use",
+            "Ask the forum"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "有人說，程式語法錯誤這種小事，直接問AI。",
+              "en": "One person said small things, like a coding syntax error, go to AI."
+            },
+            {
+              "zh": "需要有人實際做過、要查證的，才發到論壇。",
+              "en": "They post only what needs real experience or checking."
+            },
+            {
+              "zh": "研究者推測，這就是回覆變多的原因。",
+              "en": "The researchers think that's why replies went up."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "但是",
+          "heading_en": "BUT",
+          "labels": [
+            "時間吻合",
+            "同一個網站",
+            "沒量AI使用"
+          ],
+          "labels_en": [
+            "Timing match",
+            "Same website",
+            "AI use unknown"
+          ],
+          "values": [],
+          "big_text": "吻合不等於證明",
+          "big_text_en": "A match isn't proof",
+          "lines": [
+            {
+              "zh": "但這些都在同一個網站，也沒量大家實際用多少AI。",
+              "en": "But it's all one website, and actual AI use wasn't measured."
+            },
+            {
+              "zh": "所以時間對得上，不能證明是AI造成的。",
+              "en": "So the timing matches, but it doesn't prove AI caused it."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "簡單給AI，其餘問人",
+          "big_text_en": "Simple to AI, the rest to people",
+          "lines": [
+            {
+              "zh": "簡單的問AI，需要人的就去問人。",
+              "en": "Simple stuff to AI; ask people what needs people."
+            },
+            {
+              "zh": "留言區有發問前的自我檢查，先收藏。",
+              "en": "There's a self-check for before you post in the comments. Save this."
+            }
+          ]
+        }
+      ],
+      "description_zh": "有問題你會先問AI嗎？研究團隊看了Reddit上19個英文論壇，發現問答區的發文比預期少了約四成，但留下來的每個問題，回覆反而多了27%。不過這只是時間上吻合，不能證明是AI造成的。",
+      "description_en": "Do you ask AI before you ask people? A study of 19 English-language Reddit forums found Q&A forums had about 40% fewer posts than expected two years after ChatGPT, yet each remaining question drew 27% more replies than expected. Interviews suggest people send simple questions to AI and keep the ones needing experience or checking for people. This is a timing association, not proof of cause.",
+      "hashtags": [
+        "生成式AI",
+        "線上社群",
+        "ChatGPT",
+        "Reddit",
+        "行為解碼",
+        "BehaviorDecoded",
+        "OnlineCommunities",
+        "HCI"
+      ],
+      "keep_zh": "自我檢查：發問前先想想，這題是AI就能答的標準問題，還是需要有人實際做過、能負責的？如果是後者，把你的情境和已經試過的方法寫清楚再問。",
+      "keep_en": "Self-check: before posting, ask: can AI just answer this, or do I need someone who has actually done it? If the latter, spell out your situation and what you've tried.",
+      "share_zh": "習慣先問AI的朋友",
+      "share_en": "the friend who asks AI before anyone else",
+      "method_summary": "The study is a mixed-methods project from Hong Kong University of Science and Technology. For the behavioral part, the authors took 19 English-language Reddit communities, three to four in each of five types: Topical Q&A, Social Support, Content Generation, Learning and Perspective Broadening (debate), and Affiliation (local city communities). They pulled monthly counts of posts and comments from January 2017 to December 2025 and fit an interrupted time series model per community. It estimates how far activity at 24 months after December 2022 (the first full month after ChatGPT's release) sat from the community's own expected trend, controlling for the pandemic surge, month of year and the 2023 Reddit API protests. They also looked at comments per post. Posts fell in Content Generation (median -45%), Topical Q&A (-40%) and Social Support (-32%), but held in debate (+8%) and local communities (-2%). Comments per post rose in Topical Q&A (median +27%). Archetype grouped the change in posts and in comments per post, but not in total comments. A survey of 172 community members and 13 interviews (including three moderators) explained the pattern: people take routine questions to AI and keep questions needing verification, context or accountability for peers. Moderators reported little say over platform AI trials.",
+      "limitations": "The activity results are temporal associations around ChatGPT's release, not causal effects; other events or community life cycles could produce the same pattern. The panel is one platform (Reddit) with three to four communities per archetype, and members' actual AI use and question difficulty were not measured. The survey is mostly students and researchers and mostly English-speaking. Only 13 interviews, three of them moderators, so moderator findings are individual accounts.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "有問題，你會先問AI嗎？",
+          "看了19個英文論壇，結果有點意外。"
+        ],
+        [
+          "這是香港科技大學的研究。"
+        ],
+        [
+          "他們看了大型討論網站 Reddit 上的19個論壇。",
+          "每個論壇每個月發了多少文，一路數了好幾年。"
+        ],
+        [
+          "先看ChatGPT出現前，發文數怎麼變。",
+          "把那條線往後延長，就是沒有ChatGPT的預期線。",
+          "再看實際發文，掉到預期線下多少。"
+        ],
+        [
+          "兩年後，問答論壇的發文，比預期少了約四成。",
+          "可是留下來的每個問題，回覆比預期多了27%。",
+          "問的人變少，討論反而更熱。"
+        ],
+        [
+          "有受訪的人說，像程式語法錯誤的小事，就問AI。",
+          "要實際用過的經驗、要查證的，才發到論壇。",
+          "研究團隊推測，這可能是回覆變多的原因。"
+        ],
+        [
+          "但這19個論壇都在同一個網站，",
+          "也沒量大家實際用了多少AI。",
+          "所以時間對得上，不代表是AI造成的。"
+        ],
+        [
+          "簡單的交給AI，需要人的就問人。",
+          "發問前的自我檢查放在留言，先存起來。"
+        ]
+      ],
+      "icons": [
+        [],
+        [],
+        [
+          "help-circle",
+          "heart-handshake",
+          "messages",
+          "map-pin"
+        ],
+        [
+          "trending-down",
+          "chart-line",
+          "scale"
+        ],
+        [
+          "help-circle",
+          "messages"
+        ],
+        [
+          "code",
+          "robot",
+          "users",
+          "message"
+        ],
+        [
+          "clock",
+          "world",
+          "question-mark"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 60.42,
+        "cover_offset_ms": 5953,
+        "tts": "gemini Achird"
+      },
+      "en": {
+        "file": "video_en.mp4",
+        "duration": 55.88,
+        "cover_offset_ms": 6906,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "ozzREq170YQ",
+          "url": "https://youtube.com/shorts/ozzREq170YQ"
+        }
+      },
+      "en": {}
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261212-when-asking-becomes-scarce-participation",
+    "pick_reason": "A computational analysis of how question-asking communities changed after generative AI arrived, a concrete and relatable behavior shift that is easy to show in a few visual steps. Signals: Notes say AI-in-daily-life topics have recently drawn more views than abstract mechanism topics, and this paper avoids the recent episode topics."
   }
 ]

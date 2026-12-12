@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-12
+
+- **短影音 Short** · [我都先問AI，論壇還有人在問嗎？ / I Ask AI First. Do Forums Still Get Questions?](https://youtube.com/shorts/ozzREq170YQ)
+  - 論文 Paper: [When Asking Becomes Scarce: Participation, Trust, and Governance in Online Knowledge Communities after Generative AI](https://arxiv.org/abs/2612.14424) (arXiv cs.HC)
+  - 為什麼 Why: A computational analysis of how question-asking communities changed after generative AI arrived, a concrete and relatable behavior shift that is easy to show in a few visual steps. Signals: Notes say AI-in-daily-life topics have recently drawn more views than abstract mechanism topics, and this paper avoids the recent episode topics.
+
 ## 2026-12-11
 
 - **自由發文 Free post** · threads/zh · follow_up · [link](https://www.threads.com/@human__behavior__decode/post/Dg0iDwEiXsT)
