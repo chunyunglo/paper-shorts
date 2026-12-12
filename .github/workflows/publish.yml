@@ -176,6 +176,10 @@ jobs:
       # it), unless the owner sets the repo variable PUBLISH_LANGS (then those languages on every platform)
       # or a manual run names them
       LANGS: ${{ github.event_name != 'schedule' && inputs.langs || vars.PUBLISH_LANGS || '' }}
+      # where to post: the repo variable PUBLISH_PLATFORMS (space-separated: youtube instagram threads).
+      # YouTube only by default since 12/12, when the Meta account (Instagram + Threads) was locked;
+      # set PUBLISH_PLATFORMS to "youtube instagram threads" once it is back.
+      PLATFORMS: ${{ vars.PUBLISH_PLATFORMS || 'youtube' }}
     steps:
       - uses: actions/checkout@v4
       - name: Load the playbook (posting languages)
@@ -209,9 +213,9 @@ jobs:
             gh release download "$tag" --dir "$dir" --pattern 'video_*.mp4' --pattern 'episode.json'
             base="https://github.com/${{ github.repository }}/releases/download/$tag"
             # shellcheck disable=SC2086
-            if python -m shorts publish "$dir" --video-base-url "$base" --langs $LANGS; then
+            if python -m shorts publish "$dir" --video-base-url "$base" --langs $LANGS --only $PLATFORMS; then
               # the review stays open until every video in the episode is out
-              if python -c "import json,sys;e=json.load(open(sys.argv[1]));sys.exit(0 if all(e.get('posts',{}).get(l) for l in e['videos'] if l != 'pt') else 1)" "$dir/episode.json"; then
+              if python -c "import json,sys;e=json.load(open(sys.argv[1]));sys.exit(1 if e.get('pending') else 0)" "$dir/episode.json"; then
                 gh release edit "$tag" --prerelease=false --latest
                 links=$(python -c "import json,sys;e=json.load(open(sys.argv[1]));print('\n'.join(f'- {l} {p}: {v[\"url\"]}' for l,ps in e['posts'].items() for p,v in ps.items()))" "$dir/episode.json")
                 python -m shorts review-close "$number" --published --message "$(printf '已上片 Published:\n%s' "$links")"

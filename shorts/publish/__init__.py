@@ -96,6 +96,7 @@ def publish_episode(folder: Path, video_base_url: str, only: list[str] | None = 
             for lang, done in h.get("posts", {}).items():
                 posts.setdefault(lang, {}).update({k: v for k, v in done.items() if k not in posts.get(lang, {})})
     failed = []
+    pending = []  # (platform, lang) pairs this run was meant to post and that are still missing
 
     for lang, video in ep["videos"].items():
         if langs and lang not in langs:
@@ -114,6 +115,7 @@ def publish_episode(folder: Path, video_base_url: str, only: list[str] | None = 
             except (ApiError, SystemExit, KeyError) as exc:
                 log(f"{name} ({lang}): FAILED - {exc}")
                 failed.append(f"{name}/{lang}")
+                pending.append(f"{name}/{lang}")
                 return
             try:  # the tip/citation comment is nice to have; a failure here does not fail the post
                 COMMENT[name](done[name]["id"], first_comment(ep, lang))
@@ -127,6 +129,7 @@ def publish_episode(folder: Path, video_base_url: str, only: list[str] | None = 
             url, cap["long"][:2150], video["cover_offset_ms"]))))
         attempt("threads", lambda: dict(zip(("id", "url"), meta.th_publish_video(url, cap["threads"]))))
 
+    ep["pending"] = pending  # the workflow closes the review once nothing it aimed for is missing
     ep["video_base_url"] = video_base_url
     (folder / "episode.json").write_text(json.dumps(ep, ensure_ascii=False, indent=2), encoding="utf-8")
     if any(posts.values()):
