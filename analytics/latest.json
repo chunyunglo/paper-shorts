@@ -1,13 +1,16 @@
 {
- "collected_at": "2026-12-11T17:00:47+00:00",
+ "collected_at": "2026-12-12T15:59:34+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 5,
-   "viewCount": 3982,
-   "videoCount": 82
+   "viewCount": 4029,
+   "videoCount": 83
   }
  },
- "notes": [],
+ "notes": [
+  "instagram: no insights returned (token may lack the insights permission)",
+  "threads: no insights returned (token may lack the insights permission)"
+ ],
  "posts": [
   {
    "kind": "short",
@@ -45,15 +48,7 @@
    "url": "https://www.instagram.com/reel/De5nfn9gNEp/",
    "paper": "Petition style changes with AI writing support but outcomes do not improve",
    "created": "2026-10-25T02:09:47+00:00",
-   "metrics": {
-    "views": 55,
-    "reach": 51,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -66,14 +61,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/De5nkzJj4hg",
    "paper": "Petition style changes with AI writing support but outcomes do not improve",
    "created": "2026-10-25T02:09:47+00:00",
-   "metrics": {
-    "views": 15,
-    "likes": 1,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -111,15 +99,7 @@
    "url": "https://www.instagram.com/reel/De5nsaflVMn/",
    "paper": "Petition style changes with AI writing support but outcomes do not improve",
    "created": "2026-10-25T02:09:47+00:00",
-   "metrics": {
-    "views": 53,
-    "reach": 43,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -132,14 +112,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/De5nxS2DZN6",
    "paper": "Petition style changes with AI writing support but outcomes do not improve",
    "created": "2026-10-25T02:09:47+00:00",
-   "metrics": {
-    "views": 5,
-    "likes": 1,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -228,15 +201,7 @@
    "url": "https://www.instagram.com/reel/De9MUFRjLIZ/",
    "paper": "Laundering and evasion in response to antislavery policies in Brazil’s cattle sector",
    "created": "2026-10-26T08:29:20+00:00",
-   "metrics": {
-    "views": 103,
-    "reach": 99,
-    "likes": 2,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -249,14 +214,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/De9MZPIiYoz",
    "paper": "Laundering and evasion in response to antislavery policies in Brazil’s cattle sector",
    "created": "2026-10-26T08:29:20+00:00",
-   "metrics": {
-    "views": 19,
-    "likes": 1,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -294,15 +252,7 @@
    "url": "https://www.instagram.com/reel/De9MjXMCbng/",
    "paper": "Laundering and evasion in response to antislavery policies in Brazil’s cattle sector",
    "created": "2026-10-26T08:29:20+00:00",
-   "metrics": {
-    "views": 29,
-    "reach": 27,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -315,14 +265,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/De9Mny4jig5",
    "paper": "Laundering and evasion in response to antislavery policies in Brazil’s cattle sector",
    "created": "2026-10-26T08:29:20+00:00",
-   "metrics": {
-    "views": 10,
-    "likes": 1,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -411,15 +354,7 @@
    "url": "https://www.instagram.com/reel/De_tNpJjKGU/",
    "paper": "Decredentialed jobs and upward mobility among non-college workers in the USA",
    "created": "2026-10-27T08:26:36+00:00",
-   "metrics": {
-    "views": 88,
-    "reach": 81,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -432,14 +367,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/De_tTNLFJVR",
    "paper": "Decredentialed jobs and upward mobility among non-college workers in the USA",
    "created": "2026-10-27T08:26:36+00:00",
-   "metrics": {
-    "views": 22,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -477,15 +405,7 @@
    "url": "https://www.instagram.com/reel/De_tacHiG1W/",
    "paper": "Decredentialed jobs and upward mobility among non-college workers in the USA",
    "created": "2026-10-27T08:26:36+00:00",
-   "metrics": {
-    "views": 30,
-    "reach": 22,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -498,14 +418,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/De_tfMCk77X",
    "paper": "Decredentialed jobs and upward mobility among non-college workers in the USA",
    "created": "2026-10-27T08:26:36+00:00",
-   "metrics": {
-    "views": 1,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -594,15 +507,7 @@
    "url": "https://www.instagram.com/reel/DfCSh6jjrjG/",
    "paper": "The Effects of Generative AI on Collaboration and Social Networks Among Knowledge Workers",
    "created": "2026-10-28T06:13:33+00:00",
-   "metrics": {
-    "views": 21,
-    "reach": 23,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -615,14 +520,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfCSn8jD3NY",
    "paper": "The Effects of Generative AI on Collaboration and Social Networks Among Knowledge Workers",
    "created": "2026-10-28T06:13:33+00:00",
-   "metrics": {
-    "views": 36,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -660,15 +558,7 @@
    "url": "https://www.instagram.com/reel/DfCStp0EasQ/",
    "paper": "The Effects of Generative AI on Collaboration and Social Networks Among Knowledge Workers",
    "created": "2026-10-28T06:13:33+00:00",
-   "metrics": {
-    "views": 5,
-    "reach": 5,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -681,14 +571,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfCSzwVFI8c",
    "paper": "The Effects of Generative AI on Collaboration and Social Networks Among Knowledge Workers",
    "created": "2026-10-28T06:13:33+00:00",
-   "metrics": {
-    "views": 12,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -726,15 +609,7 @@
    "url": "https://www.instagram.com/reel/DfE24wVFD3J/",
    "paper": "Jawboning the Fed: Do Markets Listen When Administrations Talk?",
    "created": "2026-10-29T06:14:48+00:00",
-   "metrics": {
-    "views": 28,
-    "reach": 26,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -747,14 +622,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfE3AwDj6lb",
    "paper": "Jawboning the Fed: Do Markets Listen When Administrations Talk?",
    "created": "2026-10-29T06:14:48+00:00",
-   "metrics": {
-    "views": 21,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -792,15 +660,7 @@
    "url": "https://www.instagram.com/reel/DfE3H1dDZhs/",
    "paper": "Jawboning the Fed: Do Markets Listen When Administrations Talk?",
    "created": "2026-10-29T06:14:48+00:00",
-   "metrics": {
-    "views": 8,
-    "reach": 8,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -813,14 +673,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfE3OQtio9x",
    "paper": "Jawboning the Fed: Do Markets Listen When Administrations Talk?",
    "created": "2026-10-29T06:14:48+00:00",
-   "metrics": {
-    "views": 7,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -858,15 +711,7 @@
    "url": "https://www.instagram.com/reel/DfHbmtGDgCS/",
    "paper": "Crowds Believe in You: Online Prediction Markets Overestimate How Often People Achieve Their Own Goals",
    "created": "2026-10-30T06:16:11+00:00",
-   "metrics": {
-    "views": 5,
-    "reach": 7,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -879,14 +724,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfHbuBGEfnt",
    "paper": "Crowds Believe in You: Online Prediction Markets Overestimate How Often People Achieve Their Own Goals",
    "created": "2026-10-30T06:16:11+00:00",
-   "metrics": {
-    "views": 16,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -924,15 +762,7 @@
    "url": "https://www.instagram.com/reel/DfHb30UEx6g/",
    "paper": "Crowds Believe in You: Online Prediction Markets Overestimate How Often People Achieve Their Own Goals",
    "created": "2026-10-30T06:16:11+00:00",
-   "metrics": {
-    "views": 8,
-    "reach": 7,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -945,14 +775,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfHb_iMDUzF",
    "paper": "Crowds Believe in You: Online Prediction Markets Overestimate How Often People Achieve Their Own Goals",
    "created": "2026-10-30T06:16:11+00:00",
-   "metrics": {
-    "views": 3,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -990,15 +813,7 @@
    "url": "https://www.instagram.com/reel/DfKAYT6jTDG/",
    "paper": "Beauty Is Human: When People Love AI-Generated Art, They Think a Human Made It",
    "created": "2026-10-31T06:12:44+00:00",
-   "metrics": {
-    "views": 1379,
-    "reach": 1202,
-    "likes": 22,
-    "comments": 1,
-    "saved": 4,
-    "shares": 0,
-    "total_interactions": 27
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1011,14 +826,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfKAelwD2Kh",
    "paper": "Beauty Is Human: When People Love AI-Generated Art, They Think a Human Made It",
    "created": "2026-10-31T06:12:44+00:00",
-   "metrics": {
-    "views": 3,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1056,15 +864,7 @@
    "url": "https://www.instagram.com/reel/DfKAla1jFvW/",
    "paper": "Beauty Is Human: When People Love AI-Generated Art, They Think a Human Made It",
    "created": "2026-10-31T06:12:44+00:00",
-   "metrics": {
-    "views": 27,
-    "reach": 24,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1077,14 +877,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfKArppge5h",
    "paper": "Beauty Is Human: When People Love AI-Generated Art, They Think a Human Made It",
    "created": "2026-10-31T06:12:44+00:00",
-   "metrics": {
-    "views": 8,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1122,15 +915,7 @@
    "url": "https://www.instagram.com/reel/DfMlKMnlfkY/",
    "paper": "Improving Group Deliberation through AI-Guided Self-Reflection",
    "created": "2026-11-01T06:11:50+00:00",
-   "metrics": {
-    "views": 97,
-    "reach": 96,
-    "likes": 1,
-    "comments": 1,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1143,14 +928,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfMlRs4jdCh",
    "paper": "Improving Group Deliberation through AI-Guided Self-Reflection",
    "created": "2026-11-01T06:11:50+00:00",
-   "metrics": {
-    "views": 2,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1188,15 +966,7 @@
    "url": "https://www.instagram.com/reel/DfMlXX_HQK6/",
    "paper": "Improving Group Deliberation through AI-Guided Self-Reflection",
    "created": "2026-11-01T06:11:50+00:00",
-   "metrics": {
-    "views": 107,
-    "reach": 99,
-    "likes": 1,
-    "comments": 1,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1209,14 +979,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfMlet6AeSJ",
    "paper": "Improving Group Deliberation through AI-Guided Self-Reflection",
    "created": "2026-11-01T06:11:50+00:00",
-   "metrics": {
-    "views": 2,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1254,15 +1017,7 @@
    "url": "https://www.instagram.com/reel/DfPKM3iCiE8/",
    "paper": "Counterfactual assessment of social media interventions by separating exposure from engagement",
    "created": "2026-11-02T08:27:35+00:00",
-   "metrics": {
-    "views": 75,
-    "reach": 70,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1275,14 +1030,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfPKUC_AvcU",
    "paper": "Counterfactual assessment of social media interventions by separating exposure from engagement",
    "created": "2026-11-02T08:27:35+00:00",
-   "metrics": {
-    "views": 10,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1320,15 +1068,7 @@
    "url": "https://www.instagram.com/reel/DfPKcKSDqUK/",
    "paper": "Counterfactual assessment of social media interventions by separating exposure from engagement",
    "created": "2026-11-02T08:27:35+00:00",
-   "metrics": {
-    "views": 100,
-    "reach": 97,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1341,14 +1081,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfPKgt9mYnM",
    "paper": "Counterfactual assessment of social media interventions by separating exposure from engagement",
    "created": "2026-11-02T08:27:35+00:00",
-   "metrics": {
-    "views": 0,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1386,15 +1119,7 @@
    "url": "https://www.instagram.com/reel/DfQLtP_guS3/",
    "paper": "A prospective randomized study of patient-centered AI for clinical visit preparation",
    "created": "2026-11-02T17:25:26+00:00",
-   "metrics": {
-    "views": 112,
-    "reach": 104,
-    "likes": 2,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1407,14 +1132,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfQLxpakmyh",
    "paper": "A prospective randomized study of patient-centered AI for clinical visit preparation",
    "created": "2026-11-02T17:25:26+00:00",
-   "metrics": {
-    "views": 3,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1452,15 +1170,7 @@
    "url": "https://www.instagram.com/reel/DfQL6n7lITb/",
    "paper": "A prospective randomized study of patient-centered AI for clinical visit preparation",
    "created": "2026-11-02T17:25:26+00:00",
-   "metrics": {
-    "views": 14,
-    "reach": 14,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1473,14 +1183,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfQMBG6jOZs",
    "paper": "A prospective randomized study of patient-centered AI for clinical visit preparation",
    "created": "2026-11-02T17:25:26+00:00",
-   "metrics": {
-    "views": 6,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1518,15 +1221,7 @@
    "url": "https://www.instagram.com/reel/DfVGZnpgXw1/",
    "paper": "Discussing politics with a chatbot: How political beliefs shape prompt formulation for generative AI",
    "created": "2026-11-04T14:10:56+00:00",
-   "metrics": {
-    "views": 16,
-    "reach": 15,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1539,14 +1234,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfVGeY7hGHv",
    "paper": "Discussing politics with a chatbot: How political beliefs shape prompt formulation for generative AI",
    "created": "2026-11-04T14:10:56+00:00",
-   "metrics": {
-    "views": 14,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1584,15 +1272,7 @@
    "url": "https://www.instagram.com/reel/DfVGlI_kTy0/",
    "paper": "Discussing politics with a chatbot: How political beliefs shape prompt formulation for generative AI",
    "created": "2026-11-04T14:10:56+00:00",
-   "metrics": {
-    "views": 20,
-    "reach": 19,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1605,14 +1285,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfVGp_SPXwC",
    "paper": "Discussing politics with a chatbot: How political beliefs shape prompt formulation for generative AI",
    "created": "2026-11-04T14:10:56+00:00",
-   "metrics": {
-    "views": 2,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1650,15 +1323,7 @@
    "url": "https://www.instagram.com/reel/DfWuQxgGbw7/",
    "paper": "You Know What You Will Like: People Predict Their Own Ratings Better Than Recommender Systems",
    "created": "2026-11-05T09:33:56+00:00",
-   "metrics": {
-    "views": 116,
-    "reach": 105,
-    "likes": 1,
-    "comments": 1,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1671,14 +1336,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfWuVtuBYJe",
    "paper": "You Know What You Will Like: People Predict Their Own Ratings Better Than Recommender Systems",
    "created": "2026-11-05T09:33:56+00:00",
-   "metrics": {
-    "views": 15,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1716,15 +1374,7 @@
    "url": "https://www.instagram.com/reel/DfWugEXH7oi/",
    "paper": "You Know What You Will Like: People Predict Their Own Ratings Better Than Recommender Systems",
    "created": "2026-11-05T09:33:56+00:00",
-   "metrics": {
-    "views": 112,
-    "reach": 96,
-    "likes": 1,
-    "comments": 1,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1737,14 +1387,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfWunHgNRah",
    "paper": "You Know What You Will Like: People Predict Their Own Ratings Better Than Recommender Systems",
    "created": "2026-11-05T09:33:56+00:00",
-   "metrics": {
-    "views": 14,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1782,15 +1425,7 @@
    "url": "https://www.instagram.com/reel/DfZdNtOAvU0/",
    "paper": "Heterogeneous impacts of temperature extremes on climate attitudes and Green voting",
    "created": "2026-11-06T06:18:40+00:00",
-   "metrics": {
-    "views": 55,
-    "reach": 55,
-    "likes": 2,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1803,14 +1438,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfZdTDgqW8s",
    "paper": "Heterogeneous impacts of temperature extremes on climate attitudes and Green voting",
    "created": "2026-11-06T06:18:40+00:00",
-   "metrics": {
-    "views": 6,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1848,15 +1476,7 @@
    "url": "https://www.instagram.com/reel/DfZdavEnJQD/",
    "paper": "Heterogeneous impacts of temperature extremes on climate attitudes and Green voting",
    "created": "2026-11-06T06:18:40+00:00",
-   "metrics": {
-    "views": 93,
-    "reach": 78,
-    "likes": 2,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1869,14 +1489,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfZdfkMhlFs",
    "paper": "Heterogeneous impacts of temperature extremes on climate attitudes and Green voting",
    "created": "2026-11-06T06:18:40+00:00",
-   "metrics": {
-    "views": 0,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1914,15 +1527,7 @@
    "url": "https://www.instagram.com/reel/DfcB9MEjykm/",
    "paper": "Priced In or Bet On? Cram-School Lessons, Jeonse Leases, and Expected Appreciation in Seoul",
    "created": "2026-11-07T06:12:21+00:00",
-   "metrics": {
-    "views": 69,
-    "reach": 68,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1935,14 +1540,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfcCEwsTmgD",
    "paper": "Priced In or Bet On? Cram-School Lessons, Jeonse Leases, and Expected Appreciation in Seoul",
    "created": "2026-11-07T06:12:21+00:00",
-   "metrics": {
-    "views": 23,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -1980,15 +1578,7 @@
    "url": "https://www.instagram.com/reel/DfcCR1-HNIH/",
    "paper": "Priced In or Bet On? Cram-School Lessons, Jeonse Leases, and Expected Appreciation in Seoul",
    "created": "2026-11-07T06:12:21+00:00",
-   "metrics": {
-    "views": 45,
-    "reach": 42,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2001,14 +1591,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfcCYxrPOWR",
    "paper": "Priced In or Bet On? Cram-School Lessons, Jeonse Leases, and Expected Appreciation in Seoul",
    "created": "2026-11-07T06:12:21+00:00",
-   "metrics": {
-    "views": 5,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2041,14 +1624,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfemxxYhRvD",
    "paper": "Estimating Rail Commuter Preferences under Endogenous Crowding: A Population Game Approach to Train Choice in Tokyo",
    "created": "2026-11-08T06:21:18+00:00",
-   "metrics": {
-    "views": 22,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2061,15 +1637,7 @@
    "url": "https://www.instagram.com/reel/DfenSBFj5HY/",
    "paper": "Estimating Rail Commuter Preferences under Endogenous Crowding: A Population Game Approach to Train Choice in Tokyo",
    "created": "2026-11-08T06:21:18+00:00",
-   "metrics": {
-    "views": 1795,
-    "reach": 1639,
-    "likes": 21,
-    "comments": 1,
-    "saved": 3,
-    "shares": 2,
-    "total_interactions": 27
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2107,15 +1675,7 @@
    "url": "https://www.instagram.com/reel/Dfem7NjiBb_/",
    "paper": "Estimating Rail Commuter Preferences under Endogenous Crowding: A Population Game Approach to Train Choice in Tokyo",
    "created": "2026-11-08T06:21:18+00:00",
-   "metrics": {
-    "views": 154,
-    "reach": 143,
-    "likes": 2,
-    "comments": 1,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 4
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2128,14 +1688,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfenCoJh2ux",
    "paper": "Estimating Rail Commuter Preferences under Endogenous Crowding: A Population Game Approach to Train Choice in Tokyo",
    "created": "2026-11-08T06:21:18+00:00",
-   "metrics": {
-    "views": 1,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2173,15 +1726,7 @@
    "url": "https://www.instagram.com/reel/DfhL6h7jboz/",
    "paper": "Sanctions, Evasion, and Deterrence: Evidence from Speeding Enforcement",
    "created": "2026-11-09T06:17:28+00:00",
-   "metrics": {
-    "views": 118,
-    "reach": 111,
-    "likes": 0,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2194,14 +1739,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfhL_cPsilM",
    "paper": "Sanctions, Evasion, and Deterrence: Evidence from Speeding Enforcement",
    "created": "2026-11-09T06:17:28+00:00",
-   "metrics": {
-    "views": 21,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2239,15 +1777,7 @@
    "url": "https://www.instagram.com/reel/DfhMGzQAgGK/",
    "paper": "Sanctions, Evasion, and Deterrence: Evidence from Speeding Enforcement",
    "created": "2026-11-09T06:17:28+00:00",
-   "metrics": {
-    "views": 109,
-    "reach": 101,
-    "likes": 0,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2260,14 +1790,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfhMNxDBkxK",
    "paper": "Sanctions, Evasion, and Deterrence: Evidence from Speeding Enforcement",
    "created": "2026-11-09T06:17:28+00:00",
-   "metrics": {
-    "views": 11,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2305,15 +1828,7 @@
    "url": "https://www.instagram.com/reel/DfiRvuio9d4/",
    "paper": "Just the Facts: How Dialogues with AI Reduce Conspiracy Beliefs",
    "created": "2026-11-09T17:06:05+00:00",
-   "metrics": {
-    "views": 16,
-    "reach": 15,
-    "likes": 0,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2326,14 +1841,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfiR0fpsGrD",
    "paper": "Just the Facts: How Dialogues with AI Reduce Conspiracy Beliefs",
    "created": "2026-11-09T17:06:05+00:00",
-   "metrics": {
-    "views": 31,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2371,15 +1879,7 @@
    "url": "https://www.instagram.com/reel/DfiR7grmTOB/",
    "paper": "Just the Facts: How Dialogues with AI Reduce Conspiracy Beliefs",
    "created": "2026-11-09T17:06:05+00:00",
-   "metrics": {
-    "views": 13,
-    "reach": 11,
-    "likes": 0,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2392,14 +1892,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfiSCu5gAQu",
    "paper": "Just the Facts: How Dialogues with AI Reduce Conspiracy Beliefs",
    "created": "2026-11-09T17:06:05+00:00",
-   "metrics": {
-    "views": 4,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2437,15 +1930,7 @@
    "url": "https://www.instagram.com/reel/DfmV2F2AXVP/",
    "paper": "Retweeting patterns reveal partisan asymmetries in information sharing and signal state-level electoral outcomes in the 2020 US presidential election",
    "created": "2026-11-11T06:18:23+00:00",
-   "metrics": {
-    "views": 152,
-    "reach": 135,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 1,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2458,14 +1943,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfmV9mZuCN8",
    "paper": "Retweeting patterns reveal partisan asymmetries in information sharing and signal state-level electoral outcomes in the 2020 US presidential election",
    "created": "2026-11-11T06:18:23+00:00",
-   "metrics": {
-    "views": 10,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2503,15 +1981,7 @@
    "url": "https://www.instagram.com/reel/DfmWFIrDGCN/",
    "paper": "Retweeting patterns reveal partisan asymmetries in information sharing and signal state-level electoral outcomes in the 2020 US presidential election",
    "created": "2026-11-11T06:18:23+00:00",
-   "metrics": {
-    "views": 76,
-    "reach": 66,
-    "likes": 0,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2524,14 +1994,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfmWJQdy-Aa",
    "paper": "Retweeting patterns reveal partisan asymmetries in information sharing and signal state-level electoral outcomes in the 2020 US presidential election",
    "created": "2026-11-11T06:18:23+00:00",
-   "metrics": {
-    "views": 8,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2569,15 +2032,7 @@
    "url": "https://www.instagram.com/reel/Dfrey1VjcQI/",
    "paper": "Taste or Strategy? Nationalistic Bias and Competitor Penalties in Figure Skating Judging",
    "created": "2026-11-13T06:10:31+00:00",
-   "metrics": {
-    "views": 145,
-    "reach": 134,
-    "likes": 0,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2590,14 +2045,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dfre5KelY1j",
    "paper": "Taste or Strategy? Nationalistic Bias and Competitor Penalties in Figure Skating Judging",
    "created": "2026-11-13T06:10:31+00:00",
-   "metrics": {
-    "views": 34,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2635,15 +2083,7 @@
    "url": "https://www.instagram.com/reel/Dfre-j4HLuo/",
    "paper": "Taste or Strategy? Nationalistic Bias and Competitor Penalties in Figure Skating Judging",
    "created": "2026-11-13T06:10:31+00:00",
-   "metrics": {
-    "views": 137,
-    "reach": 123,
-    "likes": 0,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2656,14 +2096,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfrfF-kT5sI",
    "paper": "Taste or Strategy? Nationalistic Bias and Competitor Penalties in Figure Skating Judging",
    "created": "2026-11-13T06:10:31+00:00",
-   "metrics": {
-    "views": 10,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2701,15 +2134,7 @@
    "url": "https://www.instagram.com/reel/DfuDf_BEauE/",
    "paper": "Where Language-Model Vocabulary Rose on Stack Exchange",
    "created": "2026-11-14T06:10:08+00:00",
-   "metrics": {
-    "views": 559,
-    "reach": 516,
-    "likes": 4,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 5
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2722,14 +2147,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfuDl4nRflX",
    "paper": "Where Language-Model Vocabulary Rose on Stack Exchange",
    "created": "2026-11-14T06:10:08+00:00",
-   "metrics": {
-    "views": 39,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2767,15 +2185,7 @@
    "url": "https://www.instagram.com/reel/DfuDvdyFK6a/",
    "paper": "Where Language-Model Vocabulary Rose on Stack Exchange",
    "created": "2026-11-14T06:10:08+00:00",
-   "metrics": {
-    "views": 117,
-    "reach": 96,
-    "likes": 0,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2788,14 +2198,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfuD2B0IOzG",
    "paper": "Where Language-Model Vocabulary Rose on Stack Exchange",
    "created": "2026-11-14T06:10:08+00:00",
-   "metrics": {
-    "views": 8,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2833,15 +2236,7 @@
    "url": "https://www.instagram.com/reel/DfwoWjuDa_k/",
    "paper": "The Rebundling of Freelance Work in the AI Age",
    "created": "2026-11-15T06:13:01+00:00",
-   "metrics": {
-    "views": 112,
-    "reach": 104,
-    "likes": 0,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2854,14 +2249,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dfwofk0Nc3D",
    "paper": "The Rebundling of Freelance Work in the AI Age",
    "created": "2026-11-15T06:13:01+00:00",
-   "metrics": {
-    "views": 23,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2899,15 +2287,7 @@
    "url": "https://www.instagram.com/reel/DfwomgAAqZd/",
    "paper": "The Rebundling of Freelance Work in the AI Age",
    "created": "2026-11-15T06:13:01+00:00",
-   "metrics": {
-    "views": 63,
-    "reach": 63,
-    "likes": 0,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2920,14 +2300,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfwotprIGCB",
    "paper": "The Rebundling of Freelance Work in the AI Age",
    "created": "2026-11-15T06:13:01+00:00",
-   "metrics": {
-    "views": 8,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2965,15 +2338,7 @@
    "url": "https://www.instagram.com/reel/DfzNIogAnzk/",
    "paper": "Trust as a hidden driver of epidemic-relevant behavior: Institution- and behavior-specific associations across 20 national survey waves",
    "created": "2026-11-16T06:09:39+00:00",
-   "metrics": {
-    "views": 138,
-    "reach": 130,
-    "likes": 2,
-    "comments": 1,
-    "saved": 1,
-    "shares": 2,
-    "total_interactions": 6
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -2986,14 +2351,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfzNPzDhxym",
    "paper": "Trust as a hidden driver of epidemic-relevant behavior: Institution- and behavior-specific associations across 20 national survey waves",
    "created": "2026-11-16T06:09:39+00:00",
-   "metrics": {
-    "views": 16,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3031,15 +2389,7 @@
    "url": "https://www.instagram.com/reel/DfzNY-vjwOQ/",
    "paper": "Trust as a hidden driver of epidemic-relevant behavior: Institution- and behavior-specific associations across 20 national survey waves",
    "created": "2026-11-16T06:09:39+00:00",
-   "metrics": {
-    "views": 76,
-    "reach": 70,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3052,14 +2402,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfzNdtiPvmz",
    "paper": "Trust as a hidden driver of epidemic-relevant behavior: Institution- and behavior-specific associations across 20 national survey waves",
    "created": "2026-11-16T06:09:39+00:00",
-   "metrics": {
-    "views": 2,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3097,15 +2440,7 @@
    "url": "https://www.instagram.com/reel/Df1x83aDuEr/",
    "paper": "People prefer AI to human advice in multi-turn conversations but neither changes incentivised behaviour",
    "created": "2026-11-17T07:06:21+00:00",
-   "metrics": {
-    "views": 119,
-    "reach": 103,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3118,14 +2453,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df1yBtohcpP",
    "paper": "People prefer AI to human advice in multi-turn conversations but neither changes incentivised behaviour",
    "created": "2026-11-17T07:06:21+00:00",
-   "metrics": {
-    "views": 5,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3163,15 +2491,7 @@
    "url": "https://www.instagram.com/reel/Df1yMxWDx23/",
    "paper": "People prefer AI to human advice in multi-turn conversations but neither changes incentivised behaviour",
    "created": "2026-11-17T07:06:21+00:00",
-   "metrics": {
-    "views": 121,
-    "reach": 105,
-    "likes": 2,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3184,14 +2504,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df1yURHT8oZ",
    "paper": "People prefer AI to human advice in multi-turn conversations but neither changes incentivised behaviour",
    "created": "2026-11-17T07:06:21+00:00",
-   "metrics": {
-    "views": 11,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3229,15 +2542,7 @@
    "url": "https://www.instagram.com/reel/Df4WwNOlXEj/",
    "paper": "Food co-purchasing networks encode geographic disparities in cardiometabolic health",
    "created": "2026-11-18T07:20:27+00:00",
-   "metrics": {
-    "views": 112,
-    "reach": 104,
-    "likes": 2,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3250,14 +2555,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df4W1NdsiWH",
    "paper": "Food co-purchasing networks encode geographic disparities in cardiometabolic health",
    "created": "2026-11-18T07:20:27+00:00",
-   "metrics": {
-    "views": 6,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3295,15 +2593,7 @@
    "url": "https://www.instagram.com/reel/Df4W8ZJiWFD/",
    "paper": "Food co-purchasing networks encode geographic disparities in cardiometabolic health",
    "created": "2026-11-18T07:20:27+00:00",
-   "metrics": {
-    "views": 93,
-    "reach": 84,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3316,14 +2606,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df4XBePh33F",
    "paper": "Food co-purchasing networks encode geographic disparities in cardiometabolic health",
    "created": "2026-11-18T07:20:27+00:00",
-   "metrics": {
-    "views": 1,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3361,15 +2644,7 @@
    "url": "https://www.instagram.com/reel/Df67k0oGd3O/",
    "paper": "Hi Gemini, Who Should I Vote For? The Benefits (and Problems) of Using LLMs As Voting Advice Applications",
    "created": "2026-11-19T06:15:44+00:00",
-   "metrics": {
-    "views": 103,
-    "reach": 96,
-    "likes": 2,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3382,14 +2657,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df67o6mBHRx",
    "paper": "Hi Gemini, Who Should I Vote For? The Benefits (and Problems) of Using LLMs As Voting Advice Applications",
    "created": "2026-11-19T06:15:44+00:00",
-   "metrics": {
-    "views": 1,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3427,15 +2695,7 @@
    "url": "https://www.instagram.com/reel/Df67vt9kzIP/",
    "paper": "Hi Gemini, Who Should I Vote For? The Benefits (and Problems) of Using LLMs As Voting Advice Applications",
    "created": "2026-11-19T06:15:44+00:00",
-   "metrics": {
-    "views": 86,
-    "reach": 78,
-    "likes": 2,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3448,14 +2708,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df670mnqInU",
    "paper": "Hi Gemini, Who Should I Vote For? The Benefits (and Problems) of Using LLMs As Voting Advice Applications",
    "created": "2026-11-19T06:15:44+00:00",
-   "metrics": {
-    "views": 9,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3493,15 +2746,7 @@
    "url": "https://www.instagram.com/reel/Df9gSbUjam1/",
    "paper": "Asymmetric rhetorical strategies drive partisanship in television news",
    "created": "2026-11-20T06:22:22+00:00",
-   "metrics": {
-    "views": 135,
-    "reach": 129,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3514,14 +2759,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df9gWCwsxvy",
    "paper": "Asymmetric rhetorical strategies drive partisanship in television news",
    "created": "2026-11-20T06:22:22+00:00",
-   "metrics": {
-    "views": 7,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3559,15 +2797,7 @@
    "url": "https://www.instagram.com/reel/Df9gc-LjBB4/",
    "paper": "Asymmetric rhetorical strategies drive partisanship in television news",
    "created": "2026-11-20T06:22:22+00:00",
-   "metrics": {
-    "views": 73,
-    "reach": 62,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3580,14 +2810,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df9gh2QuamJ",
    "paper": "Asymmetric rhetorical strategies drive partisanship in television news",
    "created": "2026-11-20T06:22:22+00:00",
-   "metrics": {
-    "views": 1,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3625,15 +2848,7 @@
    "url": "https://www.instagram.com/reel/DgAFDIOjjwX/",
    "paper": "A Unified Choice Model of News Selection: Experimental Evidence on Stance, Rank, and Engagement Cues",
    "created": "2026-11-21T06:13:25+00:00",
-   "metrics": {
-    "views": 119,
-    "reach": 106,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3646,14 +2861,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgAFIDchhxg",
    "paper": "A Unified Choice Model of News Selection: Experimental Evidence on Stance, Rank, and Engagement Cues",
    "created": "2026-11-21T06:13:25+00:00",
-   "metrics": {
-    "views": 7,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3691,15 +2899,7 @@
    "url": "https://www.instagram.com/reel/DgAFVhTCSB_/",
    "paper": "A Unified Choice Model of News Selection: Experimental Evidence on Stance, Rank, and Engagement Cues",
    "created": "2026-11-21T06:13:25+00:00",
-   "metrics": {
-    "views": 119,
-    "reach": 101,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3712,14 +2912,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgAFahHyvvA",
    "paper": "A Unified Choice Model of News Selection: Experimental Evidence on Stance, Rank, and Engagement Cues",
    "created": "2026-11-21T06:13:25+00:00",
-   "metrics": {
-    "views": 1,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3757,15 +2950,7 @@
    "url": "https://www.instagram.com/reel/DgCqBEqjLNx/",
    "paper": "AI Deactivation Reduces Loneliness and Increases Social Interaction",
    "created": "2026-11-22T06:09:27+00:00",
-   "metrics": {
-    "views": 114,
-    "reach": 104,
-    "likes": 3,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 4
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3778,14 +2963,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgCqGNQOYe5",
    "paper": "AI Deactivation Reduces Loneliness and Increases Social Interaction",
    "created": "2026-11-22T06:09:27+00:00",
-   "metrics": {
-    "views": 20,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3823,15 +3001,7 @@
    "url": "https://www.instagram.com/reel/DgCqM36nBzn/",
    "paper": "AI Deactivation Reduces Loneliness and Increases Social Interaction",
    "created": "2026-11-22T06:09:27+00:00",
-   "metrics": {
-    "views": 88,
-    "reach": 82,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3844,14 +3014,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgCqRu3sHjS",
    "paper": "AI Deactivation Reduces Loneliness and Increases Social Interaction",
    "created": "2026-11-22T06:09:27+00:00",
-   "metrics": {
-    "views": 5,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3889,15 +3052,7 @@
    "url": "https://www.instagram.com/reel/DgFOrqOHFwI/",
    "paper": "The Times They Are A-Changin': Tracking Global Trends through the Lens of Web Search",
    "created": "2026-11-23T06:18:51+00:00",
-   "metrics": {
-    "views": 1149,
-    "reach": 1039,
-    "likes": 11,
-    "comments": 1,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 13
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3910,14 +3065,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgFOw5XT2DR",
    "paper": "The Times They Are A-Changin': Tracking Global Trends through the Lens of Web Search",
    "created": "2026-11-23T06:18:51+00:00",
-   "metrics": {
-    "views": 7,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3955,15 +3103,7 @@
    "url": "https://www.instagram.com/reel/DgFO3vGlNNh/",
    "paper": "The Times They Are A-Changin': Tracking Global Trends through the Lens of Web Search",
    "created": "2026-11-23T06:18:51+00:00",
-   "metrics": {
-    "views": 3,
-    "reach": 4,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -3976,14 +3116,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgFO8gJBJ1K",
    "paper": "The Times They Are A-Changin': Tracking Global Trends through the Lens of Web Search",
    "created": "2026-11-23T06:18:51+00:00",
-   "metrics": {
-    "views": 5,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4021,15 +3154,7 @@
    "url": "https://www.instagram.com/reel/DgHzcHujtU5/",
    "paper": "Physical co-presence of workers is linked with the evolution of interfirm networks",
    "created": "2026-11-24T06:13:13+00:00",
-   "metrics": {
-    "views": 133,
-    "reach": 118,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4042,14 +3167,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgHzhNjTy2v",
    "paper": "Physical co-presence of workers is linked with the evolution of interfirm networks",
    "created": "2026-11-24T06:13:13+00:00",
-   "metrics": {
-    "views": 4,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4087,15 +3205,7 @@
    "url": "https://www.instagram.com/reel/DgHzoEfiiyS/",
    "paper": "Physical co-presence of workers is linked with the evolution of interfirm networks",
    "created": "2026-11-24T06:13:13+00:00",
-   "metrics": {
-    "views": 82,
-    "reach": 73,
-    "likes": 1,
-    "comments": 1,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4108,14 +3218,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgHzs6FqPpX",
    "paper": "Physical co-presence of workers is linked with the evolution of interfirm networks",
    "created": "2026-11-24T06:13:13+00:00",
-   "metrics": {
-    "views": 4,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4153,15 +3256,7 @@
    "url": "https://www.instagram.com/reel/DgKYQiLq54l/",
    "paper": "Political Orientation and Participation in Prediction Markets: Large Stakes Converge, Small Stakes Diverge",
    "created": "2026-11-25T06:07:52+00:00",
-   "metrics": {
-    "views": 36,
-    "reach": 35,
-    "likes": 2,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4174,14 +3269,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgKYVUcs1kT",
    "paper": "Political Orientation and Participation in Prediction Markets: Large Stakes Converge, Small Stakes Diverge",
    "created": "2026-11-25T06:07:52+00:00",
-   "metrics": {
-    "views": 2,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4219,15 +3307,7 @@
    "url": "https://www.instagram.com/reel/DgKYf0mB3kt/",
    "paper": "Political Orientation and Participation in Prediction Markets: Large Stakes Converge, Small Stakes Diverge",
    "created": "2026-11-25T06:07:52+00:00",
-   "metrics": {
-    "views": 57,
-    "reach": 56,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4240,14 +3320,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgKYjn4hKAy",
    "paper": "Political Orientation and Participation in Prediction Markets: Large Stakes Converge, Small Stakes Diverge",
    "created": "2026-11-25T06:07:52+00:00",
-   "metrics": {
-    "views": 4,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4285,15 +3358,7 @@
    "url": "https://www.instagram.com/reel/DgM9E71tSxJ/",
    "paper": "Before They Were Cool: Do Early Fans Abandon Artists Who Suddenly Become Popular? Evidence from Online Music Listening",
    "created": "2026-11-26T06:07:57+00:00",
-   "metrics": {
-    "views": 20,
-    "reach": 19,
-    "likes": 2,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4306,14 +3371,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgM9MfeBfQp",
    "paper": "Before They Were Cool: Do Early Fans Abandon Artists Who Suddenly Become Popular? Evidence from Online Music Listening",
    "created": "2026-11-26T06:07:57+00:00",
-   "metrics": {
-    "views": 3,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4351,15 +3409,7 @@
    "url": "https://www.instagram.com/reel/DgPh0D7hUic/",
    "paper": "Proverbs As A Window On Collective Prescriptions",
    "created": "2026-11-27T06:10:15+00:00",
-   "metrics": {
-    "views": 123,
-    "reach": 117,
-    "likes": 3,
-    "comments": 1,
-    "saved": 0,
-    "shares": 2,
-    "total_interactions": 6
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4372,14 +3422,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgPh7bhOMGX",
    "paper": "Proverbs As A Window On Collective Prescriptions",
    "created": "2026-11-27T06:10:15+00:00",
-   "metrics": {
-    "views": 5,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4417,15 +3460,7 @@
    "url": "https://www.instagram.com/reel/DgSGn60q-Sm/",
    "paper": "The cost of being seen as AI in group bargaining",
    "created": "2026-11-28T06:08:32+00:00",
-   "metrics": {
-    "views": 33,
-    "reach": 32,
-    "likes": 0,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4438,14 +3473,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgSGvDeTqYy",
    "paper": "The cost of being seen as AI in group bargaining",
    "created": "2026-11-28T06:08:32+00:00",
-   "metrics": {
-    "views": 6,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4483,15 +3511,7 @@
    "url": "https://www.instagram.com/reel/DgUrdjaOwnT/",
    "paper": "Grokipedia stretches the US political spectrum",
    "created": "2026-11-29T06:09:23+00:00",
-   "metrics": {
-    "views": 1333,
-    "reach": 1178,
-    "likes": 24,
-    "comments": 1,
-    "saved": 2,
-    "shares": 3,
-    "total_interactions": 32
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4504,14 +3524,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgUrjcOhNdW",
    "paper": "Grokipedia stretches the US political spectrum",
    "created": "2026-11-29T06:09:23+00:00",
-   "metrics": {
-    "views": 2,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4549,15 +3562,7 @@
    "url": "https://www.instagram.com/reel/DgXQOYigskn/",
    "paper": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
    "created": "2026-11-30T06:40:24+00:00",
-   "metrics": {
-    "views": 157,
-    "reach": 144,
-    "likes": 1,
-    "comments": 1,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4570,14 +3575,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgXQVwcK_ar",
    "paper": "Eight weeks of stealth AI persuasion has little effect on political views: A field experiment",
    "created": "2026-11-30T06:40:24+00:00",
-   "metrics": {
-    "views": 6,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4615,15 +3613,7 @@
    "url": "https://www.instagram.com/reel/DgZ0_gjSZw2/",
    "paper": "Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement",
    "created": "2026-12-01T06:13:18+00:00",
-   "metrics": {
-    "views": 42,
-    "reach": 40,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4636,14 +3626,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgZ1G9Tq2MR",
    "paper": "Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement",
    "created": "2026-12-01T06:13:18+00:00",
-   "metrics": {
-    "views": 7,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4681,15 +3664,7 @@
    "url": "https://www.instagram.com/reel/DgcZ6eRMYsY/",
    "paper": "Language use on Twitter reveals a threshold in urban walkability above which sentiment rises",
    "created": "2026-12-02T06:30:40+00:00",
-   "metrics": {
-    "views": 17,
-    "reach": 17,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4702,14 +3677,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgcaBGwB5Zt",
    "paper": "Language use on Twitter reveals a threshold in urban walkability above which sentiment rises",
    "created": "2026-12-02T06:30:40+00:00",
-   "metrics": {
-    "views": 5,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4747,15 +3715,7 @@
    "url": "https://www.instagram.com/reel/Dge-oZ5Cy96/",
    "paper": "When the Count Becomes the Goal: How Reading Challenges Shift Readers Toward Shorter Books",
    "created": "2026-12-03T06:11:06+00:00",
-   "metrics": {
-    "views": 123,
-    "reach": 110,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4768,14 +3728,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dge-v1Zqekm",
    "paper": "When the Count Becomes the Goal: How Reading Challenges Shift Readers Toward Shorter Books",
    "created": "2026-12-03T06:11:06+00:00",
-   "metrics": {
-    "views": 9,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4813,15 +3766,7 @@
    "url": "https://www.instagram.com/reel/DghjYsxPKH1/",
    "paper": "Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement",
    "created": "2026-12-04T06:10:06+00:00",
-   "metrics": {
-    "views": 209,
-    "reach": 183,
-    "likes": 5,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 6
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4834,14 +3779,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DghjgFAJxme",
    "paper": "Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement",
    "created": "2026-12-04T06:10:06+00:00",
-   "metrics": {
-    "views": 12,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4854,15 +3792,7 @@
    "url": "https://www.instagram.com/reel/Dghjo7zh_zD/",
    "paper": "Does Celebrity Political Endorsement Drive Political Participation? A Quasi-Experimental Study of Taylor Swift's 2024 Endorsement",
    "created": "2026-12-04T06:10:06+00:00",
-   "metrics": {
-    "views": 153,
-    "reach": 139,
-    "likes": 0,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4900,15 +3830,7 @@
    "url": "https://www.instagram.com/reel/DgkIJqrN55P/",
    "paper": "Reducing belief in conspiracy theories as they unfold using large language models",
    "created": "2026-12-05T06:15:00+00:00",
-   "metrics": {
-    "views": 112,
-    "reach": 102,
-    "likes": 3,
-    "comments": 1,
-    "saved": 1,
-    "shares": 0,
-    "total_interactions": 5
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4921,14 +3843,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgkIP8sBGx8",
    "paper": "Reducing belief in conspiracy theories as they unfold using large language models",
    "created": "2026-12-05T06:15:00+00:00",
-   "metrics": {
-    "views": 5,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4941,15 +3856,7 @@
    "url": "https://www.instagram.com/reel/DgkIZAUo1xm/",
    "paper": "Reducing belief in conspiracy theories as they unfold using large language models",
    "created": "2026-12-05T06:15:00+00:00",
-   "metrics": {
-    "views": 36,
-    "reach": 33,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -4987,15 +3894,7 @@
    "url": "https://www.instagram.com/reel/Dgms98iBoUV/",
    "paper": "Forecasting metropolitan modal split through machine learning: an aggregate hybrid model from mobile phone data based on accessibility and territorial typology in Madrid",
    "created": "2026-12-06T06:15:57+00:00",
-   "metrics": {
-    "views": 110,
-    "reach": 106,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -5008,14 +3907,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgmtG67BDJ3",
    "paper": "Forecasting metropolitan modal split through machine learning: an aggregate hybrid model from mobile phone data based on accessibility and territorial typology in Madrid",
    "created": "2026-12-06T06:15:57+00:00",
-   "metrics": {
-    "views": 8,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -5028,15 +3920,7 @@
    "url": "https://www.instagram.com/reel/DgmtSlVvtou/",
    "paper": "Forecasting metropolitan modal split through machine learning: an aggregate hybrid model from mobile phone data based on accessibility and territorial typology in Madrid",
    "created": "2026-12-06T06:15:57+00:00",
-   "metrics": {
-    "views": 34,
-    "reach": 28,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -5050,7 +3934,7 @@
    "paper": "Resume optimization with large language models disrupts candidate rankings in recruitment",
    "created": "2026-12-07T06:10:33+00:00",
    "metrics": {
-    "views": 232,
+    "views": 236,
     "likes": 1,
     "comments": 1,
     "duration": "PT1M1S",
@@ -5058,7 +3942,7 @@
     "published": "2026-12-07T11:03:51Z",
     "estimatedMinutesWatched": 38,
     "averageViewDuration": 28,
-    "averageViewPercentage": 46,
+    "averageViewPercentage": 46.36,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -5074,15 +3958,7 @@
    "url": "https://www.instagram.com/reel/DgpRxfOsSoq/",
    "paper": "Resume optimization with large language models disrupts candidate rankings in recruitment",
    "created": "2026-12-07T06:10:33+00:00",
-   "metrics": {
-    "views": 145,
-    "reach": 132,
-    "likes": 1,
-    "comments": 1,
-    "saved": 1,
-    "shares": 1,
-    "total_interactions": 4
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -5095,14 +3971,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgpR5EXAqAT",
    "paper": "Resume optimization with large language models disrupts candidate rankings in recruitment",
    "created": "2026-12-07T06:10:33+00:00",
-   "metrics": {
-    "views": 20,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -5115,15 +3984,7 @@
    "url": "https://www.instagram.com/reel/DgpSCO_P2xp/",
    "paper": "Resume optimization with large language models disrupts candidate rankings in recruitment",
    "created": "2026-12-07T06:10:33+00:00",
-   "metrics": {
-    "views": 11,
-    "reach": 10,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -5137,15 +3998,15 @@
    "paper": "Interevent time distributions of team communication in online games",
    "created": "2026-12-08T06:12:45+00:00",
    "metrics": {
-    "views": 15,
+    "views": 20,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M3S",
     "privacy": "public",
     "published": "2026-12-08T11:04:14Z",
     "estimatedMinutesWatched": 4,
-    "averageViewDuration": 45,
-    "averageViewPercentage": 72.08,
+    "averageViewDuration": 34,
+    "averageViewPercentage": 54.69,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -5161,15 +4022,7 @@
    "url": "https://www.instagram.com/reel/Dgr2kosTj9v/",
    "paper": "Interevent time distributions of team communication in online games",
    "created": "2026-12-08T06:12:45+00:00",
-   "metrics": {
-    "views": 17,
-    "reach": 16,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -5182,14 +4035,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dgr2rwsRja9",
    "paper": "Interevent time distributions of team communication in online games",
    "created": "2026-12-08T06:12:45+00:00",
-   "metrics": {
-    "views": 7,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -5202,15 +4048,7 @@
    "url": "https://www.instagram.com/reel/Dgr21I7ufWx/",
    "paper": "Interevent time distributions of team communication in online games",
    "created": "2026-12-08T06:12:45+00:00",
-   "metrics": {
-    "views": 101,
-    "reach": 84,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -5224,12 +4062,17 @@
    "paper": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
    "created": "2026-12-09T06:12:20+00:00",
    "metrics": {
-    "views": 53,
-    "likes": 1,
+    "views": 37,
+    "likes": 0,
     "comments": 1,
     "duration": "PT58S",
     "privacy": "public",
-    "published": "2026-12-09T11:03:41Z"
+    "published": "2026-12-09T11:03:41Z",
+    "estimatedMinutesWatched": 5,
+    "averageViewDuration": 25,
+    "averageViewPercentage": 44.42,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -5243,15 +4086,7 @@
    "url": "https://www.instagram.com/reel/DgubWvQJ5n6/",
    "paper": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
    "created": "2026-12-09T06:12:20+00:00",
-   "metrics": {
-    "views": 1192,
-    "reach": 1054,
-    "likes": 17,
-    "comments": 1,
-    "saved": 0,
-    "shares": 1,
-    "total_interactions": 21
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -5264,14 +4099,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dgubc9jh6Ts",
    "paper": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
    "created": "2026-12-09T06:12:20+00:00",
-   "metrics": {
-    "views": 7,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -5284,15 +4112,7 @@
    "url": "https://www.instagram.com/reel/DgubmqToiSp/",
    "paper": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
    "created": "2026-12-09T06:12:20+00:00",
-   "metrics": {
-    "views": 32,
-    "reach": 26,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -5306,7 +4126,7 @@
    "paper": "User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X",
    "created": "2026-12-10T06:12:21+00:00",
    "metrics": {
-    "views": 9,
+    "views": 11,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M7S",
@@ -5325,15 +4145,7 @@
    "url": "https://www.instagram.com/reel/DgxAH9XBI3l/",
    "paper": "User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X",
    "created": "2026-12-10T06:12:21+00:00",
-   "metrics": {
-    "views": 68,
-    "reach": 69,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -5346,14 +4158,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgxANxZo_ve",
    "paper": "User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X",
    "created": "2026-12-10T06:12:21+00:00",
-   "metrics": {
-    "views": 7,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -5366,15 +4171,7 @@
    "url": "https://www.instagram.com/reel/DgxAULPBFEc/",
    "paper": "User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X",
    "created": "2026-12-10T06:12:21+00:00",
-   "metrics": {
-    "views": 37,
-    "reach": 35,
-    "likes": 1,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -5388,7 +4185,7 @@
    "paper": "Repeated Contact with Peripheral News Domains: Semantic Diversity and Persistent Interest Formation",
    "created": "2026-12-11T06:10:10+00:00",
    "metrics": {
-    "views": 18,
+    "views": 50,
     "likes": 0,
     "comments": 1,
     "duration": "PT53S",
@@ -5407,15 +4204,7 @@
    "url": "https://www.instagram.com/reel/DgzlBauiJhi/",
    "paper": "Repeated Contact with Peripheral News Domains: Semantic Diversity and Persistent Interest Formation",
    "created": "2026-12-11T06:10:10+00:00",
-   "metrics": {
-    "views": 145,
-    "reach": 133,
-    "likes": 2,
-    "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 3
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -5428,14 +4217,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgzlGbRh2OT",
    "paper": "Repeated Contact with Peripheral News Domains: Semantic Diversity and Persistent Interest Formation",
    "created": "2026-12-11T06:10:10+00:00",
-   "metrics": {
-    "views": 11,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "short",
@@ -5448,14 +4230,26 @@
    "url": "https://www.instagram.com/reel/DgzlQyHwMWH/",
    "paper": "Repeated Contact with Peripheral News Domains: Semantic Diversity and Persistent Interest Formation",
    "created": "2026-12-11T06:10:10+00:00",
+   "metrics": {}
+  },
+  {
+   "kind": "short",
+   "episode": "20261212-when-asking-becomes-scarce-participation",
+   "title": "I Ask AI First. Do Forums Still Get Questions?",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "youtube",
+   "id": "ozzREq170YQ",
+   "url": "https://youtube.com/shorts/ozzREq170YQ",
+   "paper": "When Asking Becomes Scarce: Participation, Trust, and Governance in Online Knowledge Communities after Generative AI",
+   "created": "2026-12-12T06:13:09+00:00",
    "metrics": {
-    "views": 17,
-    "reach": 17,
+    "views": 60,
     "likes": 1,
     "comments": 1,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 2
+    "duration": "PT1M1S",
+    "privacy": "public",
+    "published": "2026-12-12T11:04:02Z"
    }
   },
   {
@@ -5492,14 +4286,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfB0x5FGwYc",
    "paper": "20261027-decredentialed-jobs-and-upward-mobility",
    "created": "2026-10-28T06:48:20+00:00",
-   "metrics": {
-    "views": 186,
-    "likes": 1,
-    "replies": 2,
-    "reposts": 1,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5511,14 +4298,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfB1KvJFpvO",
    "paper": "20261025-petition-style-changes-with-ai-writing-s-r0206",
    "created": "2026-10-28T06:51:44+00:00",
-   "metrics": {
-    "views": 8,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5530,15 +4310,7 @@
    "url": "https://www.instagram.com/p/DfB1Nj-luRP/",
    "paper": "20261025-petition-style-changes-with-ai-writing-s-r0206, 20261027-decredentialed-jobs-and-upward-mobility, 20261026-laundering-and-evasion-in-response-to-an",
    "created": "2026-10-28T06:51:44+00:00",
-   "metrics": {
-    "views": 3,
-    "reach": 1,
-    "likes": 1,
-    "comments": 0,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5550,14 +4322,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfExt8eoOGz",
    "paper": "20261028-ai-helped-with-homework-did-it-help-on-t",
    "created": "2026-10-29T10:19:18+00:00",
-   "metrics": {
-    "views": 5,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5569,14 +4334,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfExv4EICQ4",
    "paper": "20261028-the-effects-of-generative-ai-on-collabor",
    "created": "2026-10-29T10:19:18+00:00",
-   "metrics": {
-    "views": 6,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5588,15 +4346,7 @@
    "url": "https://www.instagram.com/p/DfEx0i-oKHy/",
    "paper": "20261028-ai-helped-with-homework-did-it-help-on-t",
    "created": "2026-10-29T10:19:18+00:00",
-   "metrics": {
-    "views": 3,
-    "reach": 1,
-    "likes": 1,
-    "comments": 0,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5608,14 +4358,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfHWtP-G54T",
    "paper": "20261028-the-effects-of-generative-ai-on-collabor",
    "created": "2026-10-30T10:20:57+00:00",
-   "metrics": {
-    "views": 13,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5627,14 +4370,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfHXtIcEYrZ",
    "paper": "20261029-jawboning-the-fed-do-markets-listen-when",
    "created": "2026-10-30T10:29:43+00:00",
-   "metrics": {
-    "views": 0,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5646,14 +4382,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfJ4YPdlVm8",
    "paper": "20261030-crowds-believe-in-you-online-prediction",
    "created": "2026-10-31T09:53:43+00:00",
-   "metrics": {
-    "views": 1,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5665,15 +4394,7 @@
    "url": "https://www.instagram.com/p/DfJ4cRJFS-W/",
    "paper": "20261030-crowds-believe-in-you-online-prediction",
    "created": "2026-10-31T09:53:43+00:00",
-   "metrics": {
-    "views": 0,
-    "reach": 0,
-    "likes": 1,
-    "comments": 0,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5685,14 +4406,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfMi_WWm-Iq",
    "paper": "20261031-beauty-is-human-when-people-love-ai-gene",
    "created": "2026-11-01T10:44:32+00:00",
-   "metrics": {
-    "views": 20,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5704,14 +4418,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfMjBKgG02W",
    "paper": "20261028-ai-helped-with-homework-did-it-help-on-t, 20261029-jawboning-the-fed-do-markets-listen-when, 20261030-crowds-believe-in-you-online-prediction, 20261031-beauty-is-human-when-people-love-ai-gene",
    "created": "2026-11-01T10:44:32+00:00",
-   "metrics": {
-    "views": 8,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5723,14 +4430,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfPPOk5lFD3",
    "paper": "20261101-improving-group-deliberation-through-ai",
    "created": "2026-11-02T11:49:34+00:00",
-   "metrics": {
-    "views": 5,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5742,14 +4442,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfRvyCMIIl_",
    "paper": "20261102-a-prospective-randomized-study-of-patien",
    "created": "2026-11-03T11:12:31+00:00",
-   "metrics": {
-    "views": 16,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5761,14 +4454,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfRvz4zIJxu",
    "paper": "20261102-counterfactual-assessment-of-social-medi",
    "created": "2026-11-03T11:12:31+00:00",
-   "metrics": {
-    "views": 3,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5780,15 +4466,7 @@
    "url": "https://www.instagram.com/p/DfUV_Wom92v/",
    "paper": "20261031-beauty-is-human-when-people-love-ai-gene",
    "created": "2026-11-04T11:24:30+00:00",
-   "metrics": {
-    "views": 4,
-    "reach": 1,
-    "likes": 1,
-    "comments": 0,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5800,14 +4478,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfUWAOom5hj",
    "paper": "20261025-petition-style-changes-with-ai-writing-s-r0206",
    "created": "2026-11-04T11:24:30+00:00",
-   "metrics": {
-    "views": 21,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5819,14 +4490,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfW6gDeoMii",
    "paper": "20261105-you-know-what-you-will-like-people-predi",
    "created": "2026-11-05T11:22:23+00:00",
-   "metrics": {
-    "views": 35,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5838,14 +4502,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfZe294lcNu",
    "paper": "20261106-heterogeneous-impacts-of-temperature-ext",
    "created": "2026-11-06T11:18:34+00:00",
-   "metrics": {
-    "views": 28,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5857,14 +4514,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dfb-emYFd69",
    "paper": "20261101-improving-group-deliberation-through-ai, 20261102-counterfactual-assessment-of-social-medi, 20261102-a-prospective-randomized-study-of-patien, 20261104-discussing-politics-with-a-chatbot-how-p, 20261105-you-know-what-you-will-like-people-predi, 20261106-heterogeneous-impacts-of-temperature-ext",
    "created": "2026-11-07T10:33:20+00:00",
-   "metrics": {
-    "views": 5,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5876,14 +4526,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfekEaOHECS",
    "paper": "20261107-priced-in-or-bet-on-cram-school-lessons",
    "created": "2026-11-08T10:40:18+00:00",
-   "metrics": {
-    "views": 13,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5895,14 +4538,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfhRnlMG1s-",
    "paper": "20261109-sanctions-evasion-and-deterrence-evidenc",
    "created": "2026-11-09T11:56:47+00:00",
-   "metrics": {
-    "views": 57,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5914,14 +4550,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dfj96ACERwR",
    "paper": "20261109-just-the-facts-how-dialogues-with-ai-red",
    "created": "2026-11-10T13:02:16+00:00",
-   "metrics": {
-    "views": 25,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5933,14 +4562,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfmW77vESfG",
    "paper": "20261111-retweeting-patterns-reveal-partisan-asym",
    "created": "2026-11-11T11:19:27+00:00",
-   "metrics": {
-    "views": 4,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5952,14 +4574,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dfo97BCkXXu",
    "paper": "20261108-estimating-rail-commuter-preferences-und",
    "created": "2026-11-12T11:38:36+00:00",
-   "metrics": {
-    "views": 4,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5971,14 +4586,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dfrg4kxEfs_",
    "paper": "20261113-taste-or-strategy-nationalistic-bias-and",
    "created": "2026-11-13T11:22:35+00:00",
-   "metrics": {
-    "views": 42,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -5990,14 +4598,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfuBjo5lWnk",
    "paper": "20261109-just-the-facts-how-dialogues-with-ai-red",
    "created": "2026-11-14T10:46:34+00:00",
-   "metrics": {
-    "views": 25,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -6009,14 +4610,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfwqV1bmz6E",
    "paper": "20261115-the-rebundling-of-freelance-work-in-the",
    "created": "2026-11-15T11:21:26+00:00",
-   "metrics": {
-    "views": 45,
-    "likes": 1,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -6028,14 +4622,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfzSzWjmznC",
    "paper": "20261116-trust-as-a-hidden-driver-of-epidemic-rel",
    "created": "2026-11-16T11:53:28+00:00",
-   "metrics": {
-    "views": 19,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -6047,14 +4634,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df16LI4kQoF",
    "paper": "20261117-people-prefer-ai-to-human-advice-in-mult",
    "created": "2026-11-17T12:15:58+00:00",
-   "metrics": {
-    "views": 6,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -6066,14 +4646,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df4dgPrFreL",
    "paper": "20261118-food-co-purchasing-networks-encode-geogr",
    "created": "2026-11-18T12:03:11+00:00",
-   "metrics": {
-    "views": 20,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -6085,14 +4658,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df7B13eINdd",
    "paper": "20261119-hi-gemini-who-should-i-vote-for-the-bene",
    "created": "2026-11-19T11:59:11+00:00",
-   "metrics": {
-    "views": 15,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -6104,14 +4670,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df9mwDdmxJR",
    "paper": "20261120-asymmetric-rhetorical-strategies-drive-p",
    "created": "2026-11-20T12:00:11+00:00",
-   "metrics": {
-    "views": 12,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -6123,14 +4682,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgAIesmFTuU",
    "paper": "20261121-a-unified-choice-model-of-news-selection",
    "created": "2026-11-21T11:33:24+00:00",
-   "metrics": {
-    "views": 16,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -6142,14 +4694,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgAIgkpFUF-",
    "paper": "20261115-the-rebundling-of-freelance-work-in-the",
    "created": "2026-11-21T11:33:24+00:00",
-   "metrics": {
-    "views": 15,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -6161,14 +4706,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgCu56EFvqs",
    "paper": "20261122-ai-deactivation-reduces-loneliness-and-i",
    "created": "2026-11-22T11:47:38+00:00",
-   "metrics": {
-    "views": 21,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -6180,14 +4718,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgFfEb0IQj7",
    "paper": "20261123-the-times-they-are-a-changin-tracking-gl",
    "created": "2026-11-23T13:26:59+00:00",
-   "metrics": {
-    "views": 10,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -6199,14 +4730,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgIIR9uEUDP",
    "paper": "20261124-physical-co-presence-of-workers-is-linke",
    "created": "2026-11-24T14:05:35+00:00",
-   "metrics": {
-    "views": 10,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -6218,14 +4742,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dga-jkHHb3z",
    "paper": "20261201-climate-change-in-the-european-political",
    "created": "2026-12-01T21:46:10+00:00",
-   "metrics": {
-    "views": 12,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -6237,15 +4754,7 @@
    "url": "https://www.instagram.com/p/Dgg3tLGEfdS/",
    "paper": "20261203-when-the-count-becomes-the-goal-how-read",
    "created": "2026-12-04T04:41:24+00:00",
-   "metrics": {
-    "views": 1,
-    "reach": 1,
-    "likes": 0,
-    "comments": 0,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -6257,15 +4766,7 @@
    "url": "https://www.instagram.com/p/DgkRi_Qkcru/",
    "paper": "20261130-eight-weeks-of-stealth-ai-persuasion-has, 20261201-climate-change-in-the-european-political, 20261202-language-use-on-twitter-reveals-a-thresh, 20261203-when-the-count-becomes-the-goal-how-read",
    "created": "2026-12-05T12:24:52+00:00",
-   "metrics": {
-    "views": 1,
-    "reach": 1,
-    "likes": 1,
-    "comments": 0,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 1
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -6277,15 +4778,7 @@
    "url": "https://www.instagram.com/p/Dgpl6HOEZDb/",
    "paper": "20261207-resume-optimization-with-large-language",
    "created": "2026-12-07T13:59:04+00:00",
-   "metrics": {
-    "views": 11,
-    "reach": 3,
-    "likes": 0,
-    "comments": 0,
-    "saved": 0,
-    "shares": 0,
-    "total_interactions": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -6297,14 +4790,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgvFV0plAGH",
    "paper": "20261209-when-we-talk-about-them-linguistic-frami",
    "created": "2026-12-09T17:10:17+00:00",
-   "metrics": {
-    "views": 8,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "social",
@@ -6316,14 +4802,19 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dgx0zD1GQ3V",
    "paper": "20261210-user-signals-transfer-across-platforms-a",
    "created": "2026-12-10T18:43:26+00:00",
-   "metrics": {
-    "views": 12,
-    "likes": 0,
-    "replies": 0,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
+  },
+  {
+   "kind": "social",
+   "episode": "social-44",
+   "title": "在新聞網站東點一則、西點一則，讀的範圍就會比較廣嗎？\n\n我們今天影片介紹的研究（arXiv, 2026）用了日本朝日新聞數位版2024年4月到2025年3月的瀏",
+   "lang": "zh",
+   "platform": "threads",
+   "id": "18462099712120041",
+   "url": "https://www.threads.com/@human__behavior__decode/post/Dg0iDwEiXsT",
+   "paper": "20261211-repeated-contact-with-peripheral-news-do",
+   "created": "2026-12-11T19:57:25+00:00",
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6335,14 +4826,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DflFO8UlI5R",
    "paper": "Is the Aggregate Investor Reluctant to Realise Losses? Evidence from Taiwan",
    "created": "2026-11-10T23:25:51+00:00",
-   "metrics": {
-    "views": 18,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6354,14 +4838,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfmZUUPoJBB",
    "paper": "The energetic cost of loading classical data in quantum computers",
    "created": "2026-11-11T11:40:33+00:00",
-   "metrics": {
-    "views": 21,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6373,14 +4850,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfnSE_xGHgw",
    "paper": "Just How Much Do Individual Investors Lose by Trading?",
    "created": "2026-11-11T19:56:31+00:00",
-   "metrics": {
-    "views": 29,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6392,14 +4862,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfobDFCkWA_",
    "paper": "All That Glitters: The Effect of Attention and News on the Buying Behavior of Individual and Institutional Investors",
    "created": "2026-11-12T06:34:08+00:00",
-   "metrics": {
-    "views": 24,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6411,14 +4874,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfpBOnzG2Ar",
    "paper": "SkipLane: Write-Once, Conflict-Free Accumulation for Zero-Skipping CNN Engines on FPGAs",
    "created": "2026-11-12T12:07:45+00:00",
-   "metrics": {
-    "views": 34,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6430,14 +4886,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dfp7JZIjwy9",
    "paper": "The cross-section of speculator skill: Evidence from day trading",
    "created": "2026-11-12T20:33:52+00:00",
-   "metrics": {
-    "views": 9,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6449,14 +4898,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dfq7MDuDu0K",
    "paper": "Attention-Induced Trading and Returns: Evidence from Robinhood Users",
    "created": "2026-11-13T05:53:28+00:00",
-   "metrics": {
-    "views": 51,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6468,14 +4910,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dfrj5JMoJPd",
    "paper": "Broadcast, Don't Replicate: Eliminating Weight HBM in Datacenter LLM Serving",
    "created": "2026-11-13T11:48:59+00:00",
-   "metrics": {
-    "views": 35,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6487,14 +4922,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfsdSdNGEYn",
    "paper": "Attention-Induced Trading and Returns: Evidence from Robinhood Users",
    "created": "2026-11-13T20:10:40+00:00",
-   "metrics": {
-    "views": 38,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6506,14 +4934,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dftevz4FhrM",
    "paper": "Just How Much Do Individual Investors Lose by Trading?",
    "created": "2026-11-14T05:42:40+00:00",
-   "metrics": {
-    "views": 58,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6525,14 +4946,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfuEUd7lV_T",
    "paper": "Speed-to-Power Dominates Energy Costs for AI Data Centers: Technoeconomic Analysis of Powering AI in the Continental United States",
    "created": "2026-11-14T11:10:57+00:00",
-   "metrics": {
-    "views": 37,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6544,14 +4958,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dfu3VDNGITJ",
    "paper": "Boys will be Boys: Gender, Overconfidence, and Common Stock Investment",
    "created": "2026-11-14T18:36:41+00:00",
-   "metrics": {
-    "views": 68,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6563,14 +4970,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfwDccqjhQ2",
    "paper": "Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors",
    "created": "2026-11-15T05:41:49+00:00",
-   "metrics": {
-    "views": 29,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6582,14 +4982,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dfws70JIEKE",
    "paper": "LazyWeights: Decode-on-Demand Edge LLMs",
    "created": "2026-11-15T11:44:21+00:00",
-   "metrics": {
-    "views": 20,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6601,14 +4994,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfxgN-rI66k",
    "paper": "Who Gambles in the Stock Market?",
    "created": "2026-11-15T19:12:30+00:00",
-   "metrics": {
-    "views": 21,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6620,14 +5006,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfyoJT8EVAW",
    "paper": "In Search of Attention",
    "created": "2026-11-16T05:41:04+00:00",
-   "metrics": {
-    "views": 16,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6639,14 +5018,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DfzWQEGoHVD",
    "paper": "Fine-tuned atomistic foundation model for accurate sodium-carbon chemistry in Na-ion batteries",
    "created": "2026-11-16T12:23:52+00:00",
-   "metrics": {
-    "views": 30,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6658,14 +5030,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df0ciB_lX6e",
    "paper": "Stock Market Participation and the Internet",
    "created": "2026-11-16T22:38:00+00:00",
-   "metrics": {
-    "views": 8,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6677,14 +5042,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df1YFS3Fn2S",
    "paper": "Stock Market Literacy, Trust, and Participation",
    "created": "2026-11-17T07:18:21+00:00",
-   "metrics": {
-    "views": 33,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6696,14 +5054,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df19WQwlh1L",
    "paper": "Multilevel AlScN Ferroelectric Diode Crossbar Arrays with Sub-200 nm Cells for Selector-Free Nonvolatile Memory",
    "created": "2026-11-17T12:43:59+00:00",
-   "metrics": {
-    "views": 23,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6715,14 +5066,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df25cQLElMU",
    "paper": "The Costs and Benefits of Leveraged ETFs",
    "created": "2026-11-17T21:29:05+00:00",
-   "metrics": {
-    "views": 35,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6734,14 +5078,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df35OHtFSTi",
    "paper": "The social signal",
    "created": "2026-11-18T06:46:24+00:00",
-   "metrics": {
-    "views": 25,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6753,14 +5090,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df4hNAyEX3M",
    "paper": "StreamingDPD: A 1.28-GSa/s Instantaneous-Power-Gated Depthwise TCN Accelerator for Real-Time 320-MHz Digital Predistortion",
    "created": "2026-11-18T12:35:38+00:00",
-   "metrics": {
-    "views": 28,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6772,14 +5102,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df5a0opHwdG",
    "paper": "Huge If True: Learning from the Size of the Surprise",
    "created": "2026-11-18T20:59:16+00:00",
-   "metrics": {
-    "views": 51,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6791,14 +5114,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df6d4XgnEbu",
    "paper": "The Impact of Salience on Investor Behavior: Evidence from a Natural Experiment",
    "created": "2026-11-19T06:45:13+00:00",
-   "metrics": {
-    "views": 48,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6810,14 +5126,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df7E-BtG7L2",
    "paper": "Quantifying the hosting capacity value of workload flexibility for AI data centers: A two-stage electricity-computation co-optimization framework",
    "created": "2026-11-19T12:26:47+00:00",
-   "metrics": {
-    "views": 34,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6829,14 +5138,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df8ASHDklUZ",
    "paper": "Salience and Mutual Fund Investor Demand for Idiosyncratic Volatility",
    "created": "2026-11-19T21:05:05+00:00",
-   "metrics": {
-    "views": 19,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6848,14 +5150,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df9BOy8kWJW",
    "paper": "Sure Enough to Share? Overconfidence in GenAI Video Discernment is Associated with Sharing Intentions",
    "created": "2026-11-20T06:32:36+00:00",
-   "metrics": {
-    "views": 15,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6867,14 +5162,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df9p5vzGxzK",
    "paper": "Held While Waiting: What LLM Agent Sessions Reserve on Serverless and Agent Runtimes",
    "created": "2026-11-20T12:27:58+00:00",
-   "metrics": {
-    "views": 29,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6886,14 +5174,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df-jhjdI21a",
    "paper": "House price history, biased expectations, and credit cycles: The role of housing investors",
    "created": "2026-11-20T20:51:31+00:00",
-   "metrics": {
-    "views": 2,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6905,14 +5186,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Df_lEmYEbNo",
    "paper": "What drives the herding behavior of individual investors?",
    "created": "2026-11-21T06:24:06+00:00",
-   "metrics": {
-    "views": 18,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6924,14 +5198,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgALq0YkRcP",
    "paper": "From power to spectrum: an off-the-shelf photodiode turned into a spectrometer by its bias alone",
    "created": "2026-11-21T12:01:22+00:00",
-   "metrics": {
-    "views": 34,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6943,14 +5210,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgBBrrGoxYE",
    "paper": "Explaining Realized Returns: Roll's $R^2$ 40 Years Later",
    "created": "2026-11-21T19:53:32+00:00",
-   "metrics": {
-    "views": 42,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6962,14 +5222,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgCGgukgI_M",
    "paper": "Individual Investors' Attention to Accounting Information: Evidence from Online Financial Communities*",
    "created": "2026-11-22T05:54:56+00:00",
-   "metrics": {
-    "views": 33,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -6981,14 +5234,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgCyDpAFmMq",
    "paper": "Scaling classical hardware for accurate real-time quantum error correction",
    "created": "2026-11-22T12:15:17+00:00",
-   "metrics": {
-    "views": 25,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7000,14 +5246,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgDnpfmCY0H",
    "paper": "Manufactured Authenticity: How Behavioral Signals Are Produced and Misread in Online Markets",
    "created": "2026-11-22T20:03:47+00:00",
-   "metrics": {
-    "views": 24,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7019,14 +5258,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgEw615kUAa",
    "paper": "Alphabetic Bias, Investor Recognition, and Trading Behavior",
    "created": "2026-11-23T06:43:59+00:00",
-   "metrics": {
-    "views": 21,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7038,14 +5270,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgFim1BoL1K",
    "paper": "FOREST: Coordinating Tree-based HBF, RRAM, and HBM for Efficient Speculative LLM Inference",
    "created": "2026-11-23T13:58:10+00:00",
-   "metrics": {
-    "views": 40,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7057,14 +5282,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgGq0VWmszO",
    "paper": "The Effects of Reporting Complexity on Small and Large Investor Trading",
    "created": "2026-11-24T00:29:09+00:00",
-   "metrics": {
-    "views": 20,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7076,14 +5294,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgHmoGbG-xk",
    "paper": "The Characteristics and Portfolio Behavior of Bitcoin Investors: Evidence from Indirect Cryptocurrency Investments",
    "created": "2026-11-24T09:11:36+00:00",
-   "metrics": {
-    "views": 41,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7095,14 +5306,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgILVkPm0id",
    "paper": "Altermagnetism of MnSiN2 and MnGeN2 in a wurtzite-based crystal structure",
    "created": "2026-11-24T14:32:32+00:00",
-   "metrics": {
-    "views": 8,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7114,14 +5318,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgJEeMAG3eH",
    "paper": "Trust and Lottery-Related Anomalies",
    "created": "2026-11-24T22:51:49+00:00",
-   "metrics": {
-    "views": 16,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7133,14 +5330,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgLjwtGFu-U",
    "paper": "Do Investors Value Dividend-Smoothing Stocks Differently?",
    "created": "2026-11-25T22:03:41+00:00",
-   "metrics": {
-    "views": 10,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7152,14 +5342,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgOIVcjo7_6",
    "paper": "Predicting stock market volatility based on textual sentiment: A nonlinear analysis",
    "created": "2026-11-26T22:01:38+00:00",
-   "metrics": {
-    "views": 16,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7171,14 +5354,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgQrP8HoGcY",
    "paper": "Twitter mood predicts the stock market",
    "created": "2026-11-27T21:45:19+00:00",
-   "metrics": {
-    "views": 1,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7190,14 +5366,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgTIoamGAsq",
    "paper": "Investor Sentiment, Disagreement, and the Breadth–Return Relationship",
    "created": "2026-11-28T20:40:34+00:00",
-   "metrics": {
-    "views": 13,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7209,14 +5378,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgVwAtxGLiM",
    "paper": "Alpha and Performance Measurement: The Effects of Investor Disagreement and Heterogeneity",
    "created": "2026-11-29T21:03:08+00:00",
-   "metrics": {
-    "views": 6,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7228,14 +5390,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgZAO9MANdO",
    "paper": "Political Orientation and Participation in Prediction Markets: Large Stakes Converge, Small Stakes Diverge",
    "created": "2026-12-01T03:22:37+00:00",
-   "metrics": {
-    "views": 9,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7247,14 +5402,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgddYXyiYVK",
    "paper": "Good Day Sunshine: Stock Returns and the Weather",
    "created": "2026-12-02T20:54:16+00:00",
-   "metrics": {
-    "views": 22,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7266,14 +5414,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DggbSV9AOt7",
    "paper": "Weather, Stock Returns, and the Impact of Localized Trading Behavior",
    "created": "2026-12-04T00:33:41+00:00",
-   "metrics": {
-    "views": 22,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7285,14 +5426,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgipmnFgTp_",
    "paper": "Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test",
    "created": "2026-12-04T21:18:08+00:00",
-   "metrics": {
-    "views": 21,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7304,14 +5438,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DglMl4yI2_X",
    "paper": "Does News Sentiment Add to Return Forecasts? A Leakage-Controlled Walk-Forward Evaluation with Market-Aligned Labels",
    "created": "2026-12-05T21:01:22+00:00",
-   "metrics": {
-    "views": 34,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7323,14 +5450,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgnxSZAifl-",
    "paper": "The AI Disclosure Paradox: Operational Disclosure and the Rise of Corporate AI Narratives",
    "created": "2026-12-06T21:00:39+00:00",
-   "metrics": {
-    "views": 23,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7342,14 +5462,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/Dgq9NJujFTz",
    "paper": "Before They Were Cool: Do Early Fans Abandon Artists Who Suddenly Become Popular? Evidence from Online Music Listening",
    "created": "2026-12-08T02:42:30+00:00",
-   "metrics": {
-    "views": 5,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   },
   {
    "kind": "stock",
@@ -7361,14 +5474,7 @@
    "url": "https://www.threads.com/@human__behavior__decode/post/DgtOiQCmbx3",
    "paper": "Structural Attention and Sentiment",
    "created": "2026-12-08T23:52:15+00:00",
-   "metrics": {
-    "views": 5,
-    "likes": 0,
-    "replies": 1,
-    "reposts": 0,
-    "quotes": 0,
-    "shares": 0
-   }
+   "metrics": {}
   }
  ]
 }
