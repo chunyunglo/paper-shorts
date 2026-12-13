@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-13
+
+- **短影音 Short** · [愛用AI審論文，專家問題更雷同 / When Reviewers Use AI: More Questions, Less Variety](https://youtube.com/shorts/i89jfxu40Kk)
+  - 論文 Paper: [Asymmetric rise in AI use during reviewer-author exchanges and shifts in peer review content and diversity](https://arxiv.org/abs/2612.16885) (arXiv physics.soc-ph)
+  - 為什麼 Why: A large-scale analysis of peer review texts shows AI use rising asymmetrically between reviewers and authors and shifting review content and diversity, which is a concrete, visual-friendly finding about real scholarly behavior. Signals: Notes say AI-in-everyday-decision topics have recently done well on the Chinese YouTube channel, and concrete findings with clear comparisons are preferred; this paper avoids recent episode topics.
+
 ## 2026-12-12
 
 - **短影音 Short** · [我都先問AI，論壇還有人在問嗎？ / I Ask AI First. Do Forums Still Get Questions?](https://youtube.com/shorts/ozzREq170YQ)

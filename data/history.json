@@ -16614,6 +16614,346 @@
     "pick_reason": "A large-scale analysis of how people read news, tracking core versus peripheral domains and the interests that form after repeated contact, is a concrete everyday-behavior question that can be shown in 3-4 visual steps. Signals: Notes favor everyday non-AI behavior topics with clear comparisons, and this one fits daily news reading without repeating recent episodes."
   },
   {
+    "episode": "20261213-asymmetric-rise-in-ai-use-during-reviewe",
+    "created": "2026-12-13T06:08:53+00:00",
+    "paper": {
+      "id": "arxiv:2612.16885",
+      "title": "Asymmetric rise in AI use during reviewer-author exchanges and shifts in peer review content and diversity",
+      "abstract": "Peer review determines which scientific claims are accepted, shapes the pace of scientific progress and influences researchers' careers. While artificial intelligence (AI) is widely perceived to be spreading through it, how far AI has entered peer review, whether through reviewers or authors, and with what consequences, has not been systematically understood. We built a record of 652,900 pairs of reviewer questions and author responses across review rounds from the publicly available review files of Nature Communications (2017-2025) and estimated the fraction of text generated or substantially modified by AI on both sides. Since large language models became widely available, this fraction in reviewer comments has risen sharply to 14.24% in 2025, yet detectable AI use in author responses has remained below 2%. Reviewers of the same paper increasingly differ in AI use, which allowed us to compare them within the same peer review file. We find that reviewers with higher AI use raised more questions than co-reviewers with lower AI use, but pairs of such reviewers consistently raised more similar questions, reducing the diversity of reviewer concerns. Meanwhile, higher-AI reviewers' questions leaned toward general evaluation criteria rather than manuscript-specific details, and their first-round comments were less positive. For editors, these results indicate that inviting more reviewers may add fewer independent perspectives when reviewers rely on AI, and that AI-assisted reviews could increase the burden on authors. These effects may slow scientific progress and even undermine the credibility of traditional peer review. This study provides an initial basis for monitoring these changes.",
+      "authors": [
+        "Ke Dong",
+        "Chenghua Jia",
+        "Yi Bu",
+        "An Zeng",
+        "Yanmeng Xing"
+      ],
+      "venue": "arXiv physics.soc-ph",
+      "url": "https://arxiv.org/abs/2612.16885",
+      "pdf_url": "https://arxiv.org/pdf/2612.16885v1",
+      "doi": null,
+      "published": "2026-12-10",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "大家都用AI審稿，意見還會不一樣嗎？",
+      "answer_zh": "愛用AI的審稿專家問得多一點，但彼此問的更像。",
+      "title_zh": "愛用AI審論文，專家問題更雷同",
+      "title_en": "When Reviewers Use AI: More Questions, Less Variety",
+      "paper_title_zh": "審稿人與作者往來中AI使用的不對稱上升，及審稿內容與多樣性的轉變",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "AI審稿，問題雷同",
+          "big_text_en": "AI reviewers sound alike",
+          "lines": [
+            {
+              "zh": "審論文的專家愛用AI，問題更雷同",
+              "en": "Experts using AI to review papers ask more alike questions."
+            },
+            {
+              "zh": "兩萬多篇審稿紀錄，怎麼看出誰用AI？",
+              "en": "So how can you tell who used AI, across 20,000+ papers?"
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "審稿專家",
+            "作者",
+            "論文"
+          ],
+          "labels_en": [
+            "Expert reviewers",
+            "Authors",
+            "Papers"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "論文發表前，會先請幾位專家挑毛病，這叫審稿。",
+              "en": "Before a paper is published, a few experts check it for flaws."
+            },
+            {
+              "zh": "有本科學雜誌把這些意見和作者回覆全公開。",
+              "en": "One science journal made those comments and the authors' replies public."
+            },
+            {
+              "zh": "團隊把每個問題，配上作者的回答。",
+              "en": "The team matched every question with its answer."
+            }
+          ]
+        },
+        {
+          "visual": "pipeline",
+          "heading_zh": "方法",
+          "heading_en": "THE METHOD",
+          "labels": [
+            "人寫的舊意見",
+            "AI重寫版",
+            "比對用字"
+          ],
+          "labels_en": [
+            "Old human text",
+            "AI rewrite",
+            "Compare words"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "先找ChatGPT出現前、人寫的審稿意見。",
+              "en": "First, take review comments humans wrote before ChatGPT existed."
+            },
+            {
+              "zh": "再讓AI看過重點，把每篇重寫成AI版。",
+              "en": "Then have AI read the key points and rewrite each one."
+            },
+            {
+              "zh": "AI有些愛用的字，人寫的比較少見。",
+              "en": "AI favors some words that humans use less."
+            },
+            {
+              "zh": "新意見的用字更像哪一疊，就推測AI用得多不多。",
+              "en": "The more a new review's words match the AI pile, the more AI it likely used."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "發現一",
+          "heading_en": "FINDING 1",
+          "labels": [
+            "少用AI",
+            "多用AI"
+          ],
+          "labels_en": [
+            "Low AI use",
+            "High AI use"
+          ],
+          "values": [
+            8.45,
+            9.19
+          ],
+          "big_text": "多問不到1題",
+          "big_text_en": "Under 1 more question",
+          "lines": [
+            {
+              "zh": "同一篇論文裡，愛用AI的專家問得比較多。",
+              "en": "On the same paper, heavier AI users ask more questions."
+            },
+            {
+              "zh": "平均約九題多，少用AI的約八題半。",
+              "en": "About nine on average, versus about eight and a half."
+            },
+            {
+              "zh": "作者就得多回答一些問題。",
+              "en": "So authors have more to answer."
+            }
+          ]
+        },
+        {
+          "visual": "magnify",
+          "heading_zh": "撞題",
+          "heading_en": "OVERLAP",
+          "labels": [
+            "相似的問題"
+          ],
+          "labels_en": [
+            "Similar questions"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "再比同一篇的兩位專家。",
+              "en": "Next, compare two experts reviewing the same paper."
+            },
+            {
+              "zh": "一位問的，另一位有沒有也問過類似的？",
+              "en": "Did the other one ask something similar?"
+            },
+            {
+              "zh": "兩位都愛用AI的，這種撞題最多。",
+              "en": "Two heavy AI users overlapped the most."
+            },
+            {
+              "zh": "大約每一百題，多出五題左右。",
+              "en": "Roughly five more out of every hundred questions."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "提醒",
+          "heading_en": "CAVEAT",
+          "labels": [
+            "愛用AI",
+            "用字推測"
+          ],
+          "labels_en": [
+            "AI-heavy",
+            "Word-based guess"
+          ],
+          "values": [],
+          "big_text": "不能說是AI造成",
+          "big_text_en": "Not proof AI caused it",
+          "lines": [
+            {
+              "zh": "不過這是從用字推測，不是專家自己說用了AI。",
+              "en": "But it's a guess from word habits, not anyone admitting AI use."
+            },
+            {
+              "zh": "也只是兩件事一起出現，不能說是AI造成的。",
+              "en": "And the two just appear together, so we can't say AI caused it."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "人多，不一定看法多",
+          "big_text_en": "More people, not always more views",
+          "lines": [
+            {
+              "zh": "多找幾位專家，不一定多幾種看法。",
+              "en": "More experts doesn't always mean more angles."
+            },
+            {
+              "zh": "如果大家都靠AI，意見可能越來越像。",
+              "en": "If everyone leans on AI, opinions may converge."
+            },
+            {
+              "zh": "留言區有自我檢查，先收藏。",
+              "en": "There's a quick self-check in the comments. Save this."
+            }
+          ]
+        }
+      ],
+      "description_zh": "論文發表前會先請專家挑毛病。研究團隊看了一本科學期刊兩萬多篇論文的公開審稿紀錄，用字詞習慣估出哪些意見很像AI寫的。結果發現，愛用AI的專家問得比較多，兩位都愛用AI時，問的問題也更雷同。不過這是用字推測，不能說是AI造成。",
+      "description_en": "Journals ask several experts to review a paper so they bring different angles. Analyzing over 20,000 public review files from Nature Communications, researchers found that on the same paper, reviewers who used more AI asked more questions, but two such reviewers asked more similar ones. AI use is estimated from word habits, and the result is a correlation, not proof of cause.",
+      "hashtags": [
+        "AI審稿",
+        "同儕審查",
+        "大型語言模型",
+        "科學研究",
+        "行為解碼",
+        "PeerReview",
+        "AIinScience",
+        "LLM"
+      ],
+      "keep_zh": "下次試試：請人幫你看履歷或企劃時，加問一句「哪一個意見只有看過我這份內容才講得出來？」把通用的檢查和針對你的細節分開看。",
+      "keep_en": "Try this: when someone reviews your work, ask, 'Which of your comments could only come from reading my specific draft?' It separates generic checks from details about your work.",
+      "share_zh": "常拿AI幫忙審東西的朋友",
+      "share_en": "the friend who has AI review everything",
+      "method_summary": "The authors built a record of 652,900 pairs of reviewer questions and author responses from the published peer review files of 22,123 randomly sampled Nature Communications papers (2017-2025). An LLM was used to split files into rounds and reviewers and to pair each question with its response. To estimate AI use, they adapted a distributional maximum-likelihood method: reference corpora of human-written text came from 2,473 pre-2023 papers, and AI versions were made by having an LLM write full text from outlines of the originals. Separate references were built for reviewer comments and author responses. AI share was estimated per paper and per reviewer. Reviewer comments rose from about 5% before 2023 to 14.24% in 2025, while author responses stayed under 2%. Comparing reviewers within the same file (third versus first quartile of AI share), high-AI reviewers raised more first-round questions (9.19 vs 8.45). Question overlap between reviewers, measured with three semantic and three lexical similarity measures, was about 4 to 6 percentage points higher for pairs of high-AI reviewers than pairs of low-AI reviewers. Adding a third reviewer did not reduce overlap among high-AI panels. High-AI reviewers also leaned toward general criteria and wrote less positive first-round comments.",
+      "limitations": "The data come from one journal, and the set of papers with public review files changed in late 2022, so trends over time may partly reflect which papers are included. AI share is inferred from word patterns resembling LLM output; it cannot separate AI-written from AI-polished text and may miss edited AI use, especially in author responses. Reviewers who use more AI may differ in seniority or expertise, so the results are associations, not proof that AI caused the differences. Validation of the estimator was described as still in progress.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "用AI審論文，專家問的更像。",
+          "兩萬多篇論文的紀錄，怎麼看出誰用AI？"
+        ],
+        [
+          "論文發表前，會先請幾位專家挑毛病。",
+          "有一本科學期刊，把這些意見和回覆公開。",
+          "研究團隊把每個問題，配上作者的回答。"
+        ],
+        [
+          "先拿ChatGPT出現前，人寫的審稿意見。",
+          "再讓AI看重點，把每篇重寫一遍。",
+          "AI愛用的字，跟人常用的字不太一樣。",
+          "新意見的用字越像AI那一堆，越可能用了AI。"
+        ],
+        [
+          "同一篇論文，愛用AI的專家問得比較多。",
+          "平均約九題，少用AI的約八題半。",
+          "作者就得多回答一些問題。"
+        ],
+        [
+          "接著比較同一篇論文的兩位專家。",
+          "其中一位問的題，另一位有沒有也問？",
+          "兩位都愛用AI的，重複得最多。",
+          "大約每一百題，多出五題雷同。"
+        ],
+        [
+          "不過這是從用字習慣猜的，沒人承認用了AI。",
+          "而且兩件事只是同時出現，不能說是AI造成。"
+        ],
+        [
+          "專家變多，不一定角度變多。",
+          "如果大家都靠AI，意見可能越來越像。",
+          "小提醒在留言，先收藏。"
+        ]
+      ],
+      "icons": [
+        [],
+        [
+          "users",
+          "user-edit",
+          "file-text"
+        ],
+        [
+          "history",
+          "robot",
+          "search"
+        ],
+        [
+          "user",
+          "robot"
+        ],
+        [
+          "copy"
+        ],
+        [
+          "robot",
+          "question-mark"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 64.19,
+        "cover_offset_ms": 6400,
+        "tts": "gemini Achird"
+      },
+      "en": {
+        "file": "video_en.mp4",
+        "duration": 64.98,
+        "cover_offset_ms": 9064,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "i89jfxu40Kk",
+          "url": "https://youtube.com/shorts/i89jfxu40Kk"
+        }
+      },
+      "en": {}
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261213-asymmetric-rise-in-ai-use-during-reviewe",
+    "pick_reason": "A large-scale analysis of peer review texts shows AI use rising asymmetrically between reviewers and authors and shifting review content and diversity, which is a concrete, visual-friendly finding about real scholarly behavior. Signals: Notes say AI-in-everyday-decision topics have recently done well on the Chinese YouTube channel, and concrete findings with clear comparisons are preferred; this paper avoids recent episode topics."
+  },
+  {
     "episode": "20261212-when-asking-becomes-scarce-participation",
     "created": "2026-12-12T06:13:09+00:00",
     "paper": {
