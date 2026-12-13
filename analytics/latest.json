@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-12T15:59:34+00:00",
+ "collected_at": "2026-12-13T14:54:56+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 5,
-   "viewCount": 4029,
-   "videoCount": 83
+   "viewCount": 4247,
+   "videoCount": 84
   }
  },
  "notes": [
@@ -1146,7 +1146,7 @@
    "paper": "A prospective randomized study of patient-centered AI for clinical visit preparation",
    "created": "2026-11-02T17:25:26+00:00",
    "metrics": {
-    "views": 7,
+    "views": 8,
     "likes": 0,
     "comments": 0,
     "duration": "PT55S",
@@ -2212,7 +2212,7 @@
    "paper": "The Rebundling of Freelance Work in the AI Age",
    "created": "2026-11-15T06:13:01+00:00",
    "metrics": {
-    "views": 135,
+    "views": 136,
     "likes": 1,
     "comments": 1,
     "duration": "PT47S",
@@ -3934,7 +3934,7 @@
    "paper": "Resume optimization with large language models disrupts candidate rankings in recruitment",
    "created": "2026-12-07T06:10:33+00:00",
    "metrics": {
-    "views": 236,
+    "views": 234,
     "likes": 1,
     "comments": 1,
     "duration": "PT1M1S",
@@ -3998,7 +3998,7 @@
    "paper": "Interevent time distributions of team communication in online games",
    "created": "2026-12-08T06:12:45+00:00",
    "metrics": {
-    "views": 20,
+    "views": 23,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M3S",
@@ -4062,15 +4062,15 @@
    "paper": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
    "created": "2026-12-09T06:12:20+00:00",
    "metrics": {
-    "views": 37,
-    "likes": 0,
+    "views": 54,
+    "likes": 1,
     "comments": 1,
     "duration": "PT58S",
     "privacy": "public",
     "published": "2026-12-09T11:03:41Z",
-    "estimatedMinutesWatched": 5,
-    "averageViewDuration": 25,
-    "averageViewPercentage": 44.42,
+    "estimatedMinutesWatched": 6,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 42.95,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4126,12 +4126,17 @@
    "paper": "User Signals Transfer Across Platforms: A Cross-Platform Study of Reposting Prediction on Bluesky and X",
    "created": "2026-12-10T06:12:21+00:00",
    "metrics": {
-    "views": 11,
+    "views": 9,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M7S",
     "privacy": "public",
-    "published": "2026-12-10T11:03:32Z"
+    "published": "2026-12-10T11:03:32Z",
+    "estimatedMinutesWatched": 3,
+    "averageViewDuration": 45,
+    "averageViewPercentage": 68.32,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4185,7 +4190,7 @@
    "paper": "Repeated Contact with Peripheral News Domains: Semantic Diversity and Persistent Interest Formation",
    "created": "2026-12-11T06:10:10+00:00",
    "metrics": {
-    "views": 50,
+    "views": 96,
     "likes": 0,
     "comments": 1,
     "duration": "PT53S",
@@ -4234,6 +4239,26 @@
   },
   {
    "kind": "short",
+   "episode": "20261213-asymmetric-rise-in-ai-use-during-reviewe",
+   "title": "When Reviewers Use AI: More Questions, Less Variety",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "youtube",
+   "id": "i89jfxu40Kk",
+   "url": "https://youtube.com/shorts/i89jfxu40Kk",
+   "paper": "Asymmetric rise in AI use during reviewer-author exchanges and shifts in peer review content and diversity",
+   "created": "2026-12-13T06:08:53+00:00",
+   "metrics": {
+    "views": 45,
+    "likes": 1,
+    "comments": 1,
+    "duration": "PT1M5S",
+    "privacy": "public",
+    "published": "2026-12-13T11:04:00Z"
+   }
+  },
+  {
+   "kind": "short",
    "episode": "20261212-when-asking-becomes-scarce-participation",
    "title": "I Ask AI First. Do Forums Still Get Questions?",
    "lang": "zh",
@@ -4244,8 +4269,8 @@
    "paper": "When Asking Becomes Scarce: Participation, Trust, and Governance in Online Knowledge Communities after Generative AI",
    "created": "2026-12-12T06:13:09+00:00",
    "metrics": {
-    "views": 60,
-    "likes": 1,
+    "views": 414,
+    "likes": 6,
     "comments": 1,
     "duration": "PT1M1S",
     "privacy": "public",
