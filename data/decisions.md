@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-14
+
+- **短影音 Short** · [先看別人的答案，大家還猜得準嗎？ / When Many People Copy the Shown Answer, the Crowd Gets Worse](https://youtube.com/shorts/JisJ0-14x6Y)
+  - 論文 Paper: [Social influence and collective wisdom in sequential estimation](https://arxiv.org/abs/2612.17048) (arXiv cs.SI)
+  - 為什麼 Why: A theory-driven study of how the aggregate signal shown to people shapes collective wisdom in sequential estimation, with a visual 3-4 step story: people see others' guesses, then adjust their own. It is about everyday online behavior and has a clear, potentially surprising finding. Signals: Notes favor relatable everyday decision topics with a clear comparison, and this one fits without repeating recent episode themes.
+
 ## 2026-12-13
 
 - **短影音 Short** · [愛用AI審論文，專家問題更雷同 / When Reviewers Use AI: More Questions, Less Variety](https://youtube.com/shorts/i89jfxu40Kk)

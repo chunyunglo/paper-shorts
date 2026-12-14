@@ -17307,5 +17307,336 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261212-when-asking-becomes-scarce-participation",
     "pick_reason": "A computational analysis of how question-asking communities changed after generative AI arrived, a concrete and relatable behavior shift that is easy to show in a few visual steps. Signals: Notes say AI-in-daily-life topics have recently drawn more views than abstract mechanism topics, and this paper avoids the recent episode topics."
+  },
+  {
+    "episode": "20261214-social-influence-and-collective-wisdom-i",
+    "created": "2026-12-14T06:15:06+00:00",
+    "paper": {
+      "id": "arxiv:2612.17048",
+      "title": "Social influence and collective wisdom in sequential estimation",
+      "abstract": "Social influence is widely believed to undermine collective wisdom in sequential decision making, yet so far we lack a theoretical account of when it does so in estimation settings. Here, we develop a general framework for studying how the aggregate signal shown to people affects the accumulation of collective wisdom in sequential estimation. We prove that social systems displaying the mean of previous responses converge to a unique equilibrium, and collective performance is no worse than if people answered independently. By contrast, social systems displaying the median are path-dependent with a continuum of possible equilibria, the size of which depends only on the proportion of people who copy the signal. We test a set of new predictions for social systems displaying the median using data from a large-scale experiment on crowd wisdom covering 399 estimation tasks. We find that in settings where many people copy the observed median, the social system converges quickly to an equilibrium response and collective performance deteriorates substantially compared with independent responses. We then propose a simple correction that preserves both the social signal and collective performance, namely excluding from the displayed signal the responses of people who simply copied the signal. Our framework allows for arbitrary continuous rules by which people combine their own belief with the social signal and can be extended to other aggregation metrics.",
+      "authors": [
+        "Marina Kontalexi",
+        "Alexandros Gelastopoulos",
+        "Pantelis P. Analytis"
+      ],
+      "venue": "arXiv cs.SI",
+      "url": "https://arxiv.org/abs/2612.17048",
+      "pdf_url": "https://arxiv.org/pdf/2612.17048v1",
+      "doi": null,
+      "published": "2026-12-10",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "先看到別人的答案，大家猜得還準嗎？",
+      "answer_zh": "很多人直接照抄時，大家猜的答案就會變不準。",
+      "title_zh": "先看別人的答案，大家還猜得準嗎？",
+      "title_en": "When Many People Copy the Shown Answer, the Crowd Gets Worse",
+      "paper_title_zh": "循序估計中的社會影響與集體智慧",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "開場",
+          "heading_en": "HOOK",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "你會照抄嗎？",
+          "big_text_en": "Would you copy?",
+          "lines": [
+            {
+              "zh": "先看到大家的答案，你會照抄嗎？",
+              "en": "If you saw everyone's answer first, would you copy it?"
+            },
+            {
+              "zh": "輪流猜答案、先看前面的中間值，結果會怎樣？",
+              "en": "A crowd guesses in turn, each seeing the middle answer so far. What happens?"
+            }
+          ]
+        },
+        {
+          "visual": "paper",
+          "heading_zh": "論文",
+          "heading_en": "THE PAPER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "丹麥南丹麥大學團隊做的研究。",
+              "en": "From a University of Southern Denmark team."
+            }
+          ]
+        },
+        {
+          "visual": "experiment",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "自己猜",
+            "先看別人"
+          ],
+          "labels_en": [
+            "Guess alone",
+            "See others"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "資料來自一個大型網路測驗，有幾百題估計題。",
+              "en": "The data come from a huge online quiz with hundreds of estimation questions."
+            },
+            {
+              "zh": "像菠菜有多少熱量、這棟樓哪年蓋的。",
+              "en": "Like how many calories are in spinach, or what year a building went up."
+            },
+            {
+              "zh": "一組人各自猜；另一組輪流猜，先看前面的中間值。",
+              "en": "One group guessed alone. Another guessed in turn, seeing the middle answer so far."
+            },
+            {
+              "zh": "把大家的答案從小排到大，取正中間那個。",
+              "en": "Line answers up smallest to biggest; the middle one is it."
+            }
+          ]
+        },
+        {
+          "visual": "magnify",
+          "heading_zh": "數照抄",
+          "heading_en": "COUNT COPIERS",
+          "labels": [
+            "一模一樣"
+          ],
+          "labels_en": [
+            "Exact copies"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "他們數有多少人，填的剛好等於看到的答案。",
+              "en": "They counted who typed exactly the answer they were shown."
+            },
+            {
+              "zh": "這些人，就當成照抄。",
+              "en": "Those people were treated as copiers."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "為何卡住",
+          "heading_en": "WHY STUCK",
+          "labels": [
+            "答案",
+            "中間值",
+            "照抄的人"
+          ],
+          "labels_en": [
+            "Answers",
+            "Middle value",
+            "Copiers"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "照抄的人多，很多人寫的數字完全一樣。",
+              "en": "When many copy, lots of people write the exact same number."
+            },
+            {
+              "zh": "一堆一模一樣的答案，就卡在正中間。",
+              "en": "A pile of identical answers sits right in the middle."
+            },
+            {
+              "zh": "後面幾個人寫不同的數，也推不動它。",
+              "en": "So a few people writing something else can't move it."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [
+            "少人照抄",
+            "多人照抄"
+          ],
+          "labels_en": [
+            "Few copy",
+            "Many copy"
+          ],
+          "values": [],
+          "big_text": "越抄越不準",
+          "big_text_en": "More copying, worse",
+          "lines": [
+            {
+              "zh": "結果：照抄的人少，答案和各自猜差不多。",
+              "en": "Where few people copied, the crowd did about as well as guessing alone."
+            },
+            {
+              "zh": "照抄的人多，答案很快定住，常常離真相更遠。",
+              "en": "Where many copied, answers locked in fast, often further from the truth."
+            }
+          ]
+        },
+        {
+          "visual": "crowd",
+          "heading_zh": "但要注意",
+          "heading_en": "A CAVEAT",
+          "labels": [
+            "愛抄的題目",
+            "少抄的題目"
+          ],
+          "labels_en": [
+            "Copy-heavy",
+            "Copy-light"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "但有的題目大家愛抄，有的不愛抄。",
+              "en": "But some kinds of questions get copied a lot, others hardly at all."
+            },
+            {
+              "zh": "研究只是比較它們，沒有叫人去抄。",
+              "en": "The study just compared them; nobody was told to copy."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "先猜，再看",
+          "big_text_en": "Guess first, then look",
+          "lines": [
+            {
+              "zh": "你照抄，就少了一個獨立的判斷。",
+              "en": "When you copy, the crowd loses one independent judgment."
+            },
+            {
+              "zh": "留言區有一句問自己的話，先收藏。",
+              "en": "There's a question to ask yourself in the comments. Save this."
+            }
+          ]
+        }
+      ],
+      "description_zh": "一群人輪流猜答案，每個人都先看到目前的中間答案。如果很多人直接照抄，大家的答案會很快定住，常常離真相更遠。這是比較不同題目得來的結果，不是叫人去照抄。置頂留言有一個問題，可以問問自己。",
+      "description_en": "If you saw everyone's answer first, would you copy it? Using data from a large online estimation quiz, this study looks at what happens to a crowd's guesses when many people copy the displayed middle answer. Where more people copied, the answers locked in faster and often drifted further from the truth. This is a pattern across question types, not proof that any single copy does harm.",
+      "hashtags": [
+        "群眾智慧",
+        "社會影響",
+        "從眾",
+        "行為科學",
+        "WisdomOfCrowds",
+        "SocialInfluence",
+        "Herding",
+        "BehaviorDecoded"
+      ],
+      "keep_zh": "自我檢查：下次跟大家一起猜數字、估價或接龍前，先問自己：我寫這個答案，是真的這樣想，還是只因為前面的人都這樣寫？",
+      "keep_en": "Self-check: before you join a group guess, a price estimate or a chain of replies, ask yourself: is this really my answer, or am I writing it just because everyone before me did?",
+      "share_zh": "常在群組跟著接龍的朋友",
+      "share_en": "the friend who always follows the group's answer",
+      "method_summary": "The paper is mainly a theory paper with an empirical test. The authors build a model of sequential estimation in which each person sees a summary of earlier answers, either the mean or the median. Some people copy the displayed value exactly; the rest blend their own belief with it. They prove that when the mean is shown, the system converges to one point, the mean of people's own beliefs, so long-run accuracy is no worse than independent guessing. When the median is shown, copied answers pile up at the displayed value, so the system is path-dependent: it can settle anywhere in an interval whose size depends only on the share of copiers. They then reanalyze a large public experiment (Simoiu et al.) with 399 estimation questions in 20 domains and about 99,662 responses, split between a control condition (independent answers) and a condition showing the running median. Copying was measured as the share of answers exactly equal to the displayed median. Across domains, more copying went with worse crowd accuracy relative to control, faster convergence, and more dependence on the first few answers. Simulations suggest that excluding copied answers from the displayed median restores a single equilibrium.",
+      "limitations": "The copying rate is inferred from exact matches, which may include people who coincidentally held that belief. The link between copying and worse accuracy is a pattern across 20 question domains, not a randomized manipulation of copying, and the domain-level result rests on only 20 points. The model assumes that copying is unrelated to a person's own belief; if better-informed people copy less, social influence could even help. The proposed fix of excluding copiers was shown in simulation, not tested on real participants.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "先看到別人的答案，你會照抄嗎？",
+          "一群人輪流猜，每人都先看到目前的中間答案。會怎樣？"
+        ],
+        [
+          "這是南丹麥大學團隊的分析。"
+        ],
+        [
+          "資料來自大型線上問答，幾百道估計題。",
+          "像菠菜的熱量，或某棟建築哪年蓋的。",
+          "一組自己猜；另一組輪流猜，先看中間答案。",
+          "答案從小排到大，站正中間的就是。"
+        ],
+        [
+          "研究團隊數誰填的答案，跟看到的一模一樣。",
+          "這些人就當作是照抄。"
+        ],
+        [
+          "很多人照抄，就會冒出一堆一模一樣的數字。",
+          "這一疊剛好堆在正中間。",
+          "少數人猜得不一樣，也擠不開它。"
+        ],
+        [
+          "照抄的人少，大家猜得跟各自猜差不多。",
+          "照抄的人多，答案很快定住，常離真相更遠。"
+        ],
+        [
+          "不過，有些題目大家特別愛抄，有些幾乎沒人抄。",
+          "研究只是拿這些題目來比，沒有叫誰去抄。"
+        ],
+        [
+          "照抄的時候，大家就少了一個獨立判斷。",
+          "置頂留言有一題，問問自己，先收藏。"
+        ]
+      ],
+      "icons": [
+        [],
+        [],
+        [
+          "user",
+          "users"
+        ],
+        [
+          "copy"
+        ],
+        [
+          "list-numbers",
+          "chart-histogram",
+          "copy"
+        ],
+        [
+          "user",
+          "users-group"
+        ],
+        [
+          "users"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 57.63,
+        "cover_offset_ms": 7665,
+        "tts": "gemini Achird"
+      },
+      "en": {
+        "file": "video_en.mp4",
+        "duration": 64.18,
+        "cover_offset_ms": 9131,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "JisJ0-14x6Y",
+          "url": "https://youtube.com/shorts/JisJ0-14x6Y"
+        }
+      },
+      "en": {}
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261214-social-influence-and-collective-wisdom-i",
+    "pick_reason": "A theory-driven study of how the aggregate signal shown to people shapes collective wisdom in sequential estimation, with a visual 3-4 step story: people see others' guesses, then adjust their own. It is about everyday online behavior and has a clear, potentially surprising finding. Signals: Notes favor relatable everyday decision topics with a clear comparison, and this one fits without repeating recent episode themes."
   }
 ]
