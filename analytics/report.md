@@ -1,17 +1,17 @@
 # Channel analytics 頻道數據
 
-Updated 2026-12-14T16:15:31+00:00
+Updated 2026-12-15T20:49:07+00:00
 
 ```
-Collected 2026-12-14T16:15:31+00:00
-YouTube channel: 6 subscribers, 5116 total views, 85 videos
+Collected 2026-12-15T20:49:07+00:00
+YouTube channel: 6 subscribers, 5446 total views, 86 videos
 Note: instagram: no insights returned (token may lack the insights permission)
 Note: threads: no insights returned (token may lack the insights permission)
 Note: every short and talk show has one comment from us (the paper citation), and our replies to viewers count too, so comment counts overstate viewer comments; likes may include our own.
 
-short on youtube: 84 posts, average 61 views
-  by language: zh 92, en 17, pt 10
-  - 831 views, 6 likes, 1 comments | zh | I Ask AI First. Do Forums Still Get Questions?
+short on youtube: 85 posts, average 63 views
+  by language: zh 94, en 17, pt 10
+  - 808 views, 6 likes, 1 comments, avg watched 92%, +0 subs | zh | I Ask AI First. Do Forums Still Get Questions?
   - 387 views, 0 likes, 1 comments, avg watched 36%, +1 subs | zh | Talking Someone Out of a Conspiracy: Facts or Feelings?
   - 320 views, 0 likes, 0 comments, avg watched 60%, +0 subs | zh | Higher Speeding Fines: Would You Actually Slow Down?
   - 303 views, 2 likes, 1 comments, avg watched 36%, +0 subs | zh | Same Kinds of Celebrities, Different Names Worldwide
@@ -89,19 +89,21 @@ Written 2026-12-11
 
 | kind | platform | lang | views | likes | comments | title |
 |---|---|---|---|---|---|---|
-| short | youtube | zh | 831 | 6 | 1 | [I Ask AI First. Do Forums Still Get Questions?](https://youtube.com/shorts/ozzREq170YQ) |
+| short | youtube | zh | 808 | 6 | 1 | [I Ask AI First. Do Forums Still Get Questions?](https://youtube.com/shorts/ozzREq170YQ) |
 | short | youtube | zh | 387 | 0 | 1 | [Talking Someone Out of a Conspiracy: Facts or Feelings?](https://youtube.com/shorts/mNU27zRj9dE) |
 | short | youtube | zh | 320 | 0 | 0 | [Higher Speeding Fines: Would You Actually Slow Down?](https://youtube.com/shorts/POTOBQr_nwE) |
 | short | youtube | zh | 303 | 2 | 1 | [Same Kinds of Celebrities, Different Names Worldwide](https://youtube.com/shorts/av9N7K4LIu4) |
 | short | youtube | zh | 234 | 1 | 1 | [When Everyone Uses AI on Resumes, Rankings Reshuffle](https://youtube.com/shorts/u1qGpeaFTIU) |
-| short | youtube | zh | 226 | 2 | 1 | [When Reviewers Use AI: More Questions, Less Variety](https://youtube.com/shorts/i89jfxu40Kk) |
+| short | youtube | zh | 216 | 3 | 1 | [When Many People Copy the Shown Answer, the Crowd Gets Worse](https://youtube.com/shorts/JisJ0-14x6Y) |
+| short | youtube | zh | 213 | 2 | 1 | [When Reviewers Use AI: More Questions, Less Variety](https://youtube.com/shorts/i89jfxu40Kk) |
 | short | youtube | zh | 182 | 0 | 1 | [Skating Judges: Taste or Strategy?](https://youtube.com/shorts/o4YTFOy84dc) |
 | short | youtube | zh | 152 | 0 | 1 | [Does Seeing the Other Side Make You More Moderate?](https://youtube.com/shorts/YpHckZ_TXxU) |
-| short | youtube | zh | 136 | 1 | 1 | [Why AI-Related Freelance Jobs Come With Bigger Budgets](https://youtube.com/shorts/fXQwLOq2XKo) |
+| short | youtube | zh | 137 | 1 | 1 | [Why AI-Related Freelance Jobs Come With Bigger Budgets](https://youtube.com/shorts/fXQwLOq2XKo) |
 | short | youtube | zh | 130 | 1 | 1 | [Seen as AI, You Get a Smaller Share](https://youtube.com/shorts/c9S6CDi9wTY) |
-| short | youtube | zh | 116 | 0 | 0 | [Jobs Dropped the Degree. So Who Got Hired?](https://youtube.com/shorts/pwq_zfcaHyw) |
+| short | youtube | zh | 117 | 0 | 0 | [Jobs Dropped the Degree. So Who Got Hired?](https://youtube.com/shorts/pwq_zfcaHyw) |
 | short | youtube | zh | 109 | 0 | 1 | [Can an AI Chat Cool Conspiracy Theories as They Spread?](https://youtube.com/shorts/REVfJB0z25o) |
 | short | youtube | zh | 108 | 0 | 0 | [Chat With AI Before You Argue? The Debate Got Better](https://youtube.com/shorts/LQQu8Wod-wA) |
+| short | youtube | zh | 97 | 0 | 1 | [News Hoppers Narrowed More Than News Returners](https://youtube.com/shorts/dIZEEq7Yxr4) |
 | short | youtube | en | 88 | 0 | 1 | [Talking Someone Out of a Conspiracy: Facts or Feelings?](https://youtube.com/shorts/dBHNZqPBrDY) |
 | short | youtube | en | 86 | 1 | 1 | [Skating Judges: Taste or Strategy?](https://youtube.com/shorts/K3-GSDT_iFA) |
 | short | youtube | zh | 78 | 0 | 1 | [Do You Trust the CDC? It Tracked Who Wore Masks](https://youtube.com/shorts/RX7_DlP9JNA) |
@@ -111,13 +113,11 @@ Written 2026-12-11
 | short | youtube | zh | 58 | 0 | 1 | [Did Taylor Swift's Endorsement Move Her Fans?](https://youtube.com/shorts/gv3GDb-S1sI) |
 | short | youtube | zh | 55 | 1 | 0 | [When Politicians Lean on the Fed, Do Markets Listen?](https://youtube.com/shorts/dLVVioAFTVQ) |
 | short | youtube | zh | 54 | 0 | 1 | [Ask AI Who to Vote For? Helpful, but Biased](https://youtube.com/shorts/8MspMjmnN2I) |
-| short | youtube | zh | 53 | 1 | 1 | [Tweets About Eight Groups Used More Negative Words](https://youtube.com/shorts/FI2m-VNNAA0) |
-| short | youtube | zh | 53 | 1 | 1 | [When Many People Copy the Shown Answer, the Crowd Gets Worse](https://youtube.com/shorts/JisJ0-14x6Y) |
 | short | youtube | zh | 52 | 0 | 0 | [Asking AI Before a Doctor Visit: Does It Help?](https://youtube.com/shorts/b0vIKagxvLU) |
 | short | youtube | zh | 52 | 0 | 0 | [Could a Heat Wave Change Your Vote?](https://youtube.com/shorts/AwrHfLLPPuM) |
+| short | youtube | zh | 52 | 1 | 1 | [Tweets About Eight Groups Used More Negative Words](https://youtube.com/shorts/FI2m-VNNAA0) |
 | short | youtube | zh | 47 | 0 | 1 | [Walkable Streets, Happier Tweets: A Threshold](https://youtube.com/shorts/UddHuDXQ6LQ) |
 | short | youtube | en | 46 | 0 | 1 | [ChatGPT-Style Words Rose Unevenly Across Q&A Sites](https://youtube.com/shorts/9YqlSgSTGSs) |
-| short | youtube | zh | 44 | 0 | 1 | [News Hoppers Narrowed More Than News Returners](https://youtube.com/shorts/dIZEEq7Yxr4) |
 | short | youtube | zh | 42 | 0 | 1 | [Opposite Bets, Similar Big Bettors](https://youtube.com/shorts/jzh8LyDv9IU) |
 | short | youtube | zh | 40 | 0 | 2 | [Where Workers Overlap, Firms Trade More](https://youtube.com/shorts/GfaUa2x3cvU) |
 | short | youtube | zh | 38 | 0 | 1 | [Likes, Rank or Politics: What Makes You Click the News?](https://youtube.com/shorts/SaCTPTjhoT0) |
@@ -126,11 +126,12 @@ Written 2026-12-11
 | short | youtube | zh | 34 | 1 | 0 | [Your Chatbot Questions May Already Pick a Side](https://youtube.com/shorts/Ojva2O77_q0) |
 | short | youtube | zh | 33 | 0 | 0 | [AI Wrote the Petitions. Did They Win More?](https://youtube.com/shorts/xnKYllQJ9Ec) |
 | short | youtube | zh | 33 | 0 | 1 | [Same Transit Share, 12% More Driving in Madrid](https://youtube.com/shorts/lIv2PlUnz4E) |
+| short | youtube | zh | 32 | 1 | 1 | [50,000 Proverbs Analyzed: Advice Leans Careful, Honest](https://youtube.com/shorts/HzKX0d7_aTw) |
 | short | youtube | zh | 31 | 0 | 1 | [Fox Attacks Most, Yet Praises Its Own Even More](https://youtube.com/shorts/lVgjo-hfeVU) |
-| short | youtube | zh | 31 | 0 | 1 | [50,000 Proverbs Analyzed: Advice Leans Careful, Honest](https://youtube.com/shorts/HzKX0d7_aTw) |
 | short | youtube | en | 30 | 0 | 1 | [Do You Trust the CDC? It Tracked Who Wore Masks](https://youtube.com/shorts/HQ2eUSb7yqI) |
 | short | youtube | en | 30 | 0 | 1 | [Opposite Bets, Similar Big Bettors](https://youtube.com/shorts/ZjTGCaua4oc) |
 | short | youtube | en | 28 | 0 | 1 | [Why AI-Related Freelance Jobs Come With Bigger Budgets](https://youtube.com/shorts/JEuV5Sitkos) |
+| short | youtube | zh | 27 | 0 | 1 | [Ask AI First on Homework? Students Felt Less Sure](https://youtube.com/shorts/cRXS-YQl5HU) |
 | short | youtube | zh | 25 | 0 | 0 | [You vs. the Algorithm: Who Knows Your Taste Better?](https://youtube.com/shorts/gV6yitxMhIE) |
 | short | youtube | zh | 25 | 0 | 1 | [Reading Challenge: December Books Got Shorter on Average](https://youtube.com/shorts/VUsm7vAAsz4) |
 | short | youtube | zh | 24 | 0 | 0 | [Strangers Bet on Your Goals, a Bit Too Hopefully](https://youtube.com/shorts/rM83WVFkW5U) |

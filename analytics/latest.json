@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-14T16:15:31+00:00",
+ "collected_at": "2026-12-15T20:49:07+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 6,
-   "viewCount": 5116,
-   "videoCount": 85
+   "viewCount": 5446,
+   "videoCount": 86
   }
  },
  "notes": [
@@ -330,13 +330,13 @@
    "paper": "Decredentialed jobs and upward mobility among non-college workers in the USA",
    "created": "2026-10-27T08:26:36+00:00",
    "metrics": {
-    "views": 116,
+    "views": 117,
     "likes": 0,
     "comments": 0,
     "duration": "PT52S",
     "privacy": "public",
     "published": "2026-10-27T11:04:42Z",
-    "estimatedMinutesWatched": 12,
+    "estimatedMinutesWatched": 13,
     "averageViewDuration": 22,
     "averageViewPercentage": 42.52,
     "shares": 0,
@@ -2212,7 +2212,7 @@
    "paper": "The Rebundling of Freelance Work in the AI Age",
    "created": "2026-11-15T06:13:01+00:00",
    "metrics": {
-    "views": 136,
+    "views": 137,
     "likes": 1,
     "comments": 1,
     "duration": "PT47S",
@@ -3385,15 +3385,15 @@
    "paper": "Proverbs As A Window On Collective Prescriptions",
    "created": "2026-11-27T06:10:15+00:00",
    "metrics": {
-    "views": 31,
-    "likes": 0,
+    "views": 32,
+    "likes": 1,
     "comments": 1,
     "duration": "PT1M19S",
     "privacy": "public",
     "published": "2026-11-27T11:03:45Z",
     "estimatedMinutesWatched": 2,
-    "averageViewDuration": 16,
-    "averageViewPercentage": 21.36,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 19.44,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4062,7 +4062,7 @@
    "paper": "When \"We\" talk about \"Them\": Linguistic framing of social groups on Twitter",
    "created": "2026-12-09T06:12:20+00:00",
    "metrics": {
-    "views": 53,
+    "views": 52,
     "likes": 1,
     "comments": 1,
     "duration": "PT58S",
@@ -4190,15 +4190,15 @@
    "paper": "Repeated Contact with Peripheral News Domains: Semantic Diversity and Persistent Interest Formation",
    "created": "2026-12-11T06:10:10+00:00",
    "metrics": {
-    "views": 44,
+    "views": 97,
     "likes": 0,
     "comments": 1,
     "duration": "PT53S",
     "privacy": "public",
     "published": "2026-12-11T11:03:31Z",
-    "estimatedMinutesWatched": 2,
-    "averageViewDuration": 8,
-    "averageViewPercentage": 15.939999999999998,
+    "estimatedMinutesWatched": 12,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 47.04,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4254,12 +4254,17 @@
    "paper": "Asymmetric rise in AI use during reviewer-author exchanges and shifts in peer review content and diversity",
    "created": "2026-12-13T06:08:53+00:00",
    "metrics": {
-    "views": 226,
+    "views": 213,
     "likes": 2,
     "comments": 1,
     "duration": "PT1M5S",
     "privacy": "public",
-    "published": "2026-12-13T11:04:00Z"
+    "published": "2026-12-13T11:04:00Z",
+    "estimatedMinutesWatched": 125,
+    "averageViewDuration": 95,
+    "averageViewPercentage": 147.21,
+    "shares": 1,
+    "subscribersGained": 1
    }
   },
   {
@@ -4274,12 +4279,17 @@
    "paper": "When Asking Becomes Scarce: Participation, Trust, and Governance in Online Knowledge Communities after Generative AI",
    "created": "2026-12-12T06:13:09+00:00",
    "metrics": {
-    "views": 831,
+    "views": 808,
     "likes": 6,
     "comments": 1,
     "duration": "PT1M1S",
     "privacy": "public",
-    "published": "2026-12-12T11:04:02Z"
+    "published": "2026-12-12T11:04:02Z",
+    "estimatedMinutesWatched": 307,
+    "averageViewDuration": 56,
+    "averageViewPercentage": 91.99,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4294,12 +4304,32 @@
    "paper": "Social influence and collective wisdom in sequential estimation",
    "created": "2026-12-14T06:15:06+00:00",
    "metrics": {
-    "views": 53,
-    "likes": 1,
+    "views": 216,
+    "likes": 3,
     "comments": 1,
     "duration": "PT58S",
     "privacy": "public",
     "published": "2026-12-14T11:03:41Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261215-when-do-students-turn-to-genai-help-seek",
+   "title": "Ask AI First on Homework? Students Felt Less Sure",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "youtube",
+   "id": "cRXS-YQl5HU",
+   "url": "https://youtube.com/shorts/cRXS-YQl5HU",
+   "paper": "When Do Students Turn to GenAI? Help-Seeking, Independent Effort, and Learning Practices in Computing Education",
+   "created": "2026-12-15T06:16:19+00:00",
+   "metrics": {
+    "views": 27,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT1M3S",
+    "privacy": "public",
+    "published": "2026-12-15T11:03:34Z"
    }
   },
   {
