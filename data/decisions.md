@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-15
+
+- **短影音 Short** · [作業先問AI的人，自評比較沒自信 / Ask AI First on Homework? Students Felt Less Sure](https://youtube.com/shorts/cRXS-YQl5HU)
+  - 論文 Paper: [When Do Students Turn to GenAI? Help-Seeking, Independent Effort, and Learning Practices in Computing Education](https://arxiv.org/abs/2612.20604) (arXiv cs.HC)
+  - 為什麼 Why: A survey-based study of how computing students decide when to turn to GenAI versus working independently. It is relatable to school life, though the method is less computational than some other candidates. Signals: Notes suggest alternating AI-in-daily-decisions topics with non-AI ones, and AI-and-everyday-choice topics have recently done well on the Chinese YouTube channel; recent episodes avoided student GenAI help-seeking.
+
 ## 2026-12-14
 
 - **短影音 Short** · [先看別人的答案，大家還猜得準嗎？ / When Many People Copy the Shown Answer, the Crowd Gets Worse](https://youtube.com/shorts/JisJ0-14x6Y)

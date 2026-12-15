@@ -17638,5 +17638,331 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261214-social-influence-and-collective-wisdom-i",
     "pick_reason": "A theory-driven study of how the aggregate signal shown to people shapes collective wisdom in sequential estimation, with a visual 3-4 step story: people see others' guesses, then adjust their own. It is about everyday online behavior and has a clear, potentially surprising finding. Signals: Notes favor relatable everyday decision topics with a clear comparison, and this one fits without repeating recent episode themes."
+  },
+  {
+    "episode": "20261215-when-do-students-turn-to-genai-help-seek",
+    "created": "2026-12-15T06:16:19+00:00",
+    "paper": {
+      "id": "arxiv:2612.20604",
+      "title": "When Do Students Turn to GenAI? Help-Seeking, Independent Effort, and Learning Practices in Computing Education",
+      "abstract": "Generative AI (GenAI) is increasingly used by computing students for academic support, raising concerns about independent problem-solving, peer learning, and institutional practices. This study examines how undergraduate computing students in Bangladesh integrate GenAI into their learning and how help-seeking patterns and academic conditions shape its use. We employed a sequential explanatory mixed-methods design, combining a survey across 11 public and private universities with follow-up interviews. Students who turned to GenAI as their first step on assignments reported lower confidence in working independently, greater perceived skill weakening, and more minimal-change copying than those who attempted tasks independently first. Interviews further revealed a shift from conceptual assistance during less demanding periods to shortcut-oriented use under clustered deadlines. Students also described changes in peer learning and mentoring, while unclear course policies and output-focused assessment shaped their use of GenAI. Although students valued GenAI as an accessible learning resource, they expressed support for more structured pedagogical integration. Drawing on these findings, we propose a conceptual, low-cost framework that aligns AI availability with learning and assessment contexts to support independent reasoning while retaining the educational benefits of GenAI.",
+      "authors": [
+        "Shajnin Haque Aishy",
+        "Sajjad Ullah",
+        "Ajwad Anwar",
+        "Jannatun Noor"
+      ],
+      "venue": "arXiv cs.HC",
+      "url": "https://arxiv.org/abs/2612.20604",
+      "pdf_url": "https://arxiv.org/pdf/2612.20604v1",
+      "doi": null,
+      "published": "2026-12-13",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "寫作業第一步就問AI，我會不會變弱？",
+      "answer_zh": "作業先問AI的人，比較沒自信靠自己，也更常照抄。",
+      "title_zh": "作業先問AI的人，自評比較沒自信",
+      "title_en": "Ask AI First on Homework? Students Felt Less Sure",
+      "paper_title_zh": "學生何時求助生成式AI？運算教育中的求助、獨立努力與學習習慣",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "答案",
+          "heading_en": "THE ANSWER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "自評較沒自信",
+          "big_text_en": "Say they feel less sure",
+          "lines": [
+            {
+              "zh": "先問AI的學生，說自己比較沒自信",
+              "en": "Students who ask AI first say they feel less sure."
+            },
+            {
+              "zh": "孟加拉八十位資工系學生的問卷，怎麼看出來？",
+              "en": "How could a survey of 80 Bangladeshi computing students show that?"
+            }
+          ]
+        },
+        {
+          "visual": "survey",
+          "heading_zh": "問卷",
+          "heading_en": "THE SURVEY",
+          "labels": [
+            "自己先試",
+            "先問AI"
+          ],
+          "labels_en": [
+            "Try it myself",
+            "Ask AI first"
+          ],
+          "values": [],
+          "big_text": "新作業，第一步做什麼？",
+          "big_text_en": "New assignment: your first step?",
+          "lines": [
+            {
+              "zh": "他們問資工系大學生：拿到新作業，第一步做什麼？",
+              "en": "They asked computing students: what's your first step on a new assignment?"
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "第一步",
+          "heading_en": "FIRST STEP",
+          "labels": [
+            "自己試",
+            "看筆記",
+            "上網搜",
+            "問AI"
+          ],
+          "labels_en": [
+            "Try alone",
+            "Lecture notes",
+            "Search online",
+            "Ask AI"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "有人一拿到作業，就先打開AI聊天機器人",
+              "en": "Some students open an AI chatbot the moment they get an assignment."
+            },
+            {
+              "zh": "這樣的人，大概每五個就有一個",
+              "en": "That was about one student in five."
+            },
+            {
+              "zh": "其他人沒有先問AI",
+              "en": "Everyone else did something other than ask AI first."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [
+            "先問AI",
+            "其他做法"
+          ],
+          "labels_en": [
+            "AI first",
+            "Anything else"
+          ],
+          "values": [],
+          "big_text": "比較沒自信",
+          "big_text_en": "Less confident",
+          "lines": [
+            {
+              "zh": "學生要回答同不同意幾句話，比如：",
+              "en": "Students rated how much they agreed with statements, like:"
+            },
+            {
+              "zh": "「沒有AI，我有信心自己解題。」",
+              "en": "\"Without AI, I'm confident I can solve problems myself.\""
+            },
+            {
+              "zh": "先問AI的人，比較不同意這句",
+              "en": "AI-first students agreed less with that."
+            },
+            {
+              "zh": "也更常說自己程式能力變差，還常照抄AI",
+              "en": "They more often said their coding got worse, and copied AI more."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "關鍵",
+          "heading_en": "THE KEY",
+          "labels": [
+            "第一步",
+            "每週用幾天"
+          ],
+          "labels_en": [
+            "First step",
+            "Days of use"
+          ],
+          "values": [],
+          "big_text": "關鍵是第一步",
+          "big_text_en": "It's the first step",
+          "lines": [
+            {
+              "zh": "那只是因為用AI用得多嗎？看起來不是",
+              "en": "Is it just people who use AI a lot? Not really."
+            },
+            {
+              "zh": "每週用AI幾天，信心高低看不出差別",
+              "en": "How many days a week they used AI showed no difference in confidence."
+            },
+            {
+              "zh": "差別在第一步：先自己試，還是先問AI",
+              "en": "What differed was the first step: try it yourself, or ask AI."
+            }
+          ]
+        },
+        {
+          "visual": "crowd",
+          "heading_zh": "提醒",
+          "heading_en": "CAVEAT",
+          "labels": [
+            "80位資工學生"
+          ],
+          "labels_en": [
+            "80 students"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "這只是學生自己的感覺，沒看成績",
+              "en": "But this is how students felt, not their grades."
+            },
+            {
+              "zh": "只問了網路招募的孟加拉資工系學生",
+              "en": "And only Bangladeshi computing students, recruited online."
+            },
+            {
+              "zh": "也可能反過來：本來沒自信的人，才先問AI",
+              "en": "It might even run the other way: unsure students ask AI first."
+            },
+            {
+              "zh": "所以不能說是AI害的",
+              "en": "So we can't say AI caused it."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "先自己試試",
+          "big_text_en": "Try it yourself first",
+          "lines": [
+            {
+              "zh": "作業第一步，先給自己一點時間",
+              "en": "On your next assignment, give yourself a head start first."
+            },
+            {
+              "zh": "留言區有個作業前的小練習，先收藏",
+              "en": "There's a quick pre-homework exercise in the comments. Save this."
+            }
+          ]
+        }
+      ],
+      "description_zh": "作業第一步就問AI，會不會讓人變弱？研究團隊用問卷調查了80位孟加拉的資工系大學生，發現先問AI的人，自評比較沒自信靠自己，也更常照抄。不過這是學生自己的感覺，不能說是AI造成的。",
+      "description_en": "When you get an assignment, do you try it yourself or ask AI first? A survey of 80 computing students at 11 universities in Bangladesh found that those who asked AI first felt less confident working alone and copied AI answers more often. These are self-reports and associations, not proof of cause. Paper: When Do Students Turn to GenAI? (Aishy et al., arXiv 2026).",
+      "hashtags": [
+        "生成式AI",
+        "學習習慣",
+        "大學生",
+        "寫作業",
+        "AI依賴",
+        "GenAI",
+        "StudyHabits",
+        "ComputingEducation"
+      ],
+      "keep_zh": "下次試試：拿到作業，先給自己十分鐘不碰AI，自己試著寫，或寫下卡在哪裡。之後再問AI時，把你卡住的地方一起貼上去。",
+      "keep_en": "Try this: next assignment, give yourself ten minutes before opening AI. Write down where you're stuck, then paste that in when you ask.",
+      "share_zh": "總是先問AI的朋友",
+      "share_en": "the friend who always asks AI first",
+      "method_summary": "The study used a sequential explanatory mixed-methods design with undergraduate computing students (CSE and SE) in Bangladesh. First, an online survey (convenience sample, 80 valid responses from 11 public and private universities, collected December 2025 to April 2026) asked about study habits, GenAI use, skill confidence, copying, and course policy. One item asked what students do first when starting a new programming assignment. 16 students (20%) said they open a GenAI tool first; 64 did something else, such as trying alone, checking notes, or searching documentation. Using Mann-Whitney tests with Benjamini-Hochberg correction across 23 tests, the AI-first group reported lower confidence working without AI, stronger perceived weakening of core programming skills, and more copying of AI output with minimal changes. Weekly frequency of GenAI use was not significantly linked to confidence or perceived skill weakening. Students who persisted longer before seeking help also reported higher confidence and less copying. Ten follow-up interviews suggested that under clustered deadlines students shifted from conceptual help to shortcut use, and that unclear AI policies and output-only grading encouraged shortcuts.",
+      "limitations": "All data are self-reported at one point in time, with no grades or skill tests, so reported skill changes may reflect memory or reporting bias. The sample is small, recruited by convenience and snowballing, and mostly from private universities and mid-to-upper-year students. The AI-first group had only 16 people. The tests show associations, not cause and effect, and the study includes only student views, not instructors'. The proposed 2x2 framework is untested.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "先問AI的人，說自己比較沒自信。",
+          "問卷調查80位孟加拉資工學生，怎麼看得出來？"
+        ],
+        [
+          "他們問學生：拿到新作業，第一步做什麼？"
+        ],
+        [
+          "有人一拿到作業，就打開AI聊天機器人。",
+          "這種人大概每五個就有一個。",
+          "其他人都先做別的事。"
+        ],
+        [
+          "問卷請大家打分數，同不同意：",
+          "「沒有AI，我有信心自己解題。」",
+          "先問AI的人，比較不同意。",
+          "也更常說程式變差，還只改一點就照抄。"
+        ],
+        [
+          "是不是只有重度使用者？其實不是。",
+          "每週用AI幾天，信心高低都差不多。",
+          "差別在第一步：自己試，還是先問AI。"
+        ],
+        [
+          "不過這是學生自己的感覺，不是成績。",
+          "而且只有孟加拉的資工學生，在網路上招募。",
+          "也可能反過來：本來沒把握的人，才先問AI。",
+          "所以不能說，是AI讓人變弱。"
+        ],
+        [
+          "下次寫作業，先給自己一小段時間試試。",
+          "留言有個寫作業前的小練習，先存起來。"
+        ]
+      ],
+      "icons": [
+        [],
+        [
+          "pencil",
+          "robot"
+        ],
+        [
+          "user",
+          "notebook",
+          "search",
+          "robot"
+        ],
+        [
+          "robot",
+          "users"
+        ],
+        [
+          "target-arrow",
+          "calendar"
+        ],
+        [
+          "users"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 62.19,
+        "cover_offset_ms": 8197,
+        "tts": "gemini Achird"
+      },
+      "en": {
+        "file": "video_en.mp4",
+        "duration": 64.93,
+        "cover_offset_ms": 8309,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "cRXS-YQl5HU",
+          "url": "https://youtube.com/shorts/cRXS-YQl5HU"
+        }
+      },
+      "en": {}
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261215-when-do-students-turn-to-genai-help-seek",
+    "pick_reason": "A survey-based study of how computing students decide when to turn to GenAI versus working independently. It is relatable to school life, though the method is less computational than some other candidates. Signals: Notes suggest alternating AI-in-daily-decisions topics with non-AI ones, and AI-and-everyday-choice topics have recently done well on the Chinese YouTube channel; recent episodes avoided student GenAI help-seeking."
   }
 ]
