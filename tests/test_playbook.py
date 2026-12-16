@@ -31,30 +31,32 @@ def test_defaults_keep_todays_behaviour(state):
     notes = pbm.script_notes("classic")
     assert pb.max_seconds == 120 and "at most 120 seconds" in notes
     # method_depth defaults to "brief" since 2026-12-06 (videos were hard to follow): length rule + brief rule
-    assert pb.method_depth == "brief" and "at most 2 scenes" in notes and notes.count("\n- ") == 2
+    assert pb.method_depth == "brief" and "at most 2 scenes" in notes
+    # ending defaults to "loop" since 2026-12-17 (growth experiment): length + brief + loop
+    assert pb.ending == "loop" and "seamless" in notes and notes.count("\n- ") == 3
     # everyday_relevance defaults to "major" since the 2026-12-02 growth experiment
     assert pb.everyday_relevance == "major" and "Taiwanese viewer" in pbm.pick_notes()
     assert threads_budget.daily_cap() == 2 and social.max_threads_per_day() == 2
 
 
 def test_applied_change_reaches_the_pipelines(state):
-    lines = pbm.apply(pbm.Proposal(check="c", changes=[change("ending", "loop"), change("threads_daily_cap", 3)]), NOW)
+    lines = pbm.apply(pbm.Proposal(check="c", changes=[change("ending", "follow"), change("threads_daily_cap", 3)]), NOW)
     assert all(l.startswith("- ✅") for l in lines)
-    assert "Do NOT add a call-to-action line" in pbm.script_notes("answer_first")
+    assert "Do NOT add a call-to-action line" not in pbm.script_notes("answer_first")
     assert threads_budget.daily_cap() == 3
     assert "## 2026-12-20" in (state / "playbook_log.md").read_text(encoding="utf-8")
 
 
 def test_guardrails(state, monkeypatch):
     p = pbm.Proposal(check="c", changes=[change("threads_daily_cap", 9), change("nope", 1),
-                                         change("stock_slots", []), change("ending", "loop"),
+                                         change("stock_slots", []), change("ending", "follow"),
                                          change("hook_style", "result"), change("method_depth", "brief")])
     lines = pbm.apply(p, NOW)
     assert [l[:3] for l in lines] == ["- ❌", "- ❌", "- ❌", "- ✅", "- ✅", "- ❌"]  # range, field, empty, max 2
     # cooldown: no new change to the same field within two weeks, but a revert is fine
     later = datetime(2026, 12, 24, tzinfo=timezone.utc)
-    assert pbm.apply(pbm.Proposal(check="c", changes=[change("ending", "follow")]), later)[0].startswith("- ❌")
-    assert pbm.apply(pbm.Proposal(check="c", changes=[change("ending", "follow", revert=True)]),
+    assert pbm.apply(pbm.Proposal(check="c", changes=[change("ending", "loop")]), later)[0].startswith("- ❌")
+    assert pbm.apply(pbm.Proposal(check="c", changes=[change("ending", "loop", revert=True)]),
                      datetime(2026, 12, 28, tzinfo=timezone.utc))[0].startswith("- ✅")
     monkeypatch.setenv("PLAYBOOK_PINNED", "ig_per_week")
     assert "PLAYBOOK_PINNED" in pbm.apply(pbm.Proposal(check="c", changes=[change("ig_per_week", 1)]), later)[0]
@@ -72,14 +74,14 @@ def test_ab_test_is_locked_and_env_vars_still_win(state, monkeypatch):
 
 def test_propose_off_only_suggests(state, monkeypatch):
     monkeypatch.setenv("PLAYBOOK_AUTO", "off")
-    assert pbm.apply(pbm.Proposal(check="c", changes=[change("ending", "loop")]), NOW)[0].startswith("- 💡")
-    assert pbm.load().ending == "follow" and not (state / "playbook.json").exists()
+    assert pbm.apply(pbm.Proposal(check="c", changes=[change("ending", "follow")]), NOW)[0].startswith("- 💡")
+    assert pbm.load().ending == "loop" and not (state / "playbook.json").exists()
 
 
 def test_bad_file_falls_back_per_field(state):
-    (state / "playbook.json").write_text(json.dumps({"values": {"ending": "loop", "ig_per_week": 99, "x": 1}}))
+    (state / "playbook.json").write_text(json.dumps({"values": {"ending": "follow", "ig_per_week": 99, "x": 1}}))
     pb = pbm.load()
-    assert pb.ending == "loop" and pb.ig_per_week == 3
+    assert pb.ending == "follow" and pb.ig_per_week == 3
 
 
 def test_stock_slot_off_skips_before_any_call(state, tmp_path, monkeypatch):
@@ -121,13 +123,11 @@ def _set(state, **values):
 
 def test_english_platforms_decide_languages_per_platform(state, monkeypatch):
     from shorts import engage, pipeline
-    # the default from 2026-12-04: English on Instagram only
-    assert pbm.load().english_platforms == ["instagram"]
+    assert pbm.load().english_platforms == [] and pbm.langs() == ("zh",)  # the default from 2026-12-16
+    _set(state, english_platforms=["instagram"])
     assert pbm.langs() == ("zh", "en") and pipeline.langs() == ("zh", "en")
     assert pbm.langs("instagram") == ("zh", "en") and pbm.langs("youtube") == ("zh",)
     assert engage.langs() == ("zh",) and social.langs("threads") == {"zh"} and social.langs("instagram") == {"zh", "en"}
-    _set(state, english_platforms=[])
-    assert pbm.langs() == ("zh",) and pbm.langs("instagram") == ("zh",)
     _set(state, english_platforms=["threads", "youtube", "threads"])
     assert pbm.load().english_platforms == ["youtube", "threads"]
     # the owner's repo variable wins everywhere, and freezes the field for the review
@@ -157,6 +157,7 @@ def test_publish_posts_english_only_where_the_playbook_says(state, tmp_path, mon
     monkeypatch.setattr(publish, "first_comment", lambda ep, lang: "")
     ep = {"episode": "e1", "created": "", "paper": {}, "script": {}, "videos": {l: {"file": f"video_{l}.mp4", "cover_offset_ms": 0} for l in ("zh", "en")}}
     (tmp_path / "episode.json").write_text(json.dumps(ep), encoding="utf-8")
+    _set(state, english_platforms=["instagram"])
     publish.publish_episode(tmp_path, "https://x")
     assert sorted(posted) == [("instagram", "en"), ("instagram", "zh"), ("threads", "zh"), ("youtube", "zh")]
     # a manual run that names the languages posts them everywhere
