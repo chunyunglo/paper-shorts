@@ -17964,5 +17964,372 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261215-when-do-students-turn-to-genai-help-seek",
     "pick_reason": "A survey-based study of how computing students decide when to turn to GenAI versus working independently. It is relatable to school life, though the method is less computational than some other candidates. Signals: Notes suggest alternating AI-in-daily-decisions topics with non-AI ones, and AI-and-everyday-choice topics have recently done well on the Chinese YouTube channel; recent episodes avoided student GenAI help-seeking."
+  },
+  {
+    "episode": "20261216-would-you-notice-how-users-respond-when",
+    "created": "2026-12-16T06:13:58+00:00",
+    "paper": {
+      "id": "arxiv:2612.22758",
+      "title": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
+      "abstract": "Providers of AI assistants routinely replace the model behind an assistant's name without telling its users. Research on AI use, grounded in instance-based learning, holds that people learn a system from experience and adapt their use. We observe what users of a free chatbot service built on large language models did at seven unannounced replacements and two announced ones, dated by the service's public code history and observed in its public conversation logs (866,527 conversations, April 2023 to September 2024). The answers changed every time: a text classifier separates replies written before and after a replacement with an AUC of 0.70 to 0.88, against 0.57 at dates without one, while users' requests alone do not separate the two weeks. At single replacements, \"As an AI language model\" openings fell from 5.0% to 0.8% of first replies, and coding requests answered with code free of placeholders rose from 35.0% to 42.9%. Use did not follow. Across the five replacements of the GPT-4 model the share of conversations with a follow-up changed by +0.2 points, with the effect placed between -1.0 and +2.9 points, and experienced and first-time visitors responded alike. Visitors who had met the old model's gaps in code kept asking for complete code, and a search for remarks that the assistant had changed finds 11. Use did follow single answers: conversations that begin with a declining reply are 10.7 points less likely to continue. Use registered the answer at hand, not the model behind it: no visitor had enough conversations to tell the versions apart, and experience with the old model carried over in no way the logs can show. Measures of the answers flag 5 of the 7 silent replacements at a 5% false-alarm budget; measures of engagement flag none.",
+      "authors": [
+        "Zihan Chen",
+        "Di Zhu",
+        "Lei Nico Zheng"
+      ],
+      "venue": "arXiv cs.HC",
+      "url": "https://arxiv.org/abs/2612.22758",
+      "pdf_url": "https://arxiv.org/pdf/2612.22758v1",
+      "doi": null,
+      "published": "2026-12-14",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "AI偷偷換了新版本，我會發現嗎？",
+      "answer_zh": "在這個網站，用法沒隨換版改變，但看不出人有沒有察覺。",
+      "title_zh": "AI偷偷換版本，用的人發現了嗎？",
+      "title_en": "Secret AI Swaps: Did Users Notice?",
+      "paper_title_zh": "你會注意到嗎？使用者如何回應被悄悄更新的大型語言模型助理",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "偷偷換版",
+          "heading_en": "SILENT SWAP",
+          "labels": [
+            "聊天機器人"
+          ],
+          "labels_en": [
+            "Chatbot"
+          ],
+          "values": [],
+          "big_text": "你會發現嗎？",
+          "big_text_en": "Would you notice?",
+          "lines": [
+            {
+              "zh": "AI偷偷換了版本，你會發現嗎？",
+              "en": "If AI is secretly swapped, would you notice?"
+            },
+            {
+              "zh": "聊天網站的AI被悄悄換了七次，用的人有反應嗎？",
+              "en": "One chat site's AI was quietly swapped seven times. Did users react?"
+            }
+          ]
+        },
+        {
+          "visual": "paper",
+          "heading_zh": "論文",
+          "heading_en": "THE PAPER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "美國史蒂文斯理工學院的預印本研究。",
+              "en": "A preprint from Stevens Institute of Technology."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "訪客",
+            "聊天網站",
+            "新版AI"
+          ],
+          "labels_en": [
+            "Visitors",
+            "Chat site",
+            "New AI"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "這網站免費，任何人打開網頁就能聊。",
+              "en": "The site was free: open a page and chat."
+            },
+            {
+              "zh": "網站程式公開，管理者改模型的時間都有記錄。",
+              "en": "Its code is public, so the operators' model changes are time-stamped."
+            },
+            {
+              "zh": "但有幾次是AI公司自己換的，靠聊天紀錄定日期。",
+              "en": "A couple were made by the AI company itself, dated from the chat logs."
+            },
+            {
+              "zh": "網頁沒變沒通知，但少數幾次先在討論區被要求過。",
+              "en": "Same page, no notice. A couple of swaps were requested on a public board."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "方法",
+          "heading_en": "THE METHOD",
+          "labels": [
+            "換版前一週",
+            "換版後一週"
+          ],
+          "labels_en": [
+            "Week before",
+            "Week after"
+          ],
+          "values": [],
+          "big_text": "回答 vs 行為",
+          "big_text_en": "Answers vs behavior",
+          "lines": [
+            {
+              "zh": "他們比較每次換版前一週和後一週的聊天紀錄。",
+              "en": "They compared the week before each swap with the week after."
+            },
+            {
+              "zh": "看兩件事：回答變了嗎？人還照常聊嗎？",
+              "en": "Did the answers change? Did people still chat as usual?"
+            },
+            {
+              "zh": "沒換版的平常週，數字本來就會上下晃。",
+              "en": "Normal weeks with no swap show how much things usually bounce."
+            },
+            {
+              "zh": "拿這個晃動當尺，來判斷換版的變化大不大。",
+              "en": "They used that as a yardstick to judge each swap's change."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "發現一",
+          "heading_en": "FINDING 1",
+          "labels": [
+            "回答",
+            "開場白"
+          ],
+          "labels_en": [
+            "Answers",
+            "Openers"
+          ],
+          "values": [],
+          "big_text": "答案真的變了",
+          "big_text_en": "The answers did change",
+          "lines": [
+            {
+              "zh": "結果，每次換版，AI的回答都變了。",
+              "en": "Every swap changed the answers in clear ways."
+            },
+            {
+              "zh": "有一次GPT-3.5換版，每百則第一個回答，",
+              "en": "At one GPT-3.5 swap, about 5 in 100 first replies opened"
+            },
+            {
+              "zh": "約五則開頭是「身為AI語言模型」，",
+              "en": "with 'As an AI language model'."
+            },
+            {
+              "zh": "換版後降到不到一則。",
+              "en": "Afterward, it was fewer than 1 in 100."
+            }
+          ]
+        },
+        {
+          "visual": "timeline",
+          "heading_zh": "發現二",
+          "heading_en": "FINDING 2",
+          "labels": [
+            "換版前",
+            "換版後"
+          ],
+          "labels_en": [
+            "Before",
+            "After"
+          ],
+          "values": [],
+          "big_text": "用法變化很小",
+          "big_text_en": "Use barely changed",
+          "lines": [
+            {
+              "zh": "但在GPT-4那幾次換版，使用者行為幾乎沒變。",
+              "en": "But across the GPT-4 swaps, user behavior barely moved."
+            },
+            {
+              "zh": "他們數：看完第一則回答，還有沒有再傳訊息。",
+              "en": "They counted who sent a second message after the first reply."
+            },
+            {
+              "zh": "換版前後，都有約一半多的對話繼續聊下去。",
+              "en": "Before and after, a bit over half of chats continued."
+            },
+            {
+              "zh": "變化很小，但不排除有幾個百分點的起伏。",
+              "en": "The change was tiny, though a few points either way can't be ruled out."
+            }
+          ]
+        },
+        {
+          "visual": "chat",
+          "heading_zh": "但是",
+          "heading_en": "BUT",
+          "labels": [
+            "我沒辦法",
+            "再問一次"
+          ],
+          "labels_en": [
+            "Can't do that",
+            "Ask again"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "不過人不是沒反應：回答拒絕時，反應就不一樣。",
+              "en": "People aren't unresponsive: a declined first reply changes things."
+            },
+            {
+              "zh": "第一則回答若拒絕，每百場聊天少約十一場繼續。",
+              "en": "After a declined first reply, about 11 fewer in 100 chats continued."
+            },
+            {
+              "zh": "這只是關聯，但看得出用法會隨單一回答而動。",
+              "en": "That's an association, but use does move with single answers."
+            },
+            {
+              "zh": "不過資料看不到人心裡有沒有察覺，只來自一個網站。",
+              "en": "Caveat: one site; logs can't show what people privately noticed."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "結論",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "行為沒變",
+          "big_text_en": "Behavior held steady",
+          "lines": [
+            {
+              "zh": "網站用法沒變，但看不出大家心裡有沒有發現。",
+              "en": "Use didn't change here, but logs can't show who noticed."
+            },
+            {
+              "zh": "那下次AI偷偷換版本，你會發現嗎？",
+              "en": "So next time AI is quietly swapped, would you notice?"
+            }
+          ]
+        }
+      ],
+      "description_zh": "有個免費聊天網站，在十七個月內有七次沒公告就換了背後的AI，其中五次是營運團隊換的，兩次是AI公司自己換的。研究團隊比對換版前後各一週的聊天紀錄，發現回答每次都變了，但GPT-4那幾次換版，使用者的用法幾乎沒動。不過第一則回答被拒絕時，繼續聊的機率明顯下降。這只是單一網站的紀錄，看不出使用者心裡有沒有察覺。",
+      "description_en": "AI assistants are often quietly swapped for a new model. Would users notice? Researchers studied seven unannounced swaps on a free chat site. The answers changed every time, but across the GPT-4 swaps, how often people kept chatting barely moved, though use did track single answers such as a decline. The logs can't show what people privately noticed, and it is one site.",
+      "hashtags": [
+        "AI",
+        "ChatGPT",
+        "行為科學",
+        "人機互動",
+        "聊天機器人",
+        "AI behavior",
+        "HCI",
+        "LLM"
+      ],
+      "keep_zh": "下次試試：把你常問AI的一個問題和它的回答存起來，幾週後再問一次，對照看看回答有沒有變。",
+      "keep_en": "Try this: Save one question you often ask your AI and its answer. Ask again in a few weeks and compare whether the answer changed.",
+      "share_zh": "天天用AI寫程式的朋友",
+      "share_en": "the friend who codes with AI every day",
+      "method_summary": "The authors studied a free public chatbot service (the WildChat data) that gave visitors access to OpenAI models through web pages with no accounts. The service's public code history dates the minute operators changed the model; for two further changes the provider moved a model alias, and the logs date those. Between April 2023 and September 2024 they found seven silent replacements, where nothing on the page changed, and two announced ones, where the title changed. After filtering scripted and very heavy traffic, 866,527 conversations remained. For each change they compared the week before with the week after, weighting each visitor equally, and judged each difference against differences between adjacent ordinary weeks with no replacement. A text classifier separated replies before and after each silent replacement (AUC 0.70 to 0.88, versus 0.57 at ordinary dates), while users' requests alone did not. 'As an AI language model' openings fell from 5.0% to 0.8% of first replies at one GPT-3.5 change. Engagement measures such as the share of conversations with a follow-up did not move: across five GPT-4 replacements the change was +0.2 points, with a plausible range of -1.0 to +2.9. Experienced and first-time visitors responded alike. Conversations starting with a declining reply were 10.7 points less likely to continue, an association.",
+      "limitations": "The data come from one free service without accounts, whose visitors skew toward capable, frequent users, and hashed IP addresses are an imperfect way to identify people. The design compares adjacent weeks, so effects of a few points cannot be ruled out. Logs cannot show what users privately noticed or expected; they might have noticed and kept using it the same way. The public release omits content-flagged conversations. Two replacements were requested on a public board first. One GPT-3.5 event (S2) showed a fall in follow-ups that began before the change and remains open. Measures of answers are rule-based, and the decline link is an association.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "AI偷偷換版本，你會發現嗎？",
+          "有個聊天網站的AI被悄悄換了七次，用的人有反應嗎？"
+        ],
+        [
+          "這是美國史蒂文斯理工學院的預印本論文。"
+        ],
+        [
+          "網站免費，打開網頁就能聊，程式碼公開。",
+          "有五次是營運團隊換的，時間都有記錄。",
+          "另外兩次是AI公司自己換的，靠聊天紀錄推算。",
+          "網頁沒變、沒通知，有兩次先有人在討論區要求。"
+        ],
+        [
+          "研究團隊比較每次換版前一週和後一週。",
+          "看兩件事：回答變了嗎？大家還照常聊嗎？",
+          "沒換版的平常週，數字本來就會上下晃。",
+          "他們拿這個晃動當尺，來衡量每次換版的變化。"
+        ],
+        [
+          "每次換版，回答都有明顯的變化。",
+          "其中一次換的是GPT-3.5，",
+          "第一則回答開頭是「身為AI語言模型」的，",
+          "從每一百則約五則，降到不到一則。"
+        ],
+        [
+          "但看GPT-4那幾次換版，使用者的行為幾乎沒動。",
+          "他們數第一則回答後，有沒有人再回一句。",
+          "換版前後，都是略多於一半的聊天會繼續。",
+          "變化很小，但上下差幾個百分點，也排除不了。"
+        ],
+        [
+          "人不是沒反應，第一則回答被拒絕就不一樣。",
+          "第一則回答說「我沒辦法」，",
+          "繼續聊的機率大約少了十一個百分點。",
+          "這只是關聯，但用法確實跟著單一回答在動。"
+        ],
+        [
+          "這個網站的用法沒變，但紀錄看不出誰有發現。",
+          "那下次AI偷偷換版本，你會發現嗎？"
+        ]
+      ],
+      "icons": [
+        [],
+        [],
+        [
+          "users",
+          "world",
+          "robot"
+        ],
+        [
+          "calendar",
+          "calendar"
+        ],
+        [
+          "bubble-text",
+          "quotes"
+        ],
+        [
+          "history",
+          "timeline"
+        ],
+        [
+          "ban",
+          "refresh"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 89.4,
+        "cover_offset_ms": 8885,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "XgMM4V9TQgU",
+          "url": "https://youtube.com/shorts/XgMM4V9TQgU"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261216-would-you-notice-how-users-respond-when",
+    "pick_reason": "A natural field observation of how real chatbot users changed their behavior at seven unannounced model replacements is a concrete, relatable question that can be shown in 3-4 visual steps. Signals: Notes say AI-in-daily-life topics have drawn more views recently, and this one is about everyday chatbot use and not close to the recent episodes."
   }
 ]

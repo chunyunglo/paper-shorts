@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-16
+
+- **短影音 Short** · [AI偷偷換版本，用的人發現了嗎？ / Secret AI Swaps: Did Users Notice?](https://youtube.com/shorts/XgMM4V9TQgU)
+  - 論文 Paper: [Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated](https://arxiv.org/abs/2612.22758) (arXiv cs.HC)
+  - 為什麼 Why: A natural field observation of how real chatbot users changed their behavior at seven unannounced model replacements is a concrete, relatable question that can be shown in 3-4 visual steps. Signals: Notes say AI-in-daily-life topics have drawn more views recently, and this one is about everyday chatbot use and not close to the recent episodes.
+
 ## 2026-12-15
 
 - **短影音 Short** · [作業先問AI的人，自評比較沒自信 / Ask AI First on Homework? Students Felt Less Sure](https://youtube.com/shorts/cRXS-YQl5HU)
