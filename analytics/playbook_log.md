@@ -41,3 +41,9 @@
 **上次變更的檢討：** Instagram 英文版自 12-04 恢復，是兩週測試，到今天約 9 天。自評顯示已滿幾天的 5 支中，英文多半只有 30 多次，明顯低於中文，也低於停發前的 57-121 次；不過本次 Instagram 沒有回傳 insights，無法核對中文 reels 是否比 12-04 前下滑。現在判斷仍太早，照原訂測到 12-18 左右再決定去留。script_format 的 A/B 測試已可解鎖，但三個平台方向仍不一致：YouTube 上 answer_first 較好（第 3 天 31 對 15，第 7 天 28 對 23）；Instagram 略輸（84 對 90，89 對 93）；Threads 是個位數差距（4.5 對 6）。answer_first 第 7 天只有 6-7 支，沒有明確贏家，繼續 alternate。
 
 - 本週不改。
+
+## 2026-12-16
+
+**上次變更的檢討：** 變更紀錄中沒有正在評估的 playbook 變更，前幾次都決定不改。Instagram 英文版測試（12-04 到 12-16）已結束：英文 reels 約只有過去一半的觀看，english_platforms 已是空的，不需要再改。script_format 的 A/B 測試已可解鎖，但方向仍不一致。YouTube 上 answer_first 較好：第 3 天 35 對 15（n=11），第 7 天 30 對 23（n=9）。Instagram 是主要的觀看來源，answer_first 在這裡略輸：84 對 90、89 對 93。Threads 則是個位數的差距：4.5 對 6。answer_first 第 7 天只有 6 到 9 支，三個平台沒有共同的贏家，所以繼續 alternate。
+
+- 本週不改。

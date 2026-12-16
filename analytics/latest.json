@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-15T20:49:07+00:00",
+ "collected_at": "2026-12-16T12:48:56+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 6,
-   "viewCount": 5446,
-   "videoCount": 86
+   "viewCount": 5556,
+   "videoCount": 87
   }
  },
  "notes": [
@@ -4190,7 +4190,7 @@
    "paper": "Repeated Contact with Peripheral News Domains: Semantic Diversity and Persistent Interest Formation",
    "created": "2026-12-11T06:10:10+00:00",
    "metrics": {
-    "views": 97,
+    "views": 96,
     "likes": 0,
     "comments": 1,
     "duration": "PT53S",
@@ -4304,7 +4304,7 @@
    "paper": "Social influence and collective wisdom in sequential estimation",
    "created": "2026-12-14T06:15:06+00:00",
    "metrics": {
-    "views": 216,
+    "views": 263,
     "likes": 3,
     "comments": 1,
     "duration": "PT58S",
@@ -4324,12 +4324,32 @@
    "paper": "When Do Students Turn to GenAI? Help-Seeking, Independent Effort, and Learning Practices in Computing Education",
    "created": "2026-12-15T06:16:19+00:00",
    "metrics": {
-    "views": 27,
+    "views": 120,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M3S",
     "privacy": "public",
     "published": "2026-12-15T11:03:34Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261216-would-you-notice-how-users-respond-when",
+   "title": "Secret AI Swaps: Did Users Notice?",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "youtube",
+   "id": "XgMM4V9TQgU",
+   "url": "https://youtube.com/shorts/XgMM4V9TQgU",
+   "paper": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
+   "created": "2026-12-16T06:13:58+00:00",
+   "metrics": {
+    "views": 9,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT1M30S",
+    "privacy": "public",
+    "published": "2026-12-16T11:03:58Z"
    }
   },
   {
