@@ -72,13 +72,17 @@ class Playbook(BaseModel):
     method_depth: Literal["deep", "brief"] = Field(
         "brief", description="deep = the method is the heart of the video and gets the most time; brief = only "
         "what a viewer needs to believe the finding, 2 method scenes at most")
+    # "loop" from 2026-12-17: growth experiment, the next after everyday_relevance (kept 12-16) and the clarity
+    # rewrite (12-06). Judge on 12-30 against the shorts of 12-07..12-16, by YouTube average view percentage
+    # and views at day 3 (Meta is locked, so YouTube only)
     ending: Literal["follow", "loop"] = Field(
-        "follow", description="follow = takeaway, then a short line pointing to the usable tip in the first comment "
+        "loop", description="follow = takeaway, then a short line pointing to the usable tip in the first comment "
         "and asking viewers to save the video; loop = the last line leads straight back into the first line so a "
         "replay feels seamless, no call-to-action line (the end card still points to the comment)")
     # ---- shorts: which papers
-    # "major" from 2026-12-02: growth experiment (topics close to a Taiwanese viewer's own life);
-    # judge on 12-16 against the 14 episodes before, by YouTube views and average view percentage
+    # "major" from 2026-12-02: growth experiment (topics close to a Taiwanese viewer's own life). Kept on 12-16:
+    # YouTube day-3 median views 25 -> 34 and average view % 31 -> 37, IG flat (confounded by the 12-06 clarity
+    # rewrite, so directional only)
     everyday_relevance: Literal["tiebreaker", "major"] = Field(
         "major", description="How much the paper picker weighs 'a Taiwanese viewer feels this is about "
         "their own daily life': only between papers of similar quality, or as the main criterion after quality")
@@ -98,15 +102,15 @@ class Playbook(BaseModel):
         "also need room under threads_daily_cap)")
 
     # ---- languages
-    # ["instagram"] from 2026-12-04: the weekly self-review that day found English IG reels often did about as
-    # well as Chinese ones (e.g. 119 vs 119 views) and recommended 2 weeks of English on IG only; the owner
-    # asked that the review decide languages itself. Judge on 2026-12-18.
+    # [] again from 2026-12-16: the 2-week IG English test (from 12-04) ended early. English reels got a day-3
+    # median of 36 views against 80 before the pause, Chinese ones did not drop, and since 12-12 Meta is locked
+    # so the English video was rendered for nothing. The review may still add a platform back.
     english_platforms: list[Literal["youtube", "instagram", "threads"]] = Field(
-        default_factory=lambda: ["instagram"],
+        default_factory=list,
         description="Platforms where each short is ALSO posted in English (Chinese always goes everywhere), and "
         "where free posts may be in English. English was taken off all accounts 2026-11-25 (one language per "
-        "account gives the recommendation system a clear audience); on IG it came back 2026-12-04 as a 2-week "
-        "test. Judge by the platform's Chinese reels against before AND the English reels' own numbers; add or "
+        "account gives the recommendation system a clear audience); an IG-only test 2026-12-04..12-16 got "
+        "English reels about half their old views, so it was dropped. Judge by the platform's Chinese reels against before AND the English reels' own numbers; add or "
         "drop one platform at a time")
 
     @field_validator("english_platforms")
