@@ -5,6 +5,13 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-17
+
+- **短影音 Short** · [選舉假消息標成AI，更願意考慮刪 / Fake Election Post Labeled AI: More Open to Deleting It](https://youtube.com/shorts/tLZgYnnwjr8)
+  - 論文 Paper: [Agency of Expression: Labeling of Human and AI Speakers in Online Environments](https://arxiv.org/abs/2612.23580) (arXiv cs.HC)
+  - 為什麼 Why: A preregistered survey experiment with 450 U.S. respondents tests how labeling a text as written by a human or by an AI changes trust, belief and views on governing misinformation, which is a relatable behavior question that can be shown in 3-4 visual steps. Signals: Notes say AI-in-daily-life topics have drawn more views lately and that readers' interpretation of information is a good angle, and this paper has a concrete experimental design; it is also not close to the recent episodes.
+  - 時事 News hook: US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI (BBC). As US states sue AI companies and the public debates how AI content should be handled, the paper shows how simply labeling a speaker as AI or human shifts people's reactions to misinformation.
+
 ## 2026-12-16
 
 - **短影音 Short** · [AI偷偷換版本，用的人發現了嗎？ / Secret AI Swaps: Did Users Notice?](https://youtube.com/shorts/XgMM4V9TQgU)

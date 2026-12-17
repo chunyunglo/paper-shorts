@@ -18331,5 +18331,298 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261216-would-you-notice-how-users-respond-when",
     "pick_reason": "A natural field observation of how real chatbot users changed their behavior at seven unannounced model replacements is a concrete, relatable question that can be shown in 3-4 visual steps. Signals: Notes say AI-in-daily-life topics have drawn more views recently, and this one is about everyday chatbot use and not close to the recent episodes."
+  },
+  {
+    "episode": "20261217-agency-of-expression-labeling-of-human-a",
+    "created": "2026-12-17T06:12:53+00:00",
+    "paper": {
+      "id": "arxiv:2612.23580",
+      "title": "Agency of Expression: Labeling of Human and AI Speakers in Online Environments",
+      "abstract": "AI-mediated communication is reshaping how people interact with information online. Because perceptions of an author influence trust, belief, and information sharing, we examine how author identity affects attitudes toward misinformation text and its governance. In a preregistered survey experiment of 450 U.S. respondents, participants viewed pretested AI-generated misinformative text that was attributed either to a human or an AI author. Participants were significantly less likely to attribute agency of expression to AI authors, an effect that did not vary by age or partisanship. Regardless of author attribution, respondents generally favored free expression while also wanting author identity disclosed. However, author attribution substantially affected moderation preferences: participants were most likely to support content removal when text was labeled AI-generated and most likely to support no moderation when it was labeled human-generated. These findings highlight how perceptions of AI authors shape judgments of expression, moderation, and governance in increasingly AI-mediated information environments.",
+      "authors": [
+        "Gowri S. Swamy",
+        "D. Alex Hughes",
+        "Coye Cheshire"
+      ],
+      "venue": "arXiv cs.HC",
+      "url": "https://arxiv.org/abs/2612.23580",
+      "pdf_url": "https://arxiv.org/pdf/2612.23580v1",
+      "doi": null,
+      "published": "2026-12-15",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "同一則假消息，標成AI寫的，我會更想刪掉嗎？",
+      "answer_zh": "同一則選舉假消息，標成AI寫的，受訪者比較願意考慮刪掉。",
+      "title_zh": "選舉假消息標成AI，更願意考慮刪",
+      "title_en": "Fake Election Post Labeled AI: More Open to Deleting It",
+      "paper_title_zh": "表達的主體性：線上環境中對人類與AI發言者的標示",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "標籤效果",
+          "heading_en": "LABEL EFFECT",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "標AI更想刪",
+          "big_text_en": "AI tag: OK to delete",
+          "lines": [
+            {
+              "zh": "選舉假消息標AI，人更能接受刪。",
+              "en": "Fake election posts labeled AI: people are more open to deleting."
+            },
+            {
+              "zh": "同一段話，怎麼測出貼標籤的差別？",
+              "en": "How do you test a label when the text is identical?"
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "貼文",
+          "heading_en": "THE POSTS",
+          "labels": [
+            "假貼文",
+            "美國讀者",
+            "AI標籤"
+          ],
+          "labels_en": [
+            "Fake posts",
+            "US readers",
+            "AI label"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "研究找來幾百位美國人，看幾則選舉假消息。",
+              "en": "Researchers had hundreds of Americans read a few fake election posts."
+            },
+            {
+              "zh": "每一則都由同一個AI寫成，內容一模一樣。",
+              "en": "Every post was written by an AI, and the text never changed."
+            }
+          ]
+        },
+        {
+          "visual": "experiment",
+          "heading_zh": "實驗",
+          "heading_en": "THE TEST",
+          "labels": [
+            "標人寫的",
+            "標AI寫的"
+          ],
+          "labels_en": [
+            "Human label",
+            "AI label"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "但每則會隨機貼上標籤：AI寫的、人寫的，或不標。",
+              "en": "But each post got a random tag: AI-written, human-written, or none."
+            },
+            {
+              "zh": "唯一不同的只有標籤，所以差別就是標籤造成的。",
+              "en": "Only the tag changed, so any difference comes from the tag."
+            },
+            {
+              "zh": "再請他們排處理方式，從不處理到直接刪掉。",
+              "en": "Then they ranked ways to handle it, from leave-it to delete."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [
+            "標人寫的",
+            "標AI寫的"
+          ],
+          "labels_en": [
+            "Human label",
+            "AI label"
+          ],
+          "values": [],
+          "big_text": "最不想刪 6成→4成",
+          "big_text_en": "Against deleting: 6 in 10 → 4 in 10",
+          "lines": [
+            {
+              "zh": "看到「人寫的」標籤，近六成的人最不想直接刪掉。",
+              "en": "Under the human label, nearly 6 in 10 least wanted to delete it."
+            },
+            {
+              "zh": "看到「AI寫的」標籤，只剩大約四成這樣想。",
+              "en": "Under the AI label, only about 4 in 10 felt that way."
+            },
+            {
+              "zh": "也就是說，標了AI，人們對刪除沒那麼排斥。",
+              "en": "So with the AI label, people were more open to removal."
+            },
+            {
+              "zh": "他們也覺得，這段話更不該受言論自由保護。",
+              "en": "They also felt it deserved less free-speech protection."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "但是",
+          "heading_en": "CAVEAT",
+          "labels": [
+            "不處理",
+            "標AI寫的"
+          ],
+          "labels_en": [
+            "Leave it",
+            "AI label"
+          ],
+          "values": [],
+          "big_text": "整體兩成多選不處理",
+          "big_text_en": "Over 2 in 10 overall: leave it",
+          "lines": [
+            {
+              "zh": "但整體來看，有兩成多的人主張什麼都不處理。",
+              "en": "But overall, more than 2 in 10 people said leave it alone."
+            },
+            {
+              "zh": "就算標了AI，也還是有不少人這樣選。",
+              "en": "Even with the AI label, a meaningful share still chose that."
+            },
+            {
+              "zh": "所以標籤平均會推一把，但不是人人都被推動。",
+              "en": "So the label nudges people on average, but not everyone."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "帶走",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "「AI」兩字，可能推你想刪",
+          "big_text_en": "The word 'AI' may nudge your urge to delete",
+          "lines": [
+            {
+              "zh": "想刪一則貼文，可能是被「AI」兩字推了一把。",
+              "en": "Your urge to delete a post may be nudged by the word 'AI'."
+            },
+            {
+              "zh": "先問自己：我氣的是內容，還是作者？",
+              "en": "Ask yourself: am I upset at the content, or the author?"
+            },
+            {
+              "zh": "畢竟選舉假消息標AI，人更能接受刪。",
+              "en": "After all, fake election posts labeled AI: people are more open to deleting."
+            }
+          ]
+        }
+      ],
+      "description_zh": "同一則選舉假貼文，只換作者標籤，大家的反應會不一樣嗎？研究團隊找了四百多位美國人做問卷實驗。結果發現，標成AI寫的，比標成人寫的，更多人願意考慮刪除。不過還是有兩成多的人選擇不處理。",
+      "description_en": "For the same fake election post, an AI-written label led participants, on average, to give it less free-speech protection and to be more open to removal: the share ranking removal as their least preferred option dropped from nearly 60% under a human label to about 40% under an AI label. In a preregistered online survey experiment with about 450 US adults, the text was identical and only the author label changed. This measured stated preferences, not actual deleting, and removal was still most often ranked least preferred in every condition. Overall, more than 2 in 10 participants preferred no moderation, and the study only covers Americans and election misinformation. Paper: Swamy, Hughes, Cheshire, arXiv 2612.23580.",
+      "hashtags": [
+        "AI標籤",
+        "假消息",
+        "內容審查",
+        "言論自由",
+        "行為科學",
+        "AIlabel",
+        "misinformation",
+        "contentmoderation"
+      ],
+      "keep_zh": "自我檢查：下次看到「AI寫的」標籤，先問自己：如果同一段話標的是「人寫的」，我還會想刪它嗎？我氣的是內容，還是作者？",
+      "keep_en": "Self-check: next time you see an 'AI-written' label, ask: if this exact text were labeled 'human-written', would I still want it deleted?",
+      "share_zh": "愛叫平台刪假消息的朋友",
+      "share_en": "the friend who wants fake posts deleted fast",
+      "method_summary": "This was a preregistered survey experiment run on Prolific with 450 US adults, roughly matched to Census characteristics on sex, age, ethnicity and party. In a pre-study, 90 people rated twelve election-related misinformation texts, which were generated with ChatGPT 3.5 from false claims circulated in past elections; five that seemed harmful and had no obvious AI or human author were chosen. In the main study each participant saw those five texts in random order inside a mock social media interface. Each text was randomly given a label: 'Verified as AI-generated', 'Verified as human-generated', or no label, so the text was identical across conditions. After each text, participants rated on 7-point scales whether it has a right to free speech, should be allowed online without censorship, and whether its author should be disclosed. They also ranked five moderation actions: no moderation, downranking, contextual label, credibility label and removal. Mixed-effects models were used for the ratings and Kruskal-Wallis tests for the rankings. AI labels lowered free speech support by about 0.9 points and lowered support for leaving it uncensored by about 0.7 points compared to no label. Removal was ranked least preferred by nearly 60% under the human label but about 40% under the AI label.",
+      "limitations": "The study measured stated survey preferences (ratings and rankings), not actual deleting or moderation behavior. It used only election-related misinformation, one topic, and AI text from a single tool (ChatGPT 3.5), so it cannot say whether results hold for other topics or tools. All participants were US-based online panelists, and results are average group-level shifts, not true of every person. The free-speech and censorship measures were single survey questions. Removal was still most often ranked least preferred in every condition, and more than 20% of participants overall recommended no moderation, a meaningful share even for AI-labeled content, but the paper gives no per-condition figure for this. The paper does not show why the label changes judgments.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "假消息標了AI，大家更願意考慮刪",
+          "怎麼知道？讓美國人讀同一則假貼文，只換標籤"
+        ],
+        [
+          "研究團隊找了四百多位美國人",
+          "請他們在問卷上讀幾則選舉假貼文",
+          "每一則都是AI寫的，內容從頭到尾沒變"
+        ],
+        [
+          "但每則貼文，隨機貼上一個標籤",
+          "可能是AI寫的、人寫的，或什麼都不標",
+          "只有標籤在變，差別就來自標籤",
+          "再請他們把處理方式排序，從不處理排到刪除"
+        ],
+        [
+          "貼文標人寫的，將近六成把刪除排在最後",
+          "標成AI寫的，只剩四成左右這樣排",
+          "所以標AI的貼文，大家更願意考慮刪除",
+          "他們也覺得，這種貼文比較不該受言論自由保護"
+        ],
+        [
+          "不過，整體來看，有兩成多的人選不處理",
+          "就算標了AI，還是有不少人這樣選",
+          "所以標籤平均推了一把，但沒推動每個人"
+        ],
+        [
+          "想刪貼文的衝動，可能會被「AI」兩字推一把",
+          "問問自己：我氣的是內容，還是作者？",
+          "畢竟假消息標了AI，大家更願意考慮刪"
+        ]
+      ],
+      "icons": [
+        [],
+        [
+          "news",
+          "users",
+          "ai"
+        ],
+        [
+          "user",
+          "ai"
+        ],
+        [
+          "user",
+          "ai"
+        ],
+        [
+          "thumb-up",
+          "ai"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 59.61,
+        "cover_offset_ms": 7838,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "tLZgYnnwjr8",
+          "url": "https://youtube.com/shorts/tLZgYnnwjr8"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261217-agency-of-expression-labeling-of-human-a",
+    "pick_reason": "A preregistered survey experiment with 450 U.S. respondents tests how labeling a text as written by a human or by an AI changes trust, belief and views on governing misinformation, which is a relatable behavior question that can be shown in 3-4 visual steps. Signals: Notes say AI-in-daily-life topics have drawn more views lately and that readers' interpretation of information is a good angle, and this paper has a concrete experimental design; it is also not close to the recent episodes.",
+    "news": {
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "source": "BBC",
+      "published": "2026-12-17",
+      "region": "US",
+      "link": "As US states sue AI companies and the public debates how AI content should be handled, the paper shows how simply labeling a speaker as AI or human shifts people's reactions to misinformation."
+    }
   }
 ]
