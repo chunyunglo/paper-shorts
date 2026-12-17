@@ -1,9 +1,9 @@
 {
- "collected_at": "2026-12-16T12:48:56+00:00",
+ "collected_at": "2026-12-17T07:41:04+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 6,
-   "viewCount": 5556,
+   "viewCount": 5829,
    "videoCount": 87
   }
  },
@@ -3385,7 +3385,7 @@
    "paper": "Proverbs As A Window On Collective Prescriptions",
    "created": "2026-11-27T06:10:15+00:00",
    "metrics": {
-    "views": 32,
+    "views": 33,
     "likes": 1,
     "comments": 1,
     "duration": "PT1M19S",
@@ -4254,15 +4254,15 @@
    "paper": "Asymmetric rise in AI use during reviewer-author exchanges and shifts in peer review content and diversity",
    "created": "2026-12-13T06:08:53+00:00",
    "metrics": {
-    "views": 213,
-    "likes": 2,
+    "views": 345,
+    "likes": 3,
     "comments": 1,
     "duration": "PT1M5S",
     "privacy": "public",
     "published": "2026-12-13T11:04:00Z",
-    "estimatedMinutesWatched": 125,
-    "averageViewDuration": 95,
-    "averageViewPercentage": 147.21,
+    "estimatedMinutesWatched": 185,
+    "averageViewDuration": 76,
+    "averageViewPercentage": 117.14,
     "shares": 1,
     "subscribersGained": 1
    }
@@ -4279,15 +4279,15 @@
    "paper": "When Asking Becomes Scarce: Participation, Trust, and Governance in Online Knowledge Communities after Generative AI",
    "created": "2026-12-12T06:13:09+00:00",
    "metrics": {
-    "views": 808,
+    "views": 830,
     "likes": 6,
     "comments": 1,
     "duration": "PT1M1S",
     "privacy": "public",
     "published": "2026-12-12T11:04:02Z",
-    "estimatedMinutesWatched": 307,
-    "averageViewDuration": 56,
-    "averageViewPercentage": 91.99,
+    "estimatedMinutesWatched": 315,
+    "averageViewDuration": 55,
+    "averageViewPercentage": 90.36,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4304,12 +4304,17 @@
    "paper": "Social influence and collective wisdom in sequential estimation",
    "created": "2026-12-14T06:15:06+00:00",
    "metrics": {
-    "views": 263,
-    "likes": 3,
+    "views": 160,
+    "likes": 2,
     "comments": 1,
     "duration": "PT58S",
     "privacy": "public",
-    "published": "2026-12-14T11:03:41Z"
+    "published": "2026-12-14T11:03:41Z",
+    "estimatedMinutesWatched": 27,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 36.91,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4324,7 +4329,7 @@
    "paper": "When Do Students Turn to GenAI? Help-Seeking, Independent Effort, and Learning Practices in Computing Education",
    "created": "2026-12-15T06:16:19+00:00",
    "metrics": {
-    "views": 120,
+    "views": 193,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M3S",
@@ -4344,7 +4349,7 @@
    "paper": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
    "created": "2026-12-16T06:13:58+00:00",
    "metrics": {
-    "views": 9,
+    "views": 150,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M30S",

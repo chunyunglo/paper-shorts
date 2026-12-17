@@ -1,21 +1,21 @@
 # Channel analytics 頻道數據
 
-Updated 2026-12-16T12:48:56+00:00
+Updated 2026-12-17T07:41:04+00:00
 
 ```
-Collected 2026-12-16T12:48:56+00:00
-YouTube channel: 6 subscribers, 5556 total views, 87 videos
+Collected 2026-12-17T07:41:04+00:00
+YouTube channel: 6 subscribers, 5829 total views, 87 videos
 Note: instagram: no insights returned (token may lack the insights permission)
 Note: threads: no insights returned (token may lack the insights permission)
 Note: every short and talk show has one comment from us (the paper citation), and our replies to viewers count too, so comment counts overstate viewer comments; likes may include our own.
 
-short on youtube: 86 posts, average 64 views
-  by language: zh 95, en 17, pt 10
-  - 808 views, 6 likes, 1 comments, avg watched 92%, +0 subs | zh | I Ask AI First. Do Forums Still Get Questions?
+short on youtube: 86 posts, average 67 views
+  by language: zh 100, en 17, pt 10
+  - 830 views, 6 likes, 1 comments, avg watched 90%, +0 subs | zh | I Ask AI First. Do Forums Still Get Questions?
   - 387 views, 0 likes, 1 comments, avg watched 36%, +1 subs | zh | Talking Someone Out of a Conspiracy: Facts or Feelings?
+  - 345 views, 3 likes, 1 comments, avg watched 117%, +1 subs | zh | When Reviewers Use AI: More Questions, Less Variety
   - 320 views, 0 likes, 0 comments, avg watched 60%, +0 subs | zh | Higher Speeding Fines: Would You Actually Slow Down?
   - 303 views, 2 likes, 1 comments, avg watched 36%, +0 subs | zh | Same Kinds of Celebrities, Different Names Worldwide
-  - 263 views, 3 likes, 1 comments | zh | When Many People Copy the Shown Answer, the Crowd Gets Worse
   - 1 views, 0 likes, 1 comments, avg watched 0%, +0 subs | en | Same Groceries, Different Combos: A Health Clue
   - 0 views, 0 likes, 1 comments | zh | It's Packed. Why Do You Still Take That Train?
   - 0 views, 0 likes, 1 comments, avg watched 0%, +0 subs | zh | ChatGPT-Style Words Rose Unevenly Across Q&A Sites
@@ -89,18 +89,19 @@ Written 2026-12-11
 
 | kind | platform | lang | views | likes | comments | title |
 |---|---|---|---|---|---|---|
-| short | youtube | zh | 808 | 6 | 1 | [I Ask AI First. Do Forums Still Get Questions?](https://youtube.com/shorts/ozzREq170YQ) |
+| short | youtube | zh | 830 | 6 | 1 | [I Ask AI First. Do Forums Still Get Questions?](https://youtube.com/shorts/ozzREq170YQ) |
 | short | youtube | zh | 387 | 0 | 1 | [Talking Someone Out of a Conspiracy: Facts or Feelings?](https://youtube.com/shorts/mNU27zRj9dE) |
+| short | youtube | zh | 345 | 3 | 1 | [When Reviewers Use AI: More Questions, Less Variety](https://youtube.com/shorts/i89jfxu40Kk) |
 | short | youtube | zh | 320 | 0 | 0 | [Higher Speeding Fines: Would You Actually Slow Down?](https://youtube.com/shorts/POTOBQr_nwE) |
 | short | youtube | zh | 303 | 2 | 1 | [Same Kinds of Celebrities, Different Names Worldwide](https://youtube.com/shorts/av9N7K4LIu4) |
-| short | youtube | zh | 263 | 3 | 1 | [When Many People Copy the Shown Answer, the Crowd Gets Worse](https://youtube.com/shorts/JisJ0-14x6Y) |
 | short | youtube | zh | 234 | 1 | 1 | [When Everyone Uses AI on Resumes, Rankings Reshuffle](https://youtube.com/shorts/u1qGpeaFTIU) |
-| short | youtube | zh | 213 | 2 | 1 | [When Reviewers Use AI: More Questions, Less Variety](https://youtube.com/shorts/i89jfxu40Kk) |
+| short | youtube | zh | 193 | 0 | 1 | [Ask AI First on Homework? Students Felt Less Sure](https://youtube.com/shorts/cRXS-YQl5HU) |
 | short | youtube | zh | 182 | 0 | 1 | [Skating Judges: Taste or Strategy?](https://youtube.com/shorts/o4YTFOy84dc) |
+| short | youtube | zh | 160 | 2 | 1 | [When Many People Copy the Shown Answer, the Crowd Gets Worse](https://youtube.com/shorts/JisJ0-14x6Y) |
 | short | youtube | zh | 152 | 0 | 1 | [Does Seeing the Other Side Make You More Moderate?](https://youtube.com/shorts/YpHckZ_TXxU) |
+| short | youtube | zh | 150 | 0 | 1 | [Secret AI Swaps: Did Users Notice?](https://youtube.com/shorts/XgMM4V9TQgU) |
 | short | youtube | zh | 137 | 1 | 1 | [Why AI-Related Freelance Jobs Come With Bigger Budgets](https://youtube.com/shorts/fXQwLOq2XKo) |
 | short | youtube | zh | 130 | 1 | 1 | [Seen as AI, You Get a Smaller Share](https://youtube.com/shorts/c9S6CDi9wTY) |
-| short | youtube | zh | 120 | 0 | 1 | [Ask AI First on Homework? Students Felt Less Sure](https://youtube.com/shorts/cRXS-YQl5HU) |
 | short | youtube | zh | 117 | 0 | 0 | [Jobs Dropped the Degree. So Who Got Hired?](https://youtube.com/shorts/pwq_zfcaHyw) |
 | short | youtube | zh | 109 | 0 | 1 | [Can an AI Chat Cool Conspiracy Theories as They Spread?](https://youtube.com/shorts/REVfJB0z25o) |
 | short | youtube | zh | 108 | 0 | 0 | [Chat With AI Before You Argue? The Debate Got Better](https://youtube.com/shorts/LQQu8Wod-wA) |
@@ -126,8 +127,8 @@ Written 2026-12-11
 | short | youtube | zh | 37 | 0 | 1 | [Eight Weeks of Secret AI Persuasion Barely Moved Voters](https://youtube.com/shorts/aqsEcXcDOsU) |
 | short | youtube | zh | 34 | 1 | 0 | [Your Chatbot Questions May Already Pick a Side](https://youtube.com/shorts/Ojva2O77_q0) |
 | short | youtube | zh | 33 | 0 | 0 | [AI Wrote the Petitions. Did They Win More?](https://youtube.com/shorts/xnKYllQJ9Ec) |
+| short | youtube | zh | 33 | 1 | 1 | [50,000 Proverbs Analyzed: Advice Leans Careful, Honest](https://youtube.com/shorts/HzKX0d7_aTw) |
 | short | youtube | zh | 33 | 0 | 1 | [Same Transit Share, 12% More Driving in Madrid](https://youtube.com/shorts/lIv2PlUnz4E) |
-| short | youtube | zh | 32 | 1 | 1 | [50,000 Proverbs Analyzed: Advice Leans Careful, Honest](https://youtube.com/shorts/HzKX0d7_aTw) |
 | short | youtube | zh | 31 | 0 | 1 | [Fox Attacks Most, Yet Praises Its Own Even More](https://youtube.com/shorts/lVgjo-hfeVU) |
 | short | youtube | en | 30 | 0 | 1 | [Do You Trust the CDC? It Tracked Who Wore Masks](https://youtube.com/shorts/HQ2eUSb7yqI) |
 | short | youtube | en | 30 | 0 | 1 | [Opposite Bets, Similar Big Bettors](https://youtube.com/shorts/ZjTGCaua4oc) |
@@ -156,7 +157,6 @@ Written 2026-12-11
 | short | youtube | zh | 11 | 0 | 1 | [On a New Platform, Can a Computer Still Guess Who Reposts?](https://youtube.com/shorts/v33tfEUQYFI) |
 | short | youtube | en | 10 | 0 | 0 | [Could a Heat Wave Change Your Vote?](https://youtube.com/shorts/dSoqOfinKmw) |
 | short | youtube | en | 10 | 0 | 1 | [Quit AI for Two Weeks: Less Lonely?](https://youtube.com/shorts/SzaJxq_HGQg) |
-| short | youtube | zh | 9 | 0 | 1 | [Secret AI Swaps: Did Users Notice?](https://youtube.com/shorts/XgMM4V9TQgU) |
 | short | youtube | en | 8 | 0 | 0 | [Asking AI Before a Doctor Visit: Does It Help?](https://youtube.com/shorts/QyuzKp_UWgQ) |
 | short | youtube | en | 7 | 0 | 0 | [Near Cram Schools: Paying for Now or Betting on Later?](https://youtube.com/shorts/jUkMRmeQZaQ) |
 | short | youtube | en | 7 | 0 | 1 | [Ask AI Who to Vote For? Helpful, but Biased](https://youtube.com/shorts/FJ8h6qcuHi4) |
