@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-17T07:41:04+00:00",
+ "collected_at": "2026-12-18T07:03:22+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 6,
-   "viewCount": 5829,
-   "videoCount": 87
+   "viewCount": 5967,
+   "videoCount": 88
   }
  },
  "notes": [
@@ -3934,7 +3934,7 @@
    "paper": "Resume optimization with large language models disrupts candidate rankings in recruitment",
    "created": "2026-12-07T06:10:33+00:00",
    "metrics": {
-    "views": 234,
+    "views": 235,
     "likes": 1,
     "comments": 1,
     "duration": "PT1M1S",
@@ -4254,15 +4254,15 @@
    "paper": "Asymmetric rise in AI use during reviewer-author exchanges and shifts in peer review content and diversity",
    "created": "2026-12-13T06:08:53+00:00",
    "metrics": {
-    "views": 345,
+    "views": 350,
     "likes": 3,
     "comments": 1,
     "duration": "PT1M5S",
     "privacy": "public",
     "published": "2026-12-13T11:04:00Z",
-    "estimatedMinutesWatched": 185,
-    "averageViewDuration": 76,
-    "averageViewPercentage": 117.14,
+    "estimatedMinutesWatched": 187,
+    "averageViewDuration": 74,
+    "averageViewPercentage": 115.10000000000001,
     "shares": 1,
     "subscribersGained": 1
    }
@@ -4279,13 +4279,13 @@
    "paper": "When Asking Becomes Scarce: Participation, Trust, and Governance in Online Knowledge Communities after Generative AI",
    "created": "2026-12-12T06:13:09+00:00",
    "metrics": {
-    "views": 830,
+    "views": 824,
     "likes": 6,
     "comments": 1,
     "duration": "PT1M1S",
     "privacy": "public",
     "published": "2026-12-12T11:04:02Z",
-    "estimatedMinutesWatched": 315,
+    "estimatedMinutesWatched": 314,
     "averageViewDuration": 55,
     "averageViewPercentage": 90.36,
     "shares": 0,
@@ -4304,15 +4304,15 @@
    "paper": "Social influence and collective wisdom in sequential estimation",
    "created": "2026-12-14T06:15:06+00:00",
    "metrics": {
-    "views": 160,
-    "likes": 2,
+    "views": 263,
+    "likes": 3,
     "comments": 1,
     "duration": "PT58S",
     "privacy": "public",
     "published": "2026-12-14T11:03:41Z",
-    "estimatedMinutesWatched": 27,
-    "averageViewDuration": 21,
-    "averageViewPercentage": 36.91,
+    "estimatedMinutesWatched": 44,
+    "averageViewDuration": 20,
+    "averageViewPercentage": 36.13,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4329,12 +4329,17 @@
    "paper": "When Do Students Turn to GenAI? Help-Seeking, Independent Effort, and Learning Practices in Computing Education",
    "created": "2026-12-15T06:16:19+00:00",
    "metrics": {
-    "views": 193,
+    "views": 117,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M3S",
     "privacy": "public",
-    "published": "2026-12-15T11:03:34Z"
+    "published": "2026-12-15T11:03:34Z",
+    "estimatedMinutesWatched": 25,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 39.32,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4349,12 +4354,32 @@
    "paper": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
    "created": "2026-12-16T06:13:58+00:00",
    "metrics": {
-    "views": 150,
-    "likes": 0,
+    "views": 199,
+    "likes": 1,
     "comments": 1,
     "duration": "PT1M30S",
     "privacy": "public",
     "published": "2026-12-16T11:03:58Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261217-agency-of-expression-labeling-of-human-a",
+   "title": "Fake Election Post Labeled AI: More Open to Deleting It",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "youtube",
+   "id": "tLZgYnnwjr8",
+   "url": "https://youtube.com/shorts/tLZgYnnwjr8",
+   "paper": "Agency of Expression: Labeling of Human and AI Speakers in Online Environments",
+   "created": "2026-12-17T06:12:53+00:00",
+   "metrics": {
+    "views": 83,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT1M",
+    "privacy": "public",
+    "published": "2026-12-17T11:03:56Z"
    }
   },
   {
