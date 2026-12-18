@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-18
+
+- **短影音 Short** · [自己擲真骰子，你會更敢賭嗎？ / Roll It Yourself, Bet More? Real Dice vs. Computer](https://youtube.com/shorts/AoY2YJbGwiA)
+  - 論文 Paper: [Higher betting with physical dice: Evidence from a one-shot lottery](https://arxiv.org/abs/2612.24383) (arXiv econ.GN)
+  - 為什麼 Why: A lab experiment with a clear, relatable finding (people bet 7.5 points more often with a physical die than a computer draw) that is easy to show in 3-4 visual steps and touches everyday decisions about money and luck. Signals: Notes favor everyday non-AI decision topics alternating with AI ones, and recent episodes were all AI or platform-related, so a non-AI daily-decision paper fits.
+
 ## 2026-12-17
 
 - **短影音 Short** · [選舉假消息標成AI，更願意考慮刪 / Fake Election Post Labeled AI: More Open to Deleting It](https://youtube.com/shorts/tLZgYnnwjr8)

@@ -18624,5 +18624,314 @@
       "region": "US",
       "link": "As US states sue AI companies and the public debates how AI content should be handled, the paper shows how simply labeling a speaker as AI or human shifts people's reactions to misinformation."
     }
+  },
+  {
+    "episode": "20261218-higher-betting-with-physical-dice-eviden",
+    "created": "2026-12-18T06:08:03+00:00",
+    "paper": {
+      "id": "arxiv:2612.24383",
+      "title": "Higher betting with physical dice: Evidence from a one-shot lottery",
+      "abstract": "Do people bet more often when a lottery is settled by a physical die roll than by a computer draw? In a laboratory experiment, 147 participants chose between a 50% chance of winning £5 and a guaranteed £1.80. The betting rate was 7.5 percentage points higher with the physical die (p = .0154). Across seven regressions, with and without controls, the estimated difference ranged from 7.5 to 12.5 percentage points. Thus, the way a lottery is settled can affect how much risk people take in the lab, even when the stated odds and payoffs are the same.",
+      "authors": [
+        "Philipp Külpmann",
+        "Marieke Pahlke"
+      ],
+      "venue": "arXiv econ.GN",
+      "url": "https://arxiv.org/abs/2612.24383",
+      "pdf_url": "https://arxiv.org/pdf/2612.24383v1",
+      "doi": null,
+      "published": "2026-12-15",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "自己擲骰子決定輸贏，我會更敢賭嗎？",
+      "answer_zh": "同樣機率下，親手擲真骰子的人比較敢賭。",
+      "title_zh": "自己擲真骰子，你會更敢賭嗎？",
+      "title_en": "Roll It Yourself, Bet More? Real Dice vs. Computer",
+      "paper_title_zh": "實體骰子帶來更高的下注率：來自一次性彩券的證據",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "開場",
+          "heading_en": "HOOK",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "真骰子更敢賭？",
+          "big_text_en": "Real dice, more bets?",
+          "lines": [
+            {
+              "zh": "骰子在你手上，你會更敢賭嗎？",
+              "en": "Would you gamble more if you held the dice?"
+            },
+            {
+              "zh": "同樣的機率，電腦擲或自己擲，有差嗎？",
+              "en": "Same odds. Does it matter who rolls?"
+            }
+          ]
+        },
+        {
+          "visual": "paper",
+          "heading_zh": "來源",
+          "heading_en": "THE SOURCE",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "這是英國華威大學實驗室做的實驗。",
+              "en": "A lab experiment at the University of Warwick in the UK."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "設定",
+          "heading_en": "THE SETUP",
+          "labels": [
+            "參加者",
+            "賭一把",
+            "穩拿1.8英鎊"
+          ],
+          "labels_en": [
+            "Participants",
+            "Gamble",
+            "Safe £1.80"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "每個參加者只做一次選擇。",
+              "en": "Each person made just one choice."
+            },
+            {
+              "zh": "賭一把：像擲硬幣的機會，贏了拿五英鎊。",
+              "en": "Gamble: a coin-flip chance at five pounds."
+            },
+            {
+              "zh": "或者不賭，穩拿一點八英鎊。",
+              "en": "Or skip it and take a sure £1.80."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "關鍵差異",
+          "heading_en": "THE TWIST",
+          "labels": [
+            "自己擲",
+            "電腦擲"
+          ],
+          "labels_en": [
+            "You roll",
+            "Computer rolls"
+          ],
+          "values": [],
+          "big_text": "誰來擲",
+          "big_text_en": "Who rolls",
+          "lines": [
+            {
+              "zh": "差別只有一個：怎麼決定輸贏。",
+              "en": "Only one thing differed: how the win was decided."
+            },
+            {
+              "zh": "一組自己擲真的骰子。",
+              "en": "One group rolled a real die themselves."
+            },
+            {
+              "zh": "另一組被告知，實驗結束時由電腦擲。",
+              "en": "The other was told a computer would roll at the end."
+            },
+            {
+              "zh": "兩組聽到的機率和獎金完全一樣。",
+              "en": "Both heard the exact same odds and prizes."
+            }
+          ]
+        },
+        {
+          "visual": "bars",
+          "heading_zh": "結果",
+          "heading_en": "THE RESULT",
+          "labels": [
+            "電腦",
+            "自己擲"
+          ],
+          "labels_en": [
+            "Computer",
+            "Own roll"
+          ],
+          "values": [
+            79.17,
+            86.67
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "結果，電腦擲的那組，約八成選賭。",
+              "en": "With the computer, about eight in ten chose to gamble."
+            },
+            {
+              "zh": "自己擲骰子的那組，近九成選賭。",
+              "en": "With their own die, nearly nine in ten did."
+            },
+            {
+              "zh": "同樣機率，親手擲的人比較敢賭。",
+              "en": "Same odds, but rolling it yourself meant more bets."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "但是",
+          "heading_en": "BUT",
+          "labels": [
+            "原因不明",
+            "信任骰子",
+            "擲骰好玩"
+          ],
+          "labels_en": [
+            "Cause unclear",
+            "Trust the die",
+            "Rolling is fun"
+          ],
+          "values": [],
+          "big_text": "原因未明",
+          "big_text_en": "Reason unclear",
+          "lines": [
+            {
+              "zh": "但為什麼會這樣，研究沒有測出來。",
+              "en": "But the study didn't measure why this happens."
+            },
+            {
+              "zh": "可能是更信任真骰子，或是擲骰比較好玩。",
+              "en": "Maybe people trust a real die more, or rolling is just fun."
+            },
+            {
+              "zh": "而且這只是一次小額的實驗室選擇。",
+              "en": "And it was one small choice in a lab."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "自己擲，更敢賭",
+          "big_text_en": "Roll it yourself, bet more",
+          "lines": [
+            {
+              "zh": "在這個實驗裡，親手擲骰的人比較敢賭。",
+              "en": "In this experiment, people who rolled themselves bet more."
+            },
+            {
+              "zh": "所以下次骰子在你手上，你會更敢賭嗎？",
+              "en": "So next time the dice are in your hand, will you gamble more?"
+            }
+          ]
+        }
+      ],
+      "description_zh": "同樣的機率和獎金，自己擲真骰子，會不會更敢賭？英國華威大學的實驗室找來147人，讓他們在賭一把和穩拿1.8英鎊之間選一次。自己擲骰子的人，選擇賭的比電腦擲的人多。研究沒有查明原因，而且只是實驗室裡的一次小選擇。",
+      "description_en": "Same odds, same prizes: does it matter whether a computer or a real die decides? In a UK lab study, people who rolled a physical die themselves chose to gamble more often. But the reason is unclear, and it was one small lab choice.",
+      "hashtags": [
+        "行為經濟學",
+        "骰子",
+        "賭博心理",
+        "風險決策",
+        "實驗室研究",
+        "BehavioralEconomics",
+        "RiskTaking",
+        "Dice"
+      ],
+      "keep_zh": "自我檢查：下次要決定賭不賭之前，先問自己：我是因為機率真的划算才想賭，還是因為「親手擲」的感覺才想賭？",
+      "keep_en": "Self-check: Before your next gamble, ask yourself: do I want to bet because the odds are good, or just because I get to roll the dice myself?",
+      "share_zh": "愛玩骰子桌遊的朋友",
+      "share_en": "the friend who insists on rolling the dice",
+      "method_summary": "The authors ran a one-shot lottery experiment at a university laboratory in the UK (University of Warwick) in March 2016. 147 participants (mean age about 21, mostly female, recruited from a student subject pool) made a single choice between a risky option and a safe one. The risky option paid £5 with a stated 50% chance (framed as a roll of a 10-sided die, where 5 or higher wins) and zero otherwise. The safe option paid £1.80 for certain. In one treatment (75 people) participants rolled a physical die themselves. In the other (72 people) they were told a computer would perform the roll at the end of the experiment. Both scripts said all outcomes were equally likely. The risky option was chosen by 86.67% in the physical-die condition and 79.17% in the computer condition, a difference of 7.5 percentage points. The authors estimated this with a linear regression and a wild cluster bootstrap clustered by session (six sessions). Adding controls such as risk attitude from an earlier task, earnings, age and gender kept the difference positive, ranging from 7.5 to 12.5 percentage points across seven specifications. The authors suggest explanations such as familiarity or trust in physical dice, or added enjoyment of rolling, but did not measure them.",
+      "limitations": "The study is a single lab experiment with 147 mostly young university participants and only one small-stakes choice each, so it may not generalize to real gambling or other populations. Only six sessions were run, which makes statistical inference delicate. The paper does not show why physical dice raise betting (trust, familiarity or enjoyment were not measured), nor whether the effect is broad or driven by a few people who prefer physical dice. The authors do not state that participants were randomly assigned to conditions. The paper does not say whether participants in the computer condition could watch the computer's roll.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "自己擲骰子，你會更敢賭嗎？",
+          "機率完全一樣，誰來擲有差嗎？"
+        ],
+        [
+          "英國華威大學的實驗室，找來一百四十七個人。"
+        ],
+        [
+          "每個人只做一次選擇。",
+          "賭一把：五成機會贏五英鎊，輸了拿零。",
+          "不賭，就穩拿1.8英鎊。"
+        ],
+        [
+          "只有一件事不一樣：輸贏怎麼決定。",
+          "一組自己擲一顆真骰子。",
+          "另一組被告知，電腦會在實驗結束時擲。",
+          "兩組聽到的機率和獎金，完全一樣。"
+        ],
+        [
+          "電腦擲的那組，大約八成選擇賭。",
+          "自己擲骰子的，快九成。",
+          "機率一樣，自己擲的人賭得更多。"
+        ],
+        [
+          "不過，研究沒有量為什麼會這樣。",
+          "可能更信真骰子，也可能擲骰子比較好玩。",
+          "而且只是實驗室裡的一次小選擇。"
+        ],
+        [
+          "這個實驗裡，自己擲的人比較敢賭。",
+          "所以，自己擲骰子，你會更敢賭嗎？"
+        ]
+      ],
+      "icons": [
+        [],
+        [],
+        [
+          "users",
+          "dice",
+          "coin-pound"
+        ],
+        [
+          "hand-grab",
+          "device-laptop"
+        ],
+        [
+          "device-laptop",
+          "dice"
+        ],
+        [
+          "help-circle",
+          "shield-check",
+          "mood-smile"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 56.26,
+        "cover_offset_ms": 6310,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "AoY2YJbGwiA",
+          "url": "https://youtube.com/shorts/AoY2YJbGwiA"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261218-higher-betting-with-physical-dice-eviden",
+    "pick_reason": "A lab experiment with a clear, relatable finding (people bet 7.5 points more often with a physical die than a computer draw) that is easy to show in 3-4 visual steps and touches everyday decisions about money and luck. Signals: Notes favor everyday non-AI decision topics alternating with AI ones, and recent episodes were all AI or platform-related, so a non-AI daily-decision paper fits."
   }
 ]
