@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-19
+
+- **短影音 Short** · [日本大學生調查：越信任AI，越可能交過沒改的答案 / Japan: Trusting AI More Linked to Handing It In Unedited](https://youtube.com/shorts/hNr471qvm4s)
+  - 論文 Paper: [Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students](https://arxiv.org/abs/2612.27893) (arXiv cs.CY)
+  - 為什麼 Why: A survey of 535 university students on submitting unedited AI output is a concrete, relatable behavior (36.3% did it) that a Taiwanese student viewer would recognize, and it can be explained in a few steps. Signals: Recent AI-replaces-human-judgment topics did well, and the playbook favors school and daily-life behavior; a school-related AI topic was chosen, though homework use appeared recently, so quality was weighed against that overlap.
+
 ## 2026-12-18
 
 - **短影音 Short** · [自己擲真骰子，你會更敢賭嗎？ / Roll It Yourself, Bet More? Real Dice vs. Computer](https://youtube.com/shorts/AoY2YJbGwiA)

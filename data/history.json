@@ -18933,5 +18933,312 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261218-higher-betting-with-physical-dice-eviden",
     "pick_reason": "A lab experiment with a clear, relatable finding (people bet 7.5 points more often with a physical die than a computer draw) that is easy to show in 3-4 visual steps and touches everyday decisions about money and luck. Signals: Notes favor everyday non-AI decision topics alternating with AI ones, and recent episodes were all AI or platform-related, so a non-AI daily-decision paper fits."
+  },
+  {
+    "episode": "20261219-attitudinal-and-behavioral-correlates-of",
+    "created": "2026-12-19T06:09:54+00:00",
+    "paper": {
+      "id": "arxiv:2612.27893",
+      "title": "Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students",
+      "abstract": "Generative artificial intelligence (AI) can complete many assignments intended for beginner and intermediate language learners. In August 2025, we conducted an anonymous online survey of 535 Japanese university students who had used generative AI for foreign language learning. Overall, 36.3% reported submitting unedited AI output as their answer to a foreign language assignment. This figure exceeded those reported in surveys of general coursework in the UK, the US, Italy, and Japan (0.3%-25.8%), although differences in sampling and question wording limit direct comparison. In a logistic regression of 296 complete cases, greater trust in AI output, more frequent comparison of outputs across tools, and greater anxiety when AI was unavailable were independently associated with higher odds of verbatim submission. Students who compared outputs were more likely to trust AI and reported more hours of AI use per week. Such comparisons may not always reflect critical evaluation, although respondents' reasons for comparing outputs were not assessed. As reasons for verbatim submission, respondents cited time pressure, the lack of an explicit prohibition, and difficulty completing assignments independently. The findings have implications for assignment design, explicit AI-use policies, and process-based assessment.",
+      "authors": [
+        "Sachiko Kimura",
+        "Shin-nosuke Ishikawa"
+      ],
+      "venue": "arXiv cs.CY",
+      "url": "https://arxiv.org/abs/2612.27893",
+      "pdf_url": "https://arxiv.org/pdf/2612.27893v1",
+      "doi": null,
+      "published": "2026-12-17",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "我很信任AI，作業會直接交出去嗎？",
+      "answer_zh": "越信任AI的人，更可能說自己交過沒改的AI答案。",
+      "title_zh": "日本大學生調查：越信任AI，越可能交過沒改的答案",
+      "title_en": "Japan: Trusting AI More Linked to Handing It In Unedited",
+      "paper_title_zh": "原封不動交出AI答案的態度與行為關聯：535位日本大學生調查",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "答案",
+          "heading_en": "THE ANSWER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "越信越可能照交",
+          "big_text_en": "More trust, more copying",
+          "lines": [
+            {
+              "zh": "越信任AI，越可能說自己照交過",
+              "en": "Students who trust AI more are likelier to say they've copied it."
+            },
+            {
+              "zh": "日本五百多位大學生的問卷，怎麼看出來的？",
+              "en": "Based on a survey of Japanese students. So how could anyone tell?"
+            }
+          ]
+        },
+        {
+          "visual": "crowd",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "學生",
+            "外語課",
+            "AI"
+          ],
+          "labels_en": [
+            "Students",
+            "Language class",
+            "AI"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "日本團隊匿名問了五百多位大學生。",
+              "en": "A Japanese team anonymously surveyed over 500 college students."
+            },
+            {
+              "zh": "他們都用AI學過外語。",
+              "en": "All of them had used AI to study foreign languages."
+            },
+            {
+              "zh": "有沒有把AI的答案，原封不動交出去？",
+              "en": "Had they ever handed in an AI answer without changing it?"
+            }
+          ]
+        },
+        {
+          "visual": "waffle",
+          "heading_zh": "結果",
+          "heading_en": "THE RESULT",
+          "labels": [
+            "說有"
+          ],
+          "labels_en": [
+            "Said yes"
+          ],
+          "values": [
+            36.3
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "結果，超過三分之一的人說有。",
+              "en": "Over a third of them said yes."
+            },
+            {
+              "zh": "這群用AI的學生裡，自稱照交過的不少。",
+              "en": "Among these AI-using students, quite a few say they've done it."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "兩個線索",
+          "heading_en": "TWO CLUES",
+          "labels": [
+            "信任AI",
+            "同題問多個AI"
+          ],
+          "labels_en": [
+            "Trust in AI",
+            "Ask many AIs"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "問卷也問了他們的習慣。",
+              "en": "The survey also asked about their habits."
+            },
+            {
+              "zh": "有多信任AI？有沒有同一題問好幾個AI？",
+              "en": "How much do they trust AI? Do they ask the same thing to several AIs?"
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "差距",
+          "heading_en": "THE GAP",
+          "labels": [
+            "信任又多問",
+            "不信任不多問"
+          ],
+          "labels_en": [
+            "Trust+ask many",
+            "Neither"
+          ],
+          "values": [
+            47.8,
+            13.8
+          ],
+          "big_text": "近一半 vs 七分之一",
+          "big_text_en": "Nearly half vs ~1 in 7",
+          "lines": [
+            {
+              "zh": "信任AI又愛多問的人，近一半照交過。",
+              "en": "Among those who trust AI and ask several, nearly half had."
+            },
+            {
+              "zh": "不信任、也不多問的人，只有約七分之一。",
+              "en": "Among those who do neither, only about one in seven."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "小心",
+          "heading_en": "CAUTION",
+          "labels": [
+            "多問幾個AI",
+            "挑一個交？",
+            "沒問原因"
+          ],
+          "labels_en": [
+            "Ask many AIs",
+            "Pick one?",
+            "Why? Unasked"
+          ],
+          "values": [],
+          "big_text": "多問不一定是查證",
+          "big_text_en": "Asking more isn't checking",
+          "lines": [
+            {
+              "zh": "多問幾個AI，也許只是在挑一份來交。",
+              "en": "Asking several AIs may just be picking one to hand in."
+            },
+            {
+              "zh": "但問卷沒問原因，這只是推測。",
+              "en": "But the survey never asked why, so that's only a guess."
+            },
+            {
+              "zh": "也可能是常照交的人，後來才更信任AI。",
+              "en": "Or maybe people who often copy simply came to trust AI more."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "越信任，越要多想",
+          "big_text_en": "Trust more, think more",
+          "lines": [
+            {
+              "zh": "越是信任一個答案，越該自己再想一遍。",
+              "en": "The more you trust an answer, the more you should rethink it yourself."
+            },
+            {
+              "zh": "調查裡，越信任AI，越可能說自己照交過",
+              "en": "In this survey, students who trust AI more were likelier to say they'd copied it."
+            }
+          ]
+        }
+      ],
+      "description_zh": "日本研究團隊匿名調查五百多位用AI學外語的大學生，問他們有沒有把AI的答案不改就交出去。超過三分之一的人說有，而且越信任AI的人，越可能這樣說。不過這是自己回報的問卷，只看得出關聯，看不出誰影響誰。",
+      "description_en": "Japanese researchers anonymously surveyed over 500 university students who use AI to study foreign languages. More than a third had submitted unedited AI output as an assignment. Students who trusted AI more, compared several AI tools, or felt anxious without AI were more likely to say so. It's a self-report survey, so it shows associations, not causes. Paper: Kimura & Ishikawa (2026), arXiv.",
+      "hashtags": [
+        "AI作業",
+        "大學生",
+        "生成式AI",
+        "學術誠信",
+        "外語學習",
+        "行為科學",
+        "AIandEducation",
+        "BehaviorDecoded"
+      ],
+      "keep_zh": "自我檢查：下次想直接交出AI給的答案前，先問自己：不看螢幕，我能用自己的話把它講一遍嗎？講不出來，就先改寫再交。",
+      "keep_en": "Self-check: before you hand in an AI answer, ask yourself: could I explain it in my own words without looking at the screen?",
+      "share_zh": "習慣多問幾個AI的朋友",
+      "share_en": "the friend who always asks several AIs",
+      "method_summary": "In August 2025, Kimura and Ishikawa ran an anonymous online panel survey through a Japanese research company. It covered 535 Japanese university students who had used generative AI for foreign language learning and who studied English plus another foreign language. The key outcome item asked whether the student had ever submitted AI-generated output without modification as an answer to a foreign language assignment. Overall, 194 students (36.3%) said yes. That is higher than rates in earlier surveys of general coursework (0.3% to 25.8%), though sampling and wording differ, so the comparison is only illustrative. Other items asked about trust in AI output, whether they compare outputs across several AI tools, anxiety when AI is unavailable, weekly AI hours, study hours and grades. A logistic regression with ten variables entered together (296 complete cases) found three independent correlates of verbatim submission: more trust in AI (OR 1.53), more frequent comparison of tools (OR 1.34) and more anxiety without AI (OR 1.31). Weekly usage volume was not independently associated. Among students who trusted AI and compared outputs, 47.8% reported verbatim submission, versus 13.8% among those who did neither. Common stated reasons were time pressure, no explicit ban, and difficulty doing the work alone.",
+      "limitations": "This is a cross-sectional, self-reported survey of AI-using Japanese university students in foreign-language courses, so it shows associations, not causes, and reverse causality is possible. The outcome is whether a student has ever submitted unedited AI output, not how often. Social desirability may cause underreporting. Trust and anxiety were measured with single items. The regression used only 296 complete cases. The survey did not ask why students compare outputs, so the idea that comparison means picking an answer to submit is only an interpretation. Comparisons with other countries' surveys are not statistically valid. Results may not generalize beyond this setting.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "越信任AI，越可能說自己照交過。",
+          "怎麼知道的？有人匿名問了五百多位日本大學生。"
+        ],
+        [
+          "日本的研究團隊，匿名問了五百多位大學生。",
+          "他們都用過AI學外語。",
+          "有沒有把AI的答案，不改就交出去過？"
+        ],
+        [
+          "超過三分之一的人說有。",
+          "在這些用AI的學生裡，不少人說自己做過。"
+        ],
+        [
+          "同一份問卷，還問了他們的習慣。",
+          "有多信任AI？",
+          "會不會同一題丟給好幾個AI問？"
+        ],
+        [
+          "信任AI又愛多問的人，近一半原封不動交過。",
+          "兩樣都沒有的人，只有大約七分之一。"
+        ],
+        [
+          "多問幾個AI，聽起來像在查證。",
+          "也可能只是在挑一個最滿意的來交。",
+          "但問卷沒問原因，這只是猜測。",
+          "說不定是常照交的人，才越來越信任AI。"
+        ],
+        [
+          "越是信任一個答案，越該自己再想一遍。",
+          "調查裡，越信任AI，越可能說自己照交過。"
+        ]
+      ],
+      "icons": [
+        [],
+        [
+          "users"
+        ],
+        [
+          "check"
+        ],
+        [
+          "thumb-up",
+          "robot"
+        ],
+        [
+          "users-group",
+          "user"
+        ],
+        [
+          "robot",
+          "question-mark",
+          "help-circle"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 52.48,
+        "cover_offset_ms": 8002,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "hNr471qvm4s",
+          "url": "https://youtube.com/shorts/hNr471qvm4s"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261219-attitudinal-and-behavioral-correlates-of",
+    "pick_reason": "A survey of 535 university students on submitting unedited AI output is a concrete, relatable behavior (36.3% did it) that a Taiwanese student viewer would recognize, and it can be explained in a few steps. Signals: Recent AI-replaces-human-judgment topics did well, and the playbook favors school and daily-life behavior; a school-related AI topic was chosen, though homework use appeared recently, so quality was weighed against that overlap."
   }
 ]
