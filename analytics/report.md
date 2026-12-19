@@ -1,20 +1,20 @@
 # Channel analytics 頻道數據
 
-Updated 2026-12-18T07:03:22+00:00
+Updated 2026-12-19T06:51:00+00:00
 
 ```
-Collected 2026-12-18T07:03:22+00:00
-YouTube channel: 6 subscribers, 5967 total views, 88 videos
+Collected 2026-12-19T06:51:00+00:00
+YouTube channel: 6 subscribers, 6065 total views, 89 videos
 Note: instagram: no insights returned (token may lack the insights permission)
 Note: threads: no insights returned (token may lack the insights permission)
 Note: every short and talk show has one comment from us (the paper citation), and our replies to viewers count too, so comment counts overstate viewer comments; likes may include our own.
 
-short on youtube: 87 posts, average 68 views
-  by language: zh 101, en 17, pt 10
-  - 824 views, 6 likes, 1 comments, avg watched 90%, +0 subs | zh | I Ask AI First. Do Forums Still Get Questions?
+short on youtube: 88 posts, average 69 views
+  by language: zh 103, en 17, pt 10
+  - 824 views, 6 likes, 1 comments, avg watched 91%, +0 subs | zh | I Ask AI First. Do Forums Still Get Questions?
   - 387 views, 0 likes, 1 comments, avg watched 36%, +1 subs | zh | Talking Someone Out of a Conspiracy: Facts or Feelings?
   - 350 views, 3 likes, 1 comments, avg watched 115%, +1 subs | zh | When Reviewers Use AI: More Questions, Less Variety
-  - 320 views, 0 likes, 0 comments, avg watched 60%, +0 subs | zh | Higher Speeding Fines: Would You Actually Slow Down?
+  - 322 views, 0 likes, 0 comments, avg watched 60%, +0 subs | zh | Higher Speeding Fines: Would You Actually Slow Down?
   - 303 views, 2 likes, 1 comments, avg watched 36%, +0 subs | zh | Same Kinds of Celebrities, Different Names Worldwide
   - 1 views, 0 likes, 1 comments, avg watched 0%, +0 subs | en | Same Groceries, Different Combos: A Health Clue
   - 0 views, 0 likes, 1 comments | zh | It's Packed. Why Do You Still Take That Train?
@@ -92,23 +92,24 @@ Written 2026-12-18
 | short | youtube | zh | 824 | 6 | 1 | [I Ask AI First. Do Forums Still Get Questions?](https://youtube.com/shorts/ozzREq170YQ) |
 | short | youtube | zh | 387 | 0 | 1 | [Talking Someone Out of a Conspiracy: Facts or Feelings?](https://youtube.com/shorts/mNU27zRj9dE) |
 | short | youtube | zh | 350 | 3 | 1 | [When Reviewers Use AI: More Questions, Less Variety](https://youtube.com/shorts/i89jfxu40Kk) |
-| short | youtube | zh | 320 | 0 | 0 | [Higher Speeding Fines: Would You Actually Slow Down?](https://youtube.com/shorts/POTOBQr_nwE) |
+| short | youtube | zh | 322 | 0 | 0 | [Higher Speeding Fines: Would You Actually Slow Down?](https://youtube.com/shorts/POTOBQr_nwE) |
 | short | youtube | zh | 303 | 2 | 1 | [Same Kinds of Celebrities, Different Names Worldwide](https://youtube.com/shorts/av9N7K4LIu4) |
-| short | youtube | zh | 263 | 3 | 1 | [When Many People Copy the Shown Answer, the Crowd Gets Worse](https://youtube.com/shorts/JisJ0-14x6Y) |
+| short | youtube | zh | 278 | 3 | 1 | [When Many People Copy the Shown Answer, the Crowd Gets Worse](https://youtube.com/shorts/JisJ0-14x6Y) |
 | short | youtube | zh | 235 | 1 | 1 | [When Everyone Uses AI on Resumes, Rankings Reshuffle](https://youtube.com/shorts/u1qGpeaFTIU) |
-| short | youtube | zh | 199 | 1 | 1 | [Secret AI Swaps: Did Users Notice?](https://youtube.com/shorts/XgMM4V9TQgU) |
+| short | youtube | zh | 198 | 0 | 1 | [Ask AI First on Homework? Students Felt Less Sure](https://youtube.com/shorts/cRXS-YQl5HU) |
 | short | youtube | zh | 182 | 0 | 1 | [Skating Judges: Taste or Strategy?](https://youtube.com/shorts/o4YTFOy84dc) |
+| short | youtube | zh | 155 | 0 | 1 | [Secret AI Swaps: Did Users Notice?](https://youtube.com/shorts/XgMM4V9TQgU) |
 | short | youtube | zh | 152 | 0 | 1 | [Does Seeing the Other Side Make You More Moderate?](https://youtube.com/shorts/YpHckZ_TXxU) |
 | short | youtube | zh | 137 | 1 | 1 | [Why AI-Related Freelance Jobs Come With Bigger Budgets](https://youtube.com/shorts/fXQwLOq2XKo) |
 | short | youtube | zh | 130 | 1 | 1 | [Seen as AI, You Get a Smaller Share](https://youtube.com/shorts/c9S6CDi9wTY) |
+| short | youtube | zh | 124 | 0 | 1 | [Fake Election Post Labeled AI: More Open to Deleting It](https://youtube.com/shorts/tLZgYnnwjr8) |
 | short | youtube | zh | 117 | 0 | 0 | [Jobs Dropped the Degree. So Who Got Hired?](https://youtube.com/shorts/pwq_zfcaHyw) |
-| short | youtube | zh | 117 | 0 | 1 | [Ask AI First on Homework? Students Felt Less Sure](https://youtube.com/shorts/cRXS-YQl5HU) |
 | short | youtube | zh | 109 | 0 | 1 | [Can an AI Chat Cool Conspiracy Theories as They Spread?](https://youtube.com/shorts/REVfJB0z25o) |
 | short | youtube | zh | 108 | 0 | 0 | [Chat With AI Before You Argue? The Debate Got Better](https://youtube.com/shorts/LQQu8Wod-wA) |
 | short | youtube | zh | 96 | 0 | 1 | [News Hoppers Narrowed More Than News Returners](https://youtube.com/shorts/dIZEEq7Yxr4) |
+| short | youtube | zh | 93 | 0 | 1 | [Roll It Yourself, Bet More? Real Dice vs. Computer](https://youtube.com/shorts/AoY2YJbGwiA) |
 | short | youtube | en | 88 | 0 | 1 | [Talking Someone Out of a Conspiracy: Facts or Feelings?](https://youtube.com/shorts/dBHNZqPBrDY) |
 | short | youtube | en | 86 | 1 | 1 | [Skating Judges: Taste or Strategy?](https://youtube.com/shorts/K3-GSDT_iFA) |
-| short | youtube | zh | 83 | 0 | 1 | [Fake Election Post Labeled AI: More Open to Deleting It](https://youtube.com/shorts/tLZgYnnwjr8) |
 | short | youtube | zh | 78 | 0 | 1 | [Do You Trust the CDC? It Tracked Who Wore Masks](https://youtube.com/shorts/RX7_DlP9JNA) |
 | short | youtube | zh | 72 | 0 | 0 | [AI at Work Didn't Isolate People. It Rewired Their Teams](https://youtube.com/shorts/NIgmSuPHtns) |
 | short | youtube | zh | 68 | 0 | 1 | [Quit AI for Two Weeks: Less Lonely?](https://youtube.com/shorts/SFR4qSgXa0w) |

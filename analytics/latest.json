@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-18T07:03:22+00:00",
+ "collected_at": "2026-12-19T06:51:00+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 6,
-   "viewCount": 5967,
-   "videoCount": 88
+   "viewCount": 6065,
+   "videoCount": 89
   }
  },
  "notes": [
@@ -1702,15 +1702,15 @@
    "paper": "Sanctions, Evasion, and Deterrence: Evidence from Speeding Enforcement",
    "created": "2026-11-09T06:17:28+00:00",
    "metrics": {
-    "views": 320,
+    "views": 322,
     "likes": 0,
     "comments": 0,
     "duration": "PT49S",
     "privacy": "public",
     "published": "2026-11-09T11:07:23Z",
-    "estimatedMinutesWatched": 83,
+    "estimatedMinutesWatched": 84,
     "averageViewDuration": 29,
-    "averageViewPercentage": 59.81999999999999,
+    "averageViewPercentage": 59.69,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4262,7 +4262,7 @@
     "published": "2026-12-13T11:04:00Z",
     "estimatedMinutesWatched": 187,
     "averageViewDuration": 74,
-    "averageViewPercentage": 115.10000000000001,
+    "averageViewPercentage": 115.11,
     "shares": 1,
     "subscribersGained": 1
    }
@@ -4287,7 +4287,7 @@
     "published": "2026-12-12T11:04:02Z",
     "estimatedMinutesWatched": 314,
     "averageViewDuration": 55,
-    "averageViewPercentage": 90.36,
+    "averageViewPercentage": 90.95,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4304,15 +4304,15 @@
    "paper": "Social influence and collective wisdom in sequential estimation",
    "created": "2026-12-14T06:15:06+00:00",
    "metrics": {
-    "views": 263,
+    "views": 278,
     "likes": 3,
     "comments": 1,
     "duration": "PT58S",
     "privacy": "public",
     "published": "2026-12-14T11:03:41Z",
-    "estimatedMinutesWatched": 44,
-    "averageViewDuration": 20,
-    "averageViewPercentage": 36.13,
+    "estimatedMinutesWatched": 48,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 36.73,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4329,15 +4329,15 @@
    "paper": "When Do Students Turn to GenAI? Help-Seeking, Independent Effort, and Learning Practices in Computing Education",
    "created": "2026-12-15T06:16:19+00:00",
    "metrics": {
-    "views": 117,
+    "views": 198,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M3S",
     "privacy": "public",
     "published": "2026-12-15T11:03:34Z",
-    "estimatedMinutesWatched": 25,
-    "averageViewDuration": 24,
-    "averageViewPercentage": 39.32,
+    "estimatedMinutesWatched": 37,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 35.93,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4354,12 +4354,17 @@
    "paper": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
    "created": "2026-12-16T06:13:58+00:00",
    "metrics": {
-    "views": 199,
-    "likes": 1,
+    "views": 155,
+    "likes": 0,
     "comments": 1,
     "duration": "PT1M30S",
     "privacy": "public",
-    "published": "2026-12-16T11:03:58Z"
+    "published": "2026-12-16T11:03:58Z",
+    "estimatedMinutesWatched": 104,
+    "averageViewDuration": 72,
+    "averageViewPercentage": 80.68,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4374,12 +4379,32 @@
    "paper": "Agency of Expression: Labeling of Human and AI Speakers in Online Environments",
    "created": "2026-12-17T06:12:53+00:00",
    "metrics": {
-    "views": 83,
+    "views": 124,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M",
     "privacy": "public",
     "published": "2026-12-17T11:03:56Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261218-higher-betting-with-physical-dice-eviden",
+   "title": "Roll It Yourself, Bet More? Real Dice vs. Computer",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "youtube",
+   "id": "AoY2YJbGwiA",
+   "url": "https://youtube.com/shorts/AoY2YJbGwiA",
+   "paper": "Higher betting with physical dice: Evidence from a one-shot lottery",
+   "created": "2026-12-18T06:08:03+00:00",
+   "metrics": {
+    "views": 93,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT57S",
+    "privacy": "public",
+    "published": "2026-12-18T11:03:42Z"
    }
   },
   {
