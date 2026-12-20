@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-20
+
+- **短影音 Short** · [有人酸你的成就，他們在酸什麼？ / What Trolls Sneer At When You Share a Win](https://youtube.com/shorts/hNjLGJchrV0)
+  - 論文 Paper: ["Some Peers Simply Cannot Stand Seeing Others Do Well": Trolling, Social Comparison, and the Anatomy of Digital Hostility on Chinese Social Media](https://arxiv.org/abs/2612.28102) (arXiv cs.HC)
+  - 為什麼 Why: It analyzes 60,823 Xiaohongshu comments with LLM classification to show what trolling targets and why, which is a concrete computational study of everyday online behavior that Chinese-reading viewers will recognize. Signals: The channel playbook favors topics close to Taiwanese viewers' daily lives, and Chinese-language viewers are the only audience with real scale; this paper also avoids the recent AI-help-seeking topics.
+
 ## 2026-12-19
 
 - **短影音 Short** · [日本大學生調查：越信任AI，越可能交過沒改的答案 / Japan: Trusting AI More Linked to Handing It In Unedited](https://youtube.com/shorts/hNr471qvm4s)

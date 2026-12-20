@@ -19240,5 +19240,339 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261219-attitudinal-and-behavioral-correlates-of",
     "pick_reason": "A survey of 535 university students on submitting unedited AI output is a concrete, relatable behavior (36.3% did it) that a Taiwanese student viewer would recognize, and it can be explained in a few steps. Signals: Recent AI-replaces-human-judgment topics did well, and the playbook favors school and daily-life behavior; a school-related AI topic was chosen, though homework use appeared recently, so quality was weighed against that overlap."
+  },
+  {
+    "episode": "20261220-some-peers-simply-cannot-stand-seeing-o",
+    "created": "2026-12-20T06:11:01+00:00",
+    "paper": {
+      "id": "arxiv:2612.28102",
+      "title": "\"Some Peers Simply Cannot Stand Seeing Others Do Well\": Trolling, Social Comparison, and the Anatomy of Digital Hostility on Chinese Social Media",
+      "abstract": "This study examines how trolling operates as a communicative practice on Chinese social media, using 60,823 comments collected from Xiaohongshu. We combine prompt-engineered classification with large language models and qualitative thematic coding to ask what trolling attacks, why it is mounted, and how it is phrased. The analysis identifies 1,466 trolling comments and develops a topic-motivation-strategy (TMS) taxonomy with fourteen targets, ten motivations, and seven rhetorical strategies. Across the corpus, hostility toward visible achievement takes a consistent form that we call status deflation, in which a shared accomplishment is publicly reduced to something unearned, exaggerated, or unworthy of notice. Because target labels can be assigned at corpus scale, we describe how the fourteen targets distribute across the classified comments; motivations and strategies are analyzed qualitatively on a reliability-checked sample of 147 dual-coded instances. Trolling in this setting is therefore better read as patterned social conduct than as random disruption, and the taxonomy indicates which behavioral signals moderation would need to read together.",
+      "authors": [
+        "Haiqi Shen",
+        "Wensi Jiang",
+        "Zexuan Liu",
+        "Mengyi Wei",
+        "Yaoyao Qian",
+        "Gordon Tsai",
+        "Manika Lamba",
+        "Kyrie Zhou"
+      ],
+      "venue": "arXiv cs.HC",
+      "url": "https://arxiv.org/abs/2612.28102",
+      "pdf_url": "https://arxiv.org/pdf/2612.28102v1",
+      "doi": null,
+      "published": "2026-12-17",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "有人酸我貼的成就，他們在酸什麼？",
+      "answer_zh": "酸留言有跡可循，常衝著學歷等成就，也有人直接罵人。",
+      "title_zh": "有人酸你的成就，他們在酸什麼？",
+      "title_en": "What Trolls Sneer At When You Share a Win",
+      "paper_title_zh": "「有人就是看不得別人好」：中文社群媒體上的酸民、社會比較與數位敵意",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "酸言酸語",
+          "heading_en": "THE SNEER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "酸什麼",
+          "big_text_en": "Sneer at what?",
+          "lines": [
+            {
+              "zh": "貼出成就，有人酸你，到底在酸什麼？",
+              "en": "Share a win and someone sneers. What at?"
+            },
+            {
+              "zh": "團隊請 AI 讀六萬則留言，看酸的都衝著什麼。",
+              "en": "Researchers had an AI sort 60,000 comments to see what trolls aim at."
+            }
+          ]
+        },
+        {
+          "visual": "funnel",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "六萬則留言",
+            "酸留言"
+          ],
+          "labels_en": [
+            "60,000 comments",
+            "Sneering ones"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "他們蒐集了六萬則談學歷、工作、日常的留言。",
+              "en": "They gathered 60,000 comments on degrees, jobs and daily life."
+            },
+            {
+              "zh": "AI 判斷：是在講理，還是只想貶低人。",
+              "en": "The AI judged: is it making a point, or just putting someone down?"
+            },
+            {
+              "zh": "先請人標好一批，檢查 AI，判斷大多一致。",
+              "en": "People labeled a batch first to check it; the AI mostly agreed."
+            },
+            {
+              "zh": "AI 從六萬則裡，標出約一千五百則酸留言。",
+              "en": "Out of 60,000, the AI flagged about 1,500 sneering ones."
+            }
+          ]
+        },
+        {
+          "visual": "clusters",
+          "heading_zh": "分類",
+          "heading_en": "SORTING",
+          "labels": [
+            "學校",
+            "能力",
+            "學術成就",
+            "外貌"
+          ],
+          "labels_en": [
+            "School",
+            "Ability",
+            "Academic work",
+            "Looks"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "接著研究者細讀一部分酸留言，看各自酸哪一點。",
+              "en": "Next, the researchers closely read some of them to see what each one mocks."
+            },
+            {
+              "zh": "整理出很多點，像學校、能力、學術成就、外貌。",
+              "en": "They found many points, like school, ability, academic work and looks."
+            },
+            {
+              "zh": "再讓 AI 替每則標上它酸的那一點。",
+              "en": "Then the AI tagged each comment with what it mocks."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [
+            "學校",
+            "能力",
+            "學術成就",
+            "外貌"
+          ],
+          "labels_en": [
+            "School",
+            "Ability",
+            "Academic work",
+            "Looks"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "酸得最多的四點：學校、能力、學術成就、外貌。",
+              "en": "The most mocked: school, ability, academic work and looks."
+            },
+            {
+              "zh": "這一千五百則裡，四點加起來將近六成。",
+              "en": "Among those 1,500, these four made up nearly six in ten."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "手法",
+          "heading_en": "THE MOVE",
+          "labels": [
+            "你貼出成就",
+            "被說不配"
+          ],
+          "labels_en": [
+            "You share a win",
+            "Called undeserved"
+          ],
+          "values": [],
+          "big_text": "不是亂罵",
+          "big_text_en": "Not random",
+          "lines": [
+            {
+              "zh": "有些酸學歷、成果的留言說：買來的、灌水的、不值一提。",
+              "en": "Some comments on degrees and results say: bought, inflated, not worth noticing."
+            },
+            {
+              "zh": "也就是說，把你秀出的成就說成不配。",
+              "en": "So they paint the achievement you showed as undeserved."
+            },
+            {
+              "zh": "也有針對能力、外貌的留言，是直接貶低人。",
+              "en": "Other comments, on ability and looks, put down the person directly."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "但是",
+          "heading_en": "BUT",
+          "labels": [
+            "只限這批留言"
+          ],
+          "labels_en": [
+            "This sample only"
+          ],
+          "values": [],
+          "big_text": "只限這批留言",
+          "big_text_en": "This sample only",
+          "lines": [
+            {
+              "zh": "但這只描述這批留言，不代表整個平台。",
+              "en": "But this only describes these comments, not the whole app."
+            },
+            {
+              "zh": "也不代表貼出成就就一定被酸。",
+              "en": "Nor does it mean sharing a win will draw sneers."
+            },
+            {
+              "zh": "貶低成就也只是其中一條路，不是全部。",
+              "en": "Deflating achievements is just one pathway, not the whole story."
+            },
+            {
+              "zh": "而且標籤是 AI 標的，難免有誤差。",
+              "en": "And the AI assigned those tags, so some errors are likely."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "有時成就，有時你",
+          "big_text_en": "Sometimes the win, sometimes you",
+          "lines": [
+            {
+              "zh": "被酸，有時衝著你秀的成就，有時直接衝著人。",
+              "en": "Sneers sometimes go after the win you showed, and sometimes straight at you."
+            },
+            {
+              "zh": "那回到原點：貼出成就，有人酸你，到底在酸什麼？",
+              "en": "So, back to the start: share a win and someone sneers. What at?"
+            }
+          ]
+        }
+      ],
+      "description_zh": "有人酸你貼的成就，他們到底在酸什麼？研究團隊請 AI 判讀了小紅書上約六萬則留言，標出約一千五百則酸留言，再歸納它們酸的是學校、能力、學術成就還是外貌。結果只描述這批留言，不代表整個平台，也不代表貼成就就會被酸。",
+      "description_en": "When someone sneers at a win you shared online, what are they sneering at? Researchers had an AI sort 60,000 comments on a Chinese lifestyle app and flag about 1,500 trolling ones, then read a portion closely. The hostility is patterned: some comments paint achievements like degrees as undeserved, while others attack a person's ability or looks directly. It describes this sample only, not the whole platform.",
+      "hashtags": [
+        "酸民",
+        "社群媒體",
+        "社會比較",
+        "網路霸凌",
+        "小紅書",
+        "trolling",
+        "socialcomparison",
+        "BehaviorDecoded"
+      ],
+      "keep_zh": "自我檢查：下次看到酸留言，先問自己：它在攻擊我這個人，還是我秀出來的學歷、工作或外表？先分清楚，再決定要不要回。",
+      "keep_en": "Self-check: Next time you see a sneering comment, ask: is it attacking me, or the degree, job or looks I showed? Sort that out before deciding whether to reply.",
+      "share_zh": "常在網路分享成就的朋友",
+      "share_en": "the friend who hesitates to post their wins",
+      "method_summary": "The study analysed 60,823 comments from Xiaohongshu, a Chinese lifestyle-sharing platform, collected in June 2025 through 19 keyword searches on topics such as elite universities, big tech jobs, publications, child sharing and pets. Two bilingual annotators labelled 500 development and 500 held-out comments as trolling or not (Cohen's kappa 0.822). A prompt-engineered DeepSeek-V2 classifier reached precision 0.90, recall 0.86 and F1 0.88 on the held-out set, beating Qwen2.5-Max, and flagged 1,466 trolling comments (2.41% of the corpus). One researcher then open-coded 400 trolling comments, and a three-person team refined this into a taxonomy of fourteen targets, ten motivations and seven rhetorical strategies. Two coders applied it to a random sample of 147 comments with kappa between 0.80 and 0.84. The LLM assigned targets to all 1,466 comments. The biggest targets were institutional background (17.87%), personal ability (17.74%), academic achievement (11.19%) and appearance (10.23%), about 57% together. The authors call the recurring move status deflation: reframing a shared achievement as unearned, exaggerated or unworthy. They describe it as a leading pathway, not an exhaustive account; regional discrimination, emotional negation and direct harassment are distinct pathways. Motivations and strategies are reported qualitatively with illustrative quotations, not as frequencies.",
+      "limitations": "The corpus came from keyword searches on status-related topics, so it cannot estimate how common trolling is on the platform, the chance that sharing an achievement attracts trolling, or rank topics by how troll-prone they are. Trolling was 2.41% of the sampled comments. Target labels were assigned by an LLM, adding label noise, so the top-four share (about 57%) is approximate. Humans labelled only small subsets (500+500 for classifier checks, 400 open-coded, 147 dual-coded). Motivations and strategies are interpretive, with no frequencies, and are not proof of intent. The study is text-only, from one platform, and cross-sectional, so it shows no causes. Status deflation is a leading pathway, not the only one.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "酸你的人，有時酸成就，有時酸你。",
+          "怎麼知道？研究團隊請 AI 分了六萬則留言。"
+        ],
+        [
+          "他們蒐集六萬則談學歷、工作、日常的留言。",
+          "AI 判斷：是在講理，還是只想貶低人。",
+          "先請人標一批來檢查，AI 大多判得一致。",
+          "六萬則裡，AI 挑出約一千五百則酸留言。"
+        ],
+        [
+          "接著研究者細讀其中一部分，看各自酸哪一點。",
+          "整理出很多點，像學校、能力、學術成就、外貌。",
+          "再讓 AI 替每則標上它酸的那一點。"
+        ],
+        [
+          "酸得最多的四點：學校、能力、學術成就、外貌。",
+          "這一千五百則裡，四點加起來將近六成。"
+        ],
+        [
+          "有些談學歷、成果的留言，說買來的、灌水的、不值一提。",
+          "等於把你秀的成就，說成不配得到。",
+          "另外有些談能力、外貌的，直接貶低人。"
+        ],
+        [
+          "但這只描述這批留言，不代表整個平台。",
+          "也不代表貼出成就就會被酸。",
+          "把成就酸成不配，只是其中一條路。",
+          "而且標籤是 AI 給的，難免有些誤差。"
+        ],
+        [
+          "酸，有時衝著你秀的成就，有時直接衝著你這個人。",
+          "所以回到開頭：有人酸你貼的成就，他們在酸什麼？"
+        ]
+      ],
+      "icons": [
+        [],
+        [
+          "bubble-text",
+          "mood-unamused"
+        ],
+        [
+          "school",
+          "brain",
+          "book",
+          "mood-smile"
+        ],
+        [
+          "school",
+          "brain",
+          "book",
+          "mood-smile"
+        ],
+        [
+          "trophy",
+          "thumb-down"
+        ],
+        [
+          "chart-bar"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 69.97,
+        "cover_offset_ms": 7568,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "hNjLGJchrV0",
+          "url": "https://youtube.com/shorts/hNjLGJchrV0"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261220-some-peers-simply-cannot-stand-seeing-o",
+    "pick_reason": "It analyzes 60,823 Xiaohongshu comments with LLM classification to show what trolling targets and why, which is a concrete computational study of everyday online behavior that Chinese-reading viewers will recognize. Signals: The channel playbook favors topics close to Taiwanese viewers' daily lives, and Chinese-language viewers are the only audience with real scale; this paper also avoids the recent AI-help-seeking topics."
   }
 ]
