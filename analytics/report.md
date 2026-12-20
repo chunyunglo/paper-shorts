@@ -1,16 +1,16 @@
 # Channel analytics 頻道數據
 
-Updated 2026-12-19T06:51:00+00:00
+Updated 2026-12-20T06:57:50+00:00
 
 ```
-Collected 2026-12-19T06:51:00+00:00
-YouTube channel: 6 subscribers, 6065 total views, 89 videos
+Collected 2026-12-20T06:57:50+00:00
+YouTube channel: 6 subscribers, 6279 total views, 90 videos
 Note: instagram: no insights returned (token may lack the insights permission)
 Note: threads: no insights returned (token may lack the insights permission)
 Note: every short and talk show has one comment from us (the paper citation), and our replies to viewers count too, so comment counts overstate viewer comments; likes may include our own.
 
-short on youtube: 88 posts, average 69 views
-  by language: zh 103, en 17, pt 10
+short on youtube: 89 posts, average 70 views
+  by language: zh 104, en 17, pt 10
   - 824 views, 6 likes, 1 comments, avg watched 91%, +0 subs | zh | I Ask AI First. Do Forums Still Get Questions?
   - 387 views, 0 likes, 1 comments, avg watched 36%, +1 subs | zh | Talking Someone Out of a Conspiracy: Facts or Feelings?
   - 350 views, 3 likes, 1 comments, avg watched 115%, +1 subs | zh | When Reviewers Use AI: More Questions, Less Variety
@@ -96,18 +96,18 @@ Written 2026-12-18
 | short | youtube | zh | 303 | 2 | 1 | [Same Kinds of Celebrities, Different Names Worldwide](https://youtube.com/shorts/av9N7K4LIu4) |
 | short | youtube | zh | 278 | 3 | 1 | [When Many People Copy the Shown Answer, the Crowd Gets Worse](https://youtube.com/shorts/JisJ0-14x6Y) |
 | short | youtube | zh | 235 | 1 | 1 | [When Everyone Uses AI on Resumes, Rankings Reshuffle](https://youtube.com/shorts/u1qGpeaFTIU) |
-| short | youtube | zh | 198 | 0 | 1 | [Ask AI First on Homework? Students Felt Less Sure](https://youtube.com/shorts/cRXS-YQl5HU) |
+| short | youtube | zh | 227 | 1 | 1 | [Secret AI Swaps: Did Users Notice?](https://youtube.com/shorts/XgMM4V9TQgU) |
+| short | youtube | zh | 201 | 0 | 1 | [Ask AI First on Homework? Students Felt Less Sure](https://youtube.com/shorts/cRXS-YQl5HU) |
+| short | youtube | zh | 184 | 1 | 1 | [Roll It Yourself, Bet More? Real Dice vs. Computer](https://youtube.com/shorts/AoY2YJbGwiA) |
 | short | youtube | zh | 182 | 0 | 1 | [Skating Judges: Taste or Strategy?](https://youtube.com/shorts/o4YTFOy84dc) |
-| short | youtube | zh | 155 | 0 | 1 | [Secret AI Swaps: Did Users Notice?](https://youtube.com/shorts/XgMM4V9TQgU) |
 | short | youtube | zh | 152 | 0 | 1 | [Does Seeing the Other Side Make You More Moderate?](https://youtube.com/shorts/YpHckZ_TXxU) |
 | short | youtube | zh | 137 | 1 | 1 | [Why AI-Related Freelance Jobs Come With Bigger Budgets](https://youtube.com/shorts/fXQwLOq2XKo) |
 | short | youtube | zh | 130 | 1 | 1 | [Seen as AI, You Get a Smaller Share](https://youtube.com/shorts/c9S6CDi9wTY) |
-| short | youtube | zh | 124 | 0 | 1 | [Fake Election Post Labeled AI: More Open to Deleting It](https://youtube.com/shorts/tLZgYnnwjr8) |
 | short | youtube | zh | 117 | 0 | 0 | [Jobs Dropped the Degree. So Who Got Hired?](https://youtube.com/shorts/pwq_zfcaHyw) |
 | short | youtube | zh | 109 | 0 | 1 | [Can an AI Chat Cool Conspiracy Theories as They Spread?](https://youtube.com/shorts/REVfJB0z25o) |
 | short | youtube | zh | 108 | 0 | 0 | [Chat With AI Before You Argue? The Debate Got Better](https://youtube.com/shorts/LQQu8Wod-wA) |
+| short | youtube | zh | 98 | 0 | 1 | [Fake Election Post Labeled AI: More Open to Deleting It](https://youtube.com/shorts/tLZgYnnwjr8) |
 | short | youtube | zh | 96 | 0 | 1 | [News Hoppers Narrowed More Than News Returners](https://youtube.com/shorts/dIZEEq7Yxr4) |
-| short | youtube | zh | 93 | 0 | 1 | [Roll It Yourself, Bet More? Real Dice vs. Computer](https://youtube.com/shorts/AoY2YJbGwiA) |
 | short | youtube | en | 88 | 0 | 1 | [Talking Someone Out of a Conspiracy: Facts or Feelings?](https://youtube.com/shorts/dBHNZqPBrDY) |
 | short | youtube | en | 86 | 1 | 1 | [Skating Judges: Taste or Strategy?](https://youtube.com/shorts/K3-GSDT_iFA) |
 | short | youtube | zh | 78 | 0 | 1 | [Do You Trust the CDC? It Tracked Who Wore Masks](https://youtube.com/shorts/RX7_DlP9JNA) |
@@ -160,6 +160,7 @@ Written 2026-12-18
 | short | youtube | en | 10 | 0 | 0 | [Could a Heat Wave Change Your Vote?](https://youtube.com/shorts/dSoqOfinKmw) |
 | short | youtube | en | 10 | 0 | 1 | [Quit AI for Two Weeks: Less Lonely?](https://youtube.com/shorts/SzaJxq_HGQg) |
 | short | youtube | en | 8 | 0 | 0 | [Asking AI Before a Doctor Visit: Does It Help?](https://youtube.com/shorts/QyuzKp_UWgQ) |
+| short | youtube | zh | 8 | 0 | 1 | [Japan: Trusting AI More Linked to Handing It In Unedited](https://youtube.com/shorts/hNr471qvm4s) |
 | short | youtube | en | 7 | 0 | 0 | [Near Cram Schools: Paying for Now or Betting on Later?](https://youtube.com/shorts/jUkMRmeQZaQ) |
 | short | youtube | en | 7 | 0 | 1 | [Ask AI Who to Vote For? Helpful, but Biased](https://youtube.com/shorts/FJ8h6qcuHi4) |
 | short | youtube | pt | 6 | 0 | 0 | [AI Wrote the Petitions. Did They Win More?](https://youtube.com/shorts/-ozetwZih0k) |

@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-19T06:51:00+00:00",
+ "collected_at": "2026-12-20T06:57:50+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 6,
-   "viewCount": 6065,
-   "videoCount": 89
+   "viewCount": 6279,
+   "videoCount": 90
   }
  },
  "notes": [
@@ -4329,7 +4329,7 @@
    "paper": "When Do Students Turn to GenAI? Help-Seeking, Independent Effort, and Learning Practices in Computing Education",
    "created": "2026-12-15T06:16:19+00:00",
    "metrics": {
-    "views": 198,
+    "views": 201,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M3S",
@@ -4337,7 +4337,7 @@
     "published": "2026-12-15T11:03:34Z",
     "estimatedMinutesWatched": 37,
     "averageViewDuration": 22,
-    "averageViewPercentage": 35.93,
+    "averageViewPercentage": 35.33,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4354,15 +4354,15 @@
    "paper": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
    "created": "2026-12-16T06:13:58+00:00",
    "metrics": {
-    "views": 155,
-    "likes": 0,
+    "views": 227,
+    "likes": 1,
     "comments": 1,
     "duration": "PT1M30S",
     "privacy": "public",
     "published": "2026-12-16T11:03:58Z",
-    "estimatedMinutesWatched": 104,
-    "averageViewDuration": 72,
-    "averageViewPercentage": 80.68,
+    "estimatedMinutesWatched": 131,
+    "averageViewDuration": 63,
+    "averageViewPercentage": 70.48,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4379,12 +4379,17 @@
    "paper": "Agency of Expression: Labeling of Human and AI Speakers in Online Environments",
    "created": "2026-12-17T06:12:53+00:00",
    "metrics": {
-    "views": 124,
+    "views": 98,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M",
     "privacy": "public",
-    "published": "2026-12-17T11:03:56Z"
+    "published": "2026-12-17T11:03:56Z",
+    "estimatedMinutesWatched": 18,
+    "averageViewDuration": 21,
+    "averageViewPercentage": 35.56,
+    "shares": 0,
+    "subscribersGained": 1
    }
   },
   {
@@ -4399,12 +4404,32 @@
    "paper": "Higher betting with physical dice: Evidence from a one-shot lottery",
    "created": "2026-12-18T06:08:03+00:00",
    "metrics": {
-    "views": 93,
-    "likes": 0,
+    "views": 184,
+    "likes": 1,
     "comments": 1,
     "duration": "PT57S",
     "privacy": "public",
     "published": "2026-12-18T11:03:42Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261219-attitudinal-and-behavioral-correlates-of",
+   "title": "Japan: Trusting AI More Linked to Handing It In Unedited",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "youtube",
+   "id": "hNr471qvm4s",
+   "url": "https://youtube.com/shorts/hNr471qvm4s",
+   "paper": "Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students",
+   "created": "2026-12-19T06:09:54+00:00",
+   "metrics": {
+    "views": 8,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT53S",
+    "privacy": "public",
+    "published": "2026-12-19T11:04:09Z"
    }
   },
   {
