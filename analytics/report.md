@@ -1,20 +1,20 @@
 # Channel analytics 頻道數據
 
-Updated 2026-12-20T06:57:50+00:00
+Updated 2026-12-21T07:45:41+00:00
 
 ```
-Collected 2026-12-20T06:57:50+00:00
-YouTube channel: 6 subscribers, 6279 total views, 90 videos
+Collected 2026-12-21T07:45:41+00:00
+YouTube channel: 6 subscribers, 6372 total views, 91 videos
 Note: instagram: no insights returned (token may lack the insights permission)
 Note: threads: no insights returned (token may lack the insights permission)
 Note: every short and talk show has one comment from us (the paper citation), and our replies to viewers count too, so comment counts overstate viewer comments; likes may include our own.
 
-short on youtube: 89 posts, average 70 views
-  by language: zh 104, en 17, pt 10
+short on youtube: 90 posts, average 70 views
+  by language: zh 103, en 17, pt 10
   - 824 views, 6 likes, 1 comments, avg watched 91%, +0 subs | zh | I Ask AI First. Do Forums Still Get Questions?
   - 387 views, 0 likes, 1 comments, avg watched 36%, +1 subs | zh | Talking Someone Out of a Conspiracy: Facts or Feelings?
   - 350 views, 3 likes, 1 comments, avg watched 115%, +1 subs | zh | When Reviewers Use AI: More Questions, Less Variety
-  - 322 views, 0 likes, 0 comments, avg watched 60%, +0 subs | zh | Higher Speeding Fines: Would You Actually Slow Down?
+  - 323 views, 0 likes, 0 comments, avg watched 59%, +0 subs | zh | Higher Speeding Fines: Would You Actually Slow Down?
   - 303 views, 2 likes, 1 comments, avg watched 36%, +0 subs | zh | Same Kinds of Celebrities, Different Names Worldwide
   - 1 views, 0 likes, 1 comments, avg watched 0%, +0 subs | en | Same Groceries, Different Combos: A Health Clue
   - 0 views, 0 likes, 1 comments | zh | It's Packed. Why Do You Still Take That Train?
@@ -92,22 +92,23 @@ Written 2026-12-18
 | short | youtube | zh | 824 | 6 | 1 | [I Ask AI First. Do Forums Still Get Questions?](https://youtube.com/shorts/ozzREq170YQ) |
 | short | youtube | zh | 387 | 0 | 1 | [Talking Someone Out of a Conspiracy: Facts or Feelings?](https://youtube.com/shorts/mNU27zRj9dE) |
 | short | youtube | zh | 350 | 3 | 1 | [When Reviewers Use AI: More Questions, Less Variety](https://youtube.com/shorts/i89jfxu40Kk) |
-| short | youtube | zh | 322 | 0 | 0 | [Higher Speeding Fines: Would You Actually Slow Down?](https://youtube.com/shorts/POTOBQr_nwE) |
+| short | youtube | zh | 323 | 0 | 0 | [Higher Speeding Fines: Would You Actually Slow Down?](https://youtube.com/shorts/POTOBQr_nwE) |
 | short | youtube | zh | 303 | 2 | 1 | [Same Kinds of Celebrities, Different Names Worldwide](https://youtube.com/shorts/av9N7K4LIu4) |
-| short | youtube | zh | 278 | 3 | 1 | [When Many People Copy the Shown Answer, the Crowd Gets Worse](https://youtube.com/shorts/JisJ0-14x6Y) |
+| short | youtube | zh | 276 | 3 | 1 | [When Many People Copy the Shown Answer, the Crowd Gets Worse](https://youtube.com/shorts/JisJ0-14x6Y) |
 | short | youtube | zh | 235 | 1 | 1 | [When Everyone Uses AI on Resumes, Rankings Reshuffle](https://youtube.com/shorts/u1qGpeaFTIU) |
-| short | youtube | zh | 227 | 1 | 1 | [Secret AI Swaps: Did Users Notice?](https://youtube.com/shorts/XgMM4V9TQgU) |
-| short | youtube | zh | 201 | 0 | 1 | [Ask AI First on Homework? Students Felt Less Sure](https://youtube.com/shorts/cRXS-YQl5HU) |
-| short | youtube | zh | 184 | 1 | 1 | [Roll It Yourself, Bet More? Real Dice vs. Computer](https://youtube.com/shorts/AoY2YJbGwiA) |
+| short | youtube | zh | 235 | 1 | 1 | [Secret AI Swaps: Did Users Notice?](https://youtube.com/shorts/XgMM4V9TQgU) |
+| short | youtube | zh | 197 | 0 | 1 | [Ask AI First on Homework? Students Felt Less Sure](https://youtube.com/shorts/cRXS-YQl5HU) |
 | short | youtube | zh | 182 | 0 | 1 | [Skating Judges: Taste or Strategy?](https://youtube.com/shorts/o4YTFOy84dc) |
 | short | youtube | zh | 152 | 0 | 1 | [Does Seeing the Other Side Make You More Moderate?](https://youtube.com/shorts/YpHckZ_TXxU) |
 | short | youtube | zh | 137 | 1 | 1 | [Why AI-Related Freelance Jobs Come With Bigger Budgets](https://youtube.com/shorts/fXQwLOq2XKo) |
 | short | youtube | zh | 130 | 1 | 1 | [Seen as AI, You Get a Smaller Share](https://youtube.com/shorts/c9S6CDi9wTY) |
+| short | youtube | zh | 130 | 0 | 1 | [Fake Election Post Labeled AI: More Open to Deleting It](https://youtube.com/shorts/tLZgYnnwjr8) |
 | short | youtube | zh | 117 | 0 | 0 | [Jobs Dropped the Degree. So Who Got Hired?](https://youtube.com/shorts/pwq_zfcaHyw) |
 | short | youtube | zh | 109 | 0 | 1 | [Can an AI Chat Cool Conspiracy Theories as They Spread?](https://youtube.com/shorts/REVfJB0z25o) |
 | short | youtube | zh | 108 | 0 | 0 | [Chat With AI Before You Argue? The Debate Got Better](https://youtube.com/shorts/LQQu8Wod-wA) |
-| short | youtube | zh | 98 | 0 | 1 | [Fake Election Post Labeled AI: More Open to Deleting It](https://youtube.com/shorts/tLZgYnnwjr8) |
+| short | youtube | zh | 107 | 0 | 1 | [Roll It Yourself, Bet More? Real Dice vs. Computer](https://youtube.com/shorts/AoY2YJbGwiA) |
 | short | youtube | zh | 96 | 0 | 1 | [News Hoppers Narrowed More Than News Returners](https://youtube.com/shorts/dIZEEq7Yxr4) |
+| short | youtube | zh | 91 | 0 | 1 | [What Trolls Sneer At When You Share a Win](https://youtube.com/shorts/hNjLGJchrV0) |
 | short | youtube | en | 88 | 0 | 1 | [Talking Someone Out of a Conspiracy: Facts or Feelings?](https://youtube.com/shorts/dBHNZqPBrDY) |
 | short | youtube | en | 86 | 1 | 1 | [Skating Judges: Taste or Strategy?](https://youtube.com/shorts/K3-GSDT_iFA) |
 | short | youtube | zh | 78 | 0 | 1 | [Do You Trust the CDC? It Tracked Who Wore Masks](https://youtube.com/shorts/RX7_DlP9JNA) |
@@ -116,7 +117,7 @@ Written 2026-12-18
 | short | youtube | zh | 60 | 0 | 0 | [Your Favorite Picture: Are You Sure a Human Made It?](https://youtube.com/shorts/YxYLOOt3LPA) |
 | short | youtube | zh | 58 | 0 | 1 | [Did Taylor Swift's Endorsement Move Her Fans?](https://youtube.com/shorts/gv3GDb-S1sI) |
 | short | youtube | zh | 55 | 1 | 0 | [When Politicians Lean on the Fed, Do Markets Listen?](https://youtube.com/shorts/dLVVioAFTVQ) |
-| short | youtube | zh | 54 | 0 | 1 | [Ask AI Who to Vote For? Helpful, but Biased](https://youtube.com/shorts/8MspMjmnN2I) |
+| short | youtube | zh | 55 | 0 | 1 | [Ask AI Who to Vote For? Helpful, but Biased](https://youtube.com/shorts/8MspMjmnN2I) |
 | short | youtube | zh | 52 | 0 | 0 | [Asking AI Before a Doctor Visit: Does It Help?](https://youtube.com/shorts/b0vIKagxvLU) |
 | short | youtube | zh | 52 | 0 | 0 | [Could a Heat Wave Change Your Vote?](https://youtube.com/shorts/AwrHfLLPPuM) |
 | short | youtube | zh | 52 | 1 | 1 | [Tweets About Eight Groups Used More Negative Words](https://youtube.com/shorts/FI2m-VNNAA0) |
@@ -155,12 +156,12 @@ Written 2026-12-18
 | short | youtube | en | 13 | 0 | 0 | [When Politicians Lean on the Fed, Do Markets Listen?](https://youtube.com/shorts/nHROFRQuyuY) |
 | short | youtube | en | 13 | 0 | 0 | [Chat With AI Before You Argue? The Debate Got Better](https://youtube.com/shorts/8hR_5Y3olQk) |
 | short | youtube | en | 13 | 0 | 1 | [Same Kinds of Celebrities, Different Names Worldwide](https://youtube.com/shorts/D6WYtHiDQU8) |
+| short | youtube | zh | 13 | 0 | 1 | [Japan: Trusting AI More Linked to Handing It In Unedited](https://youtube.com/shorts/hNr471qvm4s) |
 | short | youtube | en | 12 | 0 | 0 | [Your Favorite Picture: Are You Sure a Human Made It?](https://youtube.com/shorts/Mqje8Ha4bv8) |
 | short | youtube | zh | 11 | 0 | 1 | [On a New Platform, Can a Computer Still Guess Who Reposts?](https://youtube.com/shorts/v33tfEUQYFI) |
 | short | youtube | en | 10 | 0 | 0 | [Could a Heat Wave Change Your Vote?](https://youtube.com/shorts/dSoqOfinKmw) |
 | short | youtube | en | 10 | 0 | 1 | [Quit AI for Two Weeks: Less Lonely?](https://youtube.com/shorts/SzaJxq_HGQg) |
 | short | youtube | en | 8 | 0 | 0 | [Asking AI Before a Doctor Visit: Does It Help?](https://youtube.com/shorts/QyuzKp_UWgQ) |
-| short | youtube | zh | 8 | 0 | 1 | [Japan: Trusting AI More Linked to Handing It In Unedited](https://youtube.com/shorts/hNr471qvm4s) |
 | short | youtube | en | 7 | 0 | 0 | [Near Cram Schools: Paying for Now or Betting on Later?](https://youtube.com/shorts/jUkMRmeQZaQ) |
 | short | youtube | en | 7 | 0 | 1 | [Ask AI Who to Vote For? Helpful, but Biased](https://youtube.com/shorts/FJ8h6qcuHi4) |
 | short | youtube | pt | 6 | 0 | 0 | [AI Wrote the Petitions. Did They Win More?](https://youtube.com/shorts/-ozetwZih0k) |

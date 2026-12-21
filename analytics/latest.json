@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-20T06:57:50+00:00",
+ "collected_at": "2026-12-21T07:45:41+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 6,
-   "viewCount": 6279,
-   "videoCount": 90
+   "viewCount": 6372,
+   "videoCount": 91
   }
  },
  "notes": [
@@ -1702,7 +1702,7 @@
    "paper": "Sanctions, Evasion, and Deterrence: Evidence from Speeding Enforcement",
    "created": "2026-11-09T06:17:28+00:00",
    "metrics": {
-    "views": 322,
+    "views": 323,
     "likes": 0,
     "comments": 0,
     "duration": "PT49S",
@@ -1710,7 +1710,7 @@
     "published": "2026-11-09T11:07:23Z",
     "estimatedMinutesWatched": 84,
     "averageViewDuration": 29,
-    "averageViewPercentage": 59.69,
+    "averageViewPercentage": 59.41,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -2620,7 +2620,7 @@
    "paper": "Hi Gemini, Who Should I Vote For? The Benefits (and Problems) of Using LLMs As Voting Advice Applications",
    "created": "2026-11-19T06:15:44+00:00",
    "metrics": {
-    "views": 54,
+    "views": 55,
     "likes": 0,
     "comments": 1,
     "duration": "PT46S",
@@ -4260,9 +4260,9 @@
     "duration": "PT1M5S",
     "privacy": "public",
     "published": "2026-12-13T11:04:00Z",
-    "estimatedMinutesWatched": 187,
-    "averageViewDuration": 74,
-    "averageViewPercentage": 115.11,
+    "estimatedMinutesWatched": 186,
+    "averageViewDuration": 75,
+    "averageViewPercentage": 115.48,
     "shares": 1,
     "subscribersGained": 1
    }
@@ -4304,7 +4304,7 @@
    "paper": "Social influence and collective wisdom in sequential estimation",
    "created": "2026-12-14T06:15:06+00:00",
    "metrics": {
-    "views": 278,
+    "views": 276,
     "likes": 3,
     "comments": 1,
     "duration": "PT58S",
@@ -4312,7 +4312,7 @@
     "published": "2026-12-14T11:03:41Z",
     "estimatedMinutesWatched": 48,
     "averageViewDuration": 21,
-    "averageViewPercentage": 36.73,
+    "averageViewPercentage": 36.93,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4329,15 +4329,15 @@
    "paper": "When Do Students Turn to GenAI? Help-Seeking, Independent Effort, and Learning Practices in Computing Education",
    "created": "2026-12-15T06:16:19+00:00",
    "metrics": {
-    "views": 201,
+    "views": 197,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M3S",
     "privacy": "public",
     "published": "2026-12-15T11:03:34Z",
-    "estimatedMinutesWatched": 37,
+    "estimatedMinutesWatched": 36,
     "averageViewDuration": 22,
-    "averageViewPercentage": 35.33,
+    "averageViewPercentage": 35.71,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4354,15 +4354,15 @@
    "paper": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
    "created": "2026-12-16T06:13:58+00:00",
    "metrics": {
-    "views": 227,
+    "views": 235,
     "likes": 1,
     "comments": 1,
     "duration": "PT1M30S",
     "privacy": "public",
     "published": "2026-12-16T11:03:58Z",
-    "estimatedMinutesWatched": 131,
-    "averageViewDuration": 63,
-    "averageViewPercentage": 70.48,
+    "estimatedMinutesWatched": 132,
+    "averageViewDuration": 61,
+    "averageViewPercentage": 68.47,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4379,15 +4379,15 @@
    "paper": "Agency of Expression: Labeling of Human and AI Speakers in Online Environments",
    "created": "2026-12-17T06:12:53+00:00",
    "metrics": {
-    "views": 98,
+    "views": 130,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M",
     "privacy": "public",
     "published": "2026-12-17T11:03:56Z",
-    "estimatedMinutesWatched": 18,
-    "averageViewDuration": 21,
-    "averageViewPercentage": 35.56,
+    "estimatedMinutesWatched": 25,
+    "averageViewDuration": 22,
+    "averageViewPercentage": 36.91,
     "shares": 0,
     "subscribersGained": 1
    }
@@ -4404,12 +4404,17 @@
    "paper": "Higher betting with physical dice: Evidence from a one-shot lottery",
    "created": "2026-12-18T06:08:03+00:00",
    "metrics": {
-    "views": 184,
-    "likes": 1,
+    "views": 107,
+    "likes": 0,
     "comments": 1,
     "duration": "PT57S",
     "privacy": "public",
-    "published": "2026-12-18T11:03:42Z"
+    "published": "2026-12-18T11:03:42Z",
+    "estimatedMinutesWatched": 23,
+    "averageViewDuration": 28,
+    "averageViewPercentage": 50.54,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4424,12 +4429,32 @@
    "paper": "Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students",
    "created": "2026-12-19T06:09:54+00:00",
    "metrics": {
-    "views": 8,
+    "views": 13,
     "likes": 0,
     "comments": 1,
     "duration": "PT53S",
     "privacy": "public",
     "published": "2026-12-19T11:04:09Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261220-some-peers-simply-cannot-stand-seeing-o",
+   "title": "What Trolls Sneer At When You Share a Win",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "youtube",
+   "id": "hNjLGJchrV0",
+   "url": "https://youtube.com/shorts/hNjLGJchrV0",
+   "paper": "\"Some Peers Simply Cannot Stand Seeing Others Do Well\": Trolling, Social Comparison, and the Anatomy of Digital Hostility on Chinese Social Media",
+   "created": "2026-12-20T06:11:01+00:00",
+   "metrics": {
+    "views": 91,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT1M10S",
+    "privacy": "public",
+    "published": "2026-12-20T11:03:46Z"
    }
   },
   {
