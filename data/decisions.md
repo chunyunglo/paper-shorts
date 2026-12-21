@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-21
+
+- **短影音 Short** · [叫AI幫你殺價，會比你自己談得好嗎？ / Can AI Haggle Better Than You?](https://youtube.com/shorts/sjs6NgKmgTc)
+  - 論文 Paper: [AI Negotiators on eBay: Market Data versus General Intelligence](https://arxiv.org/abs/2612.31168) (arXiv econ.GN)
+  - 為什麼 Why: It uses millions of real eBay negotiations and a fine-tuned LLM clone of the market to test how AI bargainers compare with human buyers and sellers, a relatable money behavior that fits a 3-4 step visual explanation. Signals: Notes favor everyday, money-related behavior and the playbook favors daily-life relevance; AI-in-daily-decision topics have done well, and this one is not close to recent episodes.
+
 ## 2026-12-20
 
 - **短影音 Short** · [有人酸你的成就，他們在酸什麼？ / What Trolls Sneer At When You Share a Win](https://youtube.com/shorts/hNjLGJchrV0)

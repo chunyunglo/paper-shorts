@@ -19574,5 +19574,345 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261220-some-peers-simply-cannot-stand-seeing-o",
     "pick_reason": "It analyzes 60,823 Xiaohongshu comments with LLM classification to show what trolling targets and why, which is a concrete computational study of everyday online behavior that Chinese-reading viewers will recognize. Signals: The channel playbook favors topics close to Taiwanese viewers' daily lives, and Chinese-language viewers are the only audience with real scale; this paper also avoids the recent AI-help-seeking topics."
+  },
+  {
+    "episode": "20261221-ai-negotiators-on-ebay-market-data-versu",
+    "created": "2026-12-21T06:11:58+00:00",
+    "paper": {
+      "id": "arxiv:2612.31168",
+      "title": "AI Negotiators on eBay: Market Data versus General Intelligence",
+      "abstract": "We build AI negotiators for a real market, eBay's Best Offer platform, and measure them against the humans who trade there. Using millions of negotiations, we first fine-tune a language model to reproduce how buyers and sellers bargain and what they write. This clone of the market matches held-out negotiations closely and serves as our laboratory: in it we bound traders' unobserved reservation prices, put frontier large language models (LLMs) in the place of human traders, and train a small negotiator of our own by reinforcement learning. Frontier LLMs out-negotiate the human traders they face. Yet a four-billion-parameter model trained against the clone improves, as a seller, on both frontier play and the human sellers. Its edge is knowledge of the market, which it turns into better prices, not more deals: it opens firm and concedes later, a strategy human sellers do not follow and the real negotiations show to pay. Good AI negotiation is thus likely to be cheap and widespread, and a market's private data are likely to earn rents in the agentic economy that general intelligence does not compete away.",
+      "authors": [
+        "Matt Backus",
+        "Dirk Bergemann",
+        "Soheil Ghili",
+        "Jianliang He",
+        "Xinyang Hu",
+        "Ralvi Isufaj",
+        "Nitzan Mekel-Bobrov",
+        "Alex Nus",
+        "Bruce Wen",
+        "Zhuoran Yang"
+      ],
+      "venue": "arXiv econ.GN",
+      "url": "https://arxiv.org/abs/2612.31168",
+      "pdf_url": "https://arxiv.org/pdf/2612.31168v1",
+      "doi": null,
+      "published": "2026-12-18",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "叫AI幫我殺價，會比我自己談得好嗎？",
+      "answer_zh": "在eBay的模擬殺價裡，AI贏過模擬的人，摸熟買家更占優勢。",
+      "title_zh": "叫AI幫你殺價，會比你自己談得好嗎？",
+      "title_en": "Can AI Haggle Better Than You?",
+      "paper_title_zh": "eBay上的AI談判者：市場資料對上通用智慧",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "答案",
+          "heading_en": "THE ANSWER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "模擬中AI贏",
+          "big_text_en": "AI won in simulation",
+          "lines": [
+            {
+              "zh": "模擬的eBay殺價，AI占上風。",
+              "en": "In simulated eBay haggles, AI beat the human traders."
+            },
+            {
+              "zh": "近百萬筆真實殺價，怎麼變成測試場？",
+              "en": "How do you turn a million real haggles into a test market?"
+            }
+          ]
+        },
+        {
+          "visual": "pipeline",
+          "heading_zh": "第一步",
+          "heading_en": "STEP ONE",
+          "labels": [
+            "真實殺價",
+            "AI學習",
+            "模擬市場"
+          ],
+          "labels_en": [
+            "Real haggles",
+            "AI learns",
+            "Simulation"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "團隊拿eBay上近百萬筆真實殺價給AI學。",
+              "en": "Researchers trained an AI on nearly a million real eBay haggles."
+            },
+            {
+              "zh": "AI學會買家賣家怎麼出價、說什麼話。",
+              "en": "It learned how buyers and sellers bid and what they write."
+            },
+            {
+              "zh": "於是電腦裡有了模擬的殺價市場，拿來測試。",
+              "en": "That gave them a simulated bargaining market to test AIs in."
+            }
+          ]
+        },
+        {
+          "visual": "journey",
+          "heading_zh": "來回測試",
+          "heading_en": "ROUND TRIP",
+          "labels": [
+            "模擬賣家",
+            "AI買家",
+            "AI賣家",
+            "模擬買家"
+          ],
+          "labels_en": [
+            "Sim seller",
+            "AI buyer",
+            "AI seller",
+            "Sim buyer"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "在模擬市場裡，AI先當買家，殺價買下東西。",
+              "en": "In the simulation, an AI first plays buyer and haggles to buy."
+            },
+            {
+              "zh": "再換AI當賣家，把東西轉賣給別的買家。",
+              "en": "Then it plays seller and resells the item to another buyer."
+            },
+            {
+              "zh": "若它談得跟模擬的人一樣，買賣價差不多，沒賺頭。",
+              "en": "If it haggled like them, prices would match: no profit."
+            },
+            {
+              "zh": "所以只要賺錢，就是談得比對面模擬的人好。",
+              "en": "So any profit means it out-haggled the simulated humans."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "初步結果",
+          "heading_en": "PRELIMINARY",
+          "labels": [
+            "大型AI",
+            "賺錢",
+            "規則程式、小AI",
+            "賠錢"
+          ],
+          "labels_en": [
+            "Big AIs",
+            "Make profit",
+            "Rule bots",
+            "Lose money"
+          ],
+          "values": [],
+          "big_text": "大AI都賺錢",
+          "big_text_en": "Big AIs all profit",
+          "lines": [
+            {
+              "zh": "初步結果：五個大型AI全都賺到差價。",
+              "en": "Preliminary result: all five big AI models made a profit."
+            },
+            {
+              "zh": "用固定規則殺價的程式，和沒練過的小AI，都賠錢。",
+              "en": "Rule-based bots and the untrained small AI all lost money."
+            },
+            {
+              "zh": "不過只測了少數商品。",
+              "en": "Only a small set of items was tested, though."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "小AI",
+          "heading_en": "SMALL AI",
+          "labels": [
+            "模擬賣家",
+            "小AI賣家"
+          ],
+          "labels_en": [
+            "Sim human seller",
+            "Small AI seller"
+          ],
+          "values": [],
+          "big_text": "多賺約三成",
+          "big_text_en": "About 30% more",
+          "lines": [
+            {
+              "zh": "再看一個又小又便宜的AI，在模擬市場練當賣家。",
+              "en": "Now take a small, cheap AI, practicing as a seller in the simulation."
+            },
+            {
+              "zh": "它可接受、拒絕或還價，但不能沉默、不能寫訊息。",
+              "en": "It could accept, decline or counter; no silence, no writing messages."
+            },
+            {
+              "zh": "它學會先守住價格，晚點才讓步。",
+              "en": "It learned to hold its price first and give in later."
+            },
+            {
+              "zh": "比模擬的賣家多賺約三成，但只能當參考。",
+              "en": "About 30% more than simulated sellers, only a rough guide."
+            }
+          ]
+        },
+        {
+          "visual": "balance",
+          "heading_zh": "提醒",
+          "heading_en": "CAVEAT",
+          "labels": [
+            "模擬市場",
+            "真實網站"
+          ],
+          "labels_en": [
+            "Simulation",
+            "Real site"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "不過這些都在模擬裡比，沒在真的eBay上試。",
+              "en": "But all of this ran in simulation, not on the live eBay site."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "模擬中AI不輸人",
+          "big_text_en": "In simulation, AI holds its own",
+          "lines": [
+            {
+              "zh": "模擬的eBay殺價裡，AI不輸人，摸熟買家的更強。",
+              "en": "In simulation AI holds its own; one that knows buyers does better."
+            },
+            {
+              "zh": "所以在模擬的eBay殺價裡，誰占上風？",
+              "en": "So in a simulated eBay haggle, who comes out ahead?"
+            }
+          ]
+        }
+      ],
+      "description_zh": "研究團隊用近百萬筆eBay真實殺價，訓練出一個模擬的殺價市場，再讓各種AI下去談。結果在模擬裡，大型AI都贏過模擬的人，一個小型AI學會市場的規律後，還能談得更好。不過這一切都只在模擬中測試，還不是真的eBay網站。",
+      "description_en": "Can AI haggle better than people on an online marketplace? Backus, Bergemann and colleagues built a simulated market from nearly a million real eBay negotiations. In a preliminary buy-then-resell test, big AI models made a profit, and a small AI trained in the simulation sold even better. All results come from simulation, not the live market. Paper on arXiv, 2026.",
+      "hashtags": [
+        "AI殺價",
+        "行為經濟學",
+        "eBay",
+        "談判",
+        "AI代理",
+        "negotiation",
+        "behavioraleconomics",
+        "AIagents"
+      ],
+      "keep_zh": "下次試試：你若是賣家，被殺價時第一次還價少讓一點，第二次再多讓。這是模擬裡AI賣家的做法，真實資料只顯示買家較常接受第二次讓步，不保證有效。",
+      "keep_en": "Try this: if you're a seller, concede a little on your first counteroffer and more on your second. A simulated AI seller did this; real data only show buyers accept second concessions more often. No guarantee.",
+      "share_zh": "常在網路上殺價的朋友",
+      "share_en": "the friend who haggles on every online listing",
+      "method_summary": "The researchers studied eBay's Best Offer format, where buyers and sellers trade offers and counteroffers, sometimes with short messages. Using about a million real US negotiations from March 2026, they fine-tuned a small language model (Qwen3-4B) to imitate what buyers and sellers do next: accept, decline, or counter, at what price, and with what message. Simulated negotiations between these clones matched held-out real ones closely, for example a deal rate of 41.7 vs 42.1 percent and the same correlation (0.84) between opening offer and final price. Because traders' true reservation prices are unobserved, they evaluated AI negotiators with a round-trip test: an AI buyer buys items from cloned human sellers and an AI seller resells them to cloned human buyers, with up to four attempts. A profit means the AI out-negotiated the humans, since two humans would only break even. All five frontier LLMs profited, between 0.4 and 4.3 percent of list price, while rule-based strategies and the untrained small model lost money. The researchers then trained the small model as a seller by reinforcement learning against the buyer clone. It earned about 9 percent more surplus than its starting point and 31 percent more than the clone of human sellers, mainly through better prices rather than more deals. It opened firm and conceded later, which real data suggest pays, since buyers accept a second concession about twice as often as a first.",
+      "limitations": "All comparisons run against a learned clone of the market, not live trading. The round-trip result is preliminary, based on only 15 listings and no confidence intervals. The comparison of the trained seller with human sellers is indicative only because human sellers' costs are unobserved. The trained seller could not stay silent or write messages, because it exploited clone errors there. Each negotiator is optimized against today's human behavior, which may change as more traders delegate to AI.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "模擬殺價裡，AI贏過模擬的人。",
+          "怎麼知道？把近百萬筆真實殺價，變成測試市場。"
+        ],
+        [
+          "研究團隊讓AI讀近百萬筆eBay真實殺價。",
+          "學買家賣家怎麼出價、怎麼寫訊息。",
+          "這樣就做出一個模擬的殺價市場，",
+          "拿來測試各種AI。"
+        ],
+        [
+          "先讓AI當買家，跟模擬賣家殺價買東西。",
+          "再讓它當賣家，轉賣給模擬買家。",
+          "要是談得跟他們一樣，買賣價差不多，沒賺頭。",
+          "所以只要賺錢，就是贏過模擬的人。"
+        ],
+        [
+          "初步結果：五個大型AI全部賺錢。",
+          "規則程式和沒訓練的小AI，全都賠錢。",
+          "不過只測了一小批商品。"
+        ],
+        [
+          "再看一個小型、便宜的AI，在模擬裡練當賣家。",
+          "它可以接受、拒絕或還價，不能沉默，也不能寫訊息。",
+          "它摸熟買家的反應，第一次還價讓得少，晚點才多讓。",
+          "比模擬的賣家多賺約三成，只能當參考。"
+        ],
+        [
+          "不過這一切都在模擬裡測，",
+          "不是在真的eBay網站上。"
+        ],
+        [
+          "在模擬裡，AI談得不輸人，",
+          "摸熟買家的那個，還談得更好。",
+          "那在模擬殺價裡，誰會贏？"
+        ]
+      ],
+      "icons": [
+        [],
+        [
+          "receipt",
+          "brain",
+          "device-desktop-analytics"
+        ],
+        [
+          "user",
+          "robot",
+          "robot",
+          "user"
+        ],
+        [
+          "robot",
+          "moneybag",
+          "settings",
+          "trending-down"
+        ],
+        [
+          "user",
+          "robot-face"
+        ],
+        [
+          "device-desktop",
+          "world"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 69.48,
+        "cover_offset_ms": 8947,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "sjs6NgKmgTc",
+          "url": "https://youtube.com/shorts/sjs6NgKmgTc"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261221-ai-negotiators-on-ebay-market-data-versu",
+    "pick_reason": "It uses millions of real eBay negotiations and a fine-tuned LLM clone of the market to test how AI bargainers compare with human buyers and sellers, a relatable money behavior that fits a 3-4 step visual explanation. Signals: Notes favor everyday, money-related behavior and the playbook favors daily-life relevance; AI-in-daily-decision topics have done well, and this one is not close to recent episodes."
   }
 ]
