@@ -53,3 +53,9 @@
 **上次變更的檢討：** 變更紀錄裡沒有正在評估的 playbook 變更。Instagram 英文版測試已在 12-16 結束，english_platforms 也已清空，不需要再處理。script_format 的 A/B 測試已可解鎖，但三個平台仍沒有共同的贏家：YouTube 上 answer_first 較好（第 3 天 36 對 15，n=12；第 7 天 36 對 23，n=10）；Instagram 是主要觀看來源，answer_first 在這裡略輸（第 3 天 84 對 90，第 7 天 89 對 93，第 7 天只有 n=6）；Threads 只差個位數（4.5 對 6）。因此繼續 alternate。
 
 - 本週不改。
+
+## 2026-12-22
+
+**上次變更的檢討：** 變更紀錄裡沒有正在評估的 playbook 變更。script_format 的 A/B 測試已可解鎖，但仍沒有共同的贏家。YouTube 上 answer_first 的領先擴大：第 3 天 36 對 16（n=14），第 7 天 47 對 23（n=12）。Instagram 是主要觀看來源，answer_first 在這裡仍略輸：第 3 天 84 對 90，第 7 天 89 對 93，第 7 天只有 n=6。本次 Instagram 和 Threads 都沒有回傳 insights，這兩個平台的數字可能沒有更新。Threads 只差個位數（4.5 對 6）。因此繼續 alternate。
+
+- 本週不改。
