@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-22
+
+- **短影音 Short** · [講個故事，別人比較會同意你嗎？ / Does Telling a Story Make People Agree With You?](https://youtube.com/shorts/opfB9rA2O7U)
+  - 論文 Paper: [How Do Stories Influence Online Conversations?](https://arxiv.org/abs/2612.31017) (arXiv cs.SI)
+  - 為什麼 Why: A matched observational study of how informal storytelling shapes online conversations uses large-scale digital traces and causal-style matching, and viewers can follow it in 3-4 steps from posts with stories, to matched posts without, to comparing the replies. Signals: Notes favor relatable everyday online behavior with a concrete comparison and a finding stated early, and this avoids the AI-help and education topics that dominated recent episodes.
+
 ## 2026-12-21
 
 - **短影音 Short** · [叫AI幫你殺價，會比你自己談得好嗎？ / Can AI Haggle Better Than You?](https://youtube.com/shorts/sjs6NgKmgTc)

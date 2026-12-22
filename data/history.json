@@ -19914,5 +19914,364 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261221-ai-negotiators-on-ebay-market-data-versu",
     "pick_reason": "It uses millions of real eBay negotiations and a fine-tuned LLM clone of the market to test how AI bargainers compare with human buyers and sellers, a relatable money behavior that fits a 3-4 step visual explanation. Signals: Notes favor everyday, money-related behavior and the playbook favors daily-life relevance; AI-in-daily-decision topics have done well, and this one is not close to recent episodes."
+  },
+  {
+    "episode": "20261222-how-do-stories-influence-online-conversa",
+    "created": "2026-12-22T06:21:06+00:00",
+    "paper": {
+      "id": "arxiv:2612.31017",
+      "title": "How Do Stories Influence Online Conversations?",
+      "abstract": "How does informal storytelling influence diverse online discourse? Narrative communication has been theorized as a means of persuasion and perspective-taking, yet prior research has mostly relied on lab experiments or narrow observational settings, limiting ecological validity. To address this gap, we conduct a matched observational study of narrative influence on various forms of reader perspective in $25{,}458$ conversations across $48$ online communities, using context-grounded LLM predictions of reader stance, empathy, and integrative reasoning. We further investigate how communicative intent and reader engagement moderate narrative influence. We find that while narrative communication has small positive associations with stance support and, more weakly, empathy in replies, it has a weak negative association with integrative reasoning, and that the heterogeneous storytelling contexts in social media complicate prominent psychological accounts of narrative influence. Altogether, our work advances understanding of narrative influence in naturalistic online settings, while identifying open questions at the intersection of narrative and online discourse.",
+      "authors": [
+        "Joel Mire",
+        "Sophie Wu",
+        "Karina H. Halevy",
+        "Jocelyn J. Shen",
+        "Maria Antoniak",
+        "Steven R. Wilson",
+        "Andrew Piper",
+        "Maarten Sap"
+      ],
+      "venue": "arXiv cs.SI",
+      "url": "https://arxiv.org/abs/2612.31017",
+      "pdf_url": "https://arxiv.org/pdf/2612.31017v1",
+      "doi": null,
+      "published": "2026-12-18",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "我講個故事，別人會比較同意我嗎？",
+      "answer_zh": "會稍微多同意、多同情，但不會讓人多想幾種看法。",
+      "title_zh": "講個故事，別人比較會同意你嗎？",
+      "title_en": "Does Telling a Story Make People Agree With You?",
+      "paper_title_zh": "故事如何影響網路對話？",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "故事有用嗎",
+          "heading_en": "HOOK",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "故事有用嗎？",
+          "big_text_en": "Do stories work?",
+          "lines": [
+            {
+              "zh": "講個故事，別人比較會同意你嗎？",
+              "en": "Tell a story, and will people agree with you?"
+            },
+            {
+              "zh": "研究者讀了兩萬多場網路討論，看回覆有何不同。",
+              "en": "Researchers read over 20,000 online chats to see how replies differ."
+            }
+          ]
+        },
+        {
+          "visual": "paper",
+          "heading_zh": "研究",
+          "heading_en": "THE STUDY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "這項研究看的是網友真實的留言。",
+              "en": "This study looked at real comments from real people online."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "論壇",
+            "貼文",
+            "回覆"
+          ],
+          "labels_en": [
+            "Forums",
+            "Posts",
+            "Replies"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "他們收集了四十八個英文討論區的貼文和回覆。",
+              "en": "They gathered posts and replies from 48 English-language forums."
+            },
+            {
+              "zh": "貼文在講一連串發生過的事，就算故事。",
+              "en": "If a post tells things that happened, one after another, it's a story."
+            },
+            {
+              "zh": "再拿它和一篇主題差不多、沒講故事的貼文比。",
+              "en": "Then each was compared with a post on a similar topic, with no story."
+            },
+            {
+              "zh": "這樣比，才不是話題不同造成的。",
+              "en": "That way, the gap isn't just because the topics differ."
+            }
+          ]
+        },
+        {
+          "visual": "feed",
+          "heading_zh": "怎麼量",
+          "heading_en": "THE MEASURE",
+          "labels": [
+            "同意",
+            "同情",
+            "權衡多種看法"
+          ],
+          "labels_en": [
+            "Agreement",
+            "Sympathy",
+            "Weighing views"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "接著讓AI讀每則回覆，看三件事。",
+              "en": "Then an AI read every reply and looked for three things."
+            },
+            {
+              "zh": "它同不同意、同不同情發文的人，",
+              "en": "Did it agree? Did it show sympathy for the poster?"
+            },
+            {
+              "zh": "還有有沒有認真考慮不同看法，並把它們串起來。",
+              "en": "And did it weigh different views and connect them?"
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "發現",
+          "heading_en": "FINDING",
+          "labels": [
+            "故事貼文",
+            "更多同意",
+            "同情：極小"
+          ],
+          "labels_en": [
+            "Story posts",
+            "More agreement",
+            "Tiny sympathy gap"
+          ],
+          "values": [],
+          "big_text": "多一點同意",
+          "big_text_en": "A bit more agreement",
+          "lines": [
+            {
+              "zh": "結果，講故事的貼文，回覆比較常同意發文的人。",
+              "en": "Replies to story posts agreed with the poster a bit more often."
+            },
+            {
+              "zh": "差別不大，但每個討論區都看得到。",
+              "en": "The gap was small, but it showed up in every forum."
+            },
+            {
+              "zh": "同情方面差距極小，換個算法就不一定看得到。",
+              "en": "The sympathy gap was tiny, and didn't hold in every check."
+            }
+          ]
+        },
+        {
+          "visual": "balance",
+          "heading_zh": "但是",
+          "heading_en": "BUT",
+          "labels": [
+            "更多同意",
+            "權衡多種看法"
+          ],
+          "labels_en": [
+            "More agreement",
+            "Weighing views"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "有些回覆會認真比較不同看法，再把它們串起來。",
+              "en": "Some replies weigh different views and tie them together."
+            },
+            {
+              "zh": "平均來說，故事貼文底下的回覆，這方面略低一點。",
+              "en": "On average, replies to story posts showed slightly less of this."
+            },
+            {
+              "zh": "所以故事貼文稍多同意，但沒有更多這種思考。",
+              "en": "Story posts went with more agreement, but not wider thinking."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "提醒",
+          "heading_en": "CAVEAT",
+          "labels": [
+            "現成貼文",
+            "指定講故事"
+          ],
+          "labels_en": [
+            "Existing posts",
+            "Assigned stories"
+          ],
+          "values": [],
+          "big_text": "差距很小",
+          "big_text_en": "Small gaps",
+          "lines": [
+            {
+              "zh": "這只是比較現成的討論，沒有真的叫人去講故事。",
+              "en": "This just compared existing posts; nobody was told to tell a story."
+            },
+            {
+              "zh": "所以不能確定，是故事讓人更同意。",
+              "en": "So we can't be sure stories caused it."
+            },
+            {
+              "zh": "而且每個差別都很小，不是大改變。",
+              "en": "And every gap was small, not a big change."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "只是小小關聯",
+          "big_text_en": "Only a small link",
+          "lines": [
+            {
+              "zh": "在這些英文討論區，故事貼文稍微更常得到同意。",
+              "en": "In these English forums, story posts got slightly more agreement."
+            },
+            {
+              "zh": "但回覆顧及不同看法的程度，平均略低一點。",
+              "en": "But replies, on average, weighed other views slightly less."
+            },
+            {
+              "zh": "那麼，回到最開頭的問題：",
+              "en": "So, back to the question:"
+            }
+          ]
+        }
+      ],
+      "description_zh": "我講個故事，別人會比較同意我嗎？研究團隊比對了 48 個英文論壇、兩萬多則討論，發現故事貼文的回覆稍微多一點同意，但平均來說，權衡不同看法的程度沒有更高。這只是觀察現成貼文，每個差距都很小，不能確定是故事造成的。",
+      "description_en": "If you tell a personal story online, will people agree with you more? Researchers analyzed over 20,000 conversations across 48 English-language forums. Replies to story posts were slightly more agreeing; the sympathy gap was tiny and didn't hold in every check, and replies, on average, weighed different views slightly less. It's an observational study of English-language posts with small gaps, so it doesn't prove stories cause this.",
+      "hashtags": [
+        "講故事",
+        "網路討論",
+        "說服",
+        "同理心",
+        "Reddit",
+        "Storytelling",
+        "OnlineConversations",
+        "行為科學"
+      ],
+      "keep_zh": "自我檢查：下次想說服人，先問自己，我是想讓對方「同意」，還是想讓對方「多想想」？這項研究只看到講故事的貼文，回覆稍微多一點同意，沒看到更多的多方思考，所以別只靠故事。",
+      "keep_en": "Self-check: Before you post, ask: do I want people to agree with me, or to think harder? In this study, story posts only went with slightly more agreeing replies, not more weighing of views.",
+      "share_zh": "愛在網路上講親身經歷的朋友",
+      "share_en": "the friend who tells stories to win arguments",
+      "method_summary": "The study is a matched observational analysis of how storytelling relates to the replies a post receives. The authors drew about 25,458 conversational units (a parent post or comment plus its direct replies) from 48 English-language Reddit communities across 14 topics, using posts from October 2022 to March 2023. A classifier gave each parent a narrativity score (the probability it contains a story, defined as a sequence of events involving one or more people). Parents were kept only if their communicative intent invited agreement or perspective-taking, and high-narrativity parents not told in the first person were removed. To reduce confounding by content, each high-narrativity parent was matched to its most semantically similar low-narrativity parent. An LLM (Qwen3.5-9B) rated every reply on stance toward the parent (support, counter, neutral), empathy toward the poster, and integrative complexity (a 7-point scale of recognizing multiple perspectives and integrating them); these ratings agreed substantially with human annotations on 100 samples. Mixed-effects regressions controlled for length, post versus comment, and community. A one-SD rise in narrativity was associated with about 0.08 SD more supportive stance, 0.03 SD more empathy, and 0.04 SD less integrative complexity (a lower average rating, not a share of replies). Stance was positive in every community. Results were broadly similar with alternative narrativity measures, though empathy was not significant in every specification. Communicative intent mattered more than narrativity.",
+      "limitations": "This is observational, not a randomized experiment, so it cannot prove stories cause the differences; unobserved confounders may remain despite matching. Outcomes were rated by an imperfect LLM, and human agreement was only moderate to substantial. Only people who chose to reply are observed, and only immediate replies, not lasting attitude change. The effects are very small; the empathy association was non-significant with intent controls, at stricter matching thresholds, and under some alternative narrativity measures. Integrative complexity is a 7-point scale, and the negative association is weak. The paper does not test whether sharing a story, or stating another view, changes how people reply. Data cover English-language Reddit communities only.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "我講個故事，別人會比較同意嗎？",
+          "研究團隊讀了兩萬多則網路討論，看回覆差在哪。"
+        ],
+        [
+          "他們看的，是真實網友的留言。"
+        ],
+        [
+          "團隊收集了 48 個英文論壇的貼文和回覆。",
+          "只要貼文在講一件接一件發生的事，就算故事。",
+          "每篇故事貼文，都找一篇主題差不多、沒講故事的來比。",
+          "這樣看到的差別，才不是因為聊的主題不同。"
+        ],
+        [
+          "接著請 AI 讀每則回覆，看三件事。",
+          "有同意發文的人嗎？有同情他嗎？",
+          "有沒有把不同看法放在一起權衡？"
+        ],
+        [
+          "講故事的貼文，回覆比較常同意發文的人。",
+          "差距很小，但每個論壇都看得到。",
+          "同情的差距更小，換個算法還不一定成立。"
+        ],
+        [
+          "有些回覆會把不同看法放在一起想，再串起來。",
+          "平均來說，故事貼文底下的回覆，這種想法稍微淡一點。",
+          "故事貼文伴隨較多同意，卻沒有伴隨更寬的思考。"
+        ],
+        [
+          "這次只是比較網友本來就發的貼文，沒有人被要求講故事。",
+          "所以不能確定，是故事造成這些差別。",
+          "而且每個差距都很小，不是大改變。"
+        ],
+        [
+          "在這些英文論壇，故事貼文的回覆稍微多一點同意。",
+          "但平均來說，回覆權衡別種看法的程度稍低。",
+          "所以回到那個問題："
+        ]
+      ],
+      "icons": [
+        [],
+        [],
+        [
+          "messages",
+          "article",
+          "bubble-text"
+        ],
+        [
+          "thumb-up",
+          "heart-handshake",
+          "scale"
+        ],
+        [
+          "book",
+          "thumb-up",
+          "mood-neutral"
+        ],
+        [
+          "thumb-up",
+          "scale"
+        ],
+        [
+          "article",
+          "pencil"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 75.14,
+        "cover_offset_ms": 7717,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "opfB9rA2O7U",
+          "url": "https://youtube.com/shorts/opfB9rA2O7U"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261222-how-do-stories-influence-online-conversa",
+    "pick_reason": "A matched observational study of how informal storytelling shapes online conversations uses large-scale digital traces and causal-style matching, and viewers can follow it in 3-4 steps from posts with stories, to matched posts without, to comparing the replies. Signals: Notes favor relatable everyday online behavior with a concrete comparison and a finding stated early, and this avoids the AI-help and education topics that dominated recent episodes."
   }
 ]
