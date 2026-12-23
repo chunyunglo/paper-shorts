@@ -5,6 +5,13 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-23
+
+- **短影音 Short** · [報導說會漲很久，預期之後升更多 / News Saying Prices Will Last Came With Higher Expectations](https://youtube.com/shorts/juzKyy2rYFs)
+  - 論文 Paper: [Beyond the Price at the Pump: Energy News and Inflation Expectations](https://arxiv.org/abs/2612.37441) (arXiv econ.GN)
+  - 為什麼 Why: Uses NLP on 100,000+ newspaper articles spanning five decades to build an energy-news signal and shows it shifts household and firm inflation expectations, a concrete computational study of how media shapes economic behavior that can be explained in 3-4 visual steps. Signals: Notes favor everyday topics a Taiwanese viewer relates to, such as money and prices, and alternating with non-AI topics, since recent episodes were mostly AI-related.
+  - 時事 News hook: 台股又摜破3萬8！台積電領逾1100家跳水 指數跌逾千點 (自由財經). Headlines about market turmoil and Taiwan's stock slide show how news coverage and sentiment feed into economic expectations, which this paper measures for inflation.
+
 ## 2026-12-22
 
 - **短影音 Short** · [講個故事，別人比較會同意你嗎？ / Does Telling a Story Make People Agree With You?](https://youtube.com/shorts/opfB9rA2O7U)

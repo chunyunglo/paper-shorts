@@ -20273,5 +20273,303 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261222-how-do-stories-influence-online-conversa",
     "pick_reason": "A matched observational study of how informal storytelling shapes online conversations uses large-scale digital traces and causal-style matching, and viewers can follow it in 3-4 steps from posts with stories, to matched posts without, to comparing the replies. Signals: Notes favor relatable everyday online behavior with a concrete comparison and a finding stated early, and this avoids the AI-help and education topics that dominated recent episodes."
+  },
+  {
+    "episode": "20261223-beyond-the-price-at-the-pump-energy-news",
+    "created": "2026-12-23T06:17:14+00:00",
+    "paper": {
+      "id": "arxiv:2612.37441",
+      "title": "Beyond the Price at the Pump: Energy News and Inflation Expectations",
+      "abstract": "How does news coverage of energy markets shape household and firm expectations? Drawing on a corpus of more than 100,000 newspaper articles spanning nearly five decades, I construct an energy inflation signal that captures the direction and strength of reported price pressures. When energy news indicates stronger upward price pressures, both energy and core inflation increase subsequently. Household inflation expectations and firms' unit cost expectations also rise, with both responses peaking well before price variables. For comparable increases in the inflation signal, the peak response of short- and long-term inflation expectations is more than twice as large when coverage reports that the pressures will last longer. Across nine estimated topics, both households and firms respond most strongly to reporting on electricity and utility prices. These findings are consistent with energy news coverage complementing directly observed prices with information about the duration and economic context of price pressures.",
+      "authors": [
+        "Pascal Frank"
+      ],
+      "venue": "arXiv econ.GN",
+      "url": "https://arxiv.org/abs/2612.37441",
+      "pdf_url": "https://arxiv.org/pdf/2612.37441v1",
+      "doi": null,
+      "published": "2026-12-22",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "新聞說漲價，我對物價的預期會升嗎？",
+      "answer_zh": "報導說漲價會撐很久，之後預期升得更多。",
+      "title_zh": "報導說會漲很久，預期之後升更多",
+      "title_en": "News Saying Prices Will Last Came With Higher Expectations",
+      "paper_title_zh": "不只是油價：能源新聞與通膨預期",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "答案",
+          "heading_en": "THE ANSWER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "撐久預期升更多",
+          "big_text_en": "Lasts longer, expect more",
+          "lines": [
+            {
+              "zh": "報導說漲價會撐久，預期隨後升更多",
+              "en": "Price news saying 'it'll last' came before higher expectations."
+            },
+            {
+              "zh": "十萬篇報導，怎麼看出來的？",
+              "en": "A hundred thousand articles: how do you measure that?"
+            }
+          ]
+        },
+        {
+          "visual": "feed",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "會漲",
+            "會撐很久"
+          ],
+          "labels_en": [
+            "Prices rise",
+            "Will last"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "近五十年的英文能源新聞，多半出自兩家大報。",
+              "en": "Fifty years of English-language energy price news from ten papers."
+            },
+            {
+              "zh": "電腦一篇篇讀，標出它說物價往上還是往下。",
+              "en": "A computer read each one: did it say prices go up or down?"
+            },
+            {
+              "zh": "另外再標：有沒有說會漲很久。",
+              "en": "It also tagged: does the article say this will last?"
+            }
+          ]
+        },
+        {
+          "visual": "timeline",
+          "heading_zh": "檢驗",
+          "heading_en": "THE TEST",
+          "labels": [
+            "新聞",
+            "預期",
+            "實際物價"
+          ],
+          "labels_en": [
+            "News",
+            "Expectations",
+            "Real prices"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "美國每月調查，問民眾：未來一年物價漲多少？",
+              "en": "Monthly U.S. surveys asked households: how much will prices rise?"
+            },
+            {
+              "zh": "也問企業：自己的成本會漲多少？",
+              "en": "And asked firms: how much will your costs rise?"
+            },
+            {
+              "zh": "報導一變得偏漲，預期就先升了。",
+              "en": "When coverage turned more upward, expectations rose first."
+            },
+            {
+              "zh": "實際物價，晚了幾個月才漲。",
+              "en": "Actual prices rose a few months later."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [
+            "說會撐很久",
+            "沒說會撐很久"
+          ],
+          "labels_en": [
+            "Says it lasts",
+            "Doesn't say"
+          ],
+          "values": [],
+          "big_text": "兩倍多",
+          "big_text_en": "Over 2x",
+          "lines": [
+            {
+              "zh": "報導分兩堆：說會撐很久的，和沒這樣說的。",
+              "en": "Articles fell in two piles: says it will last, or doesn't say so."
+            },
+            {
+              "zh": "沒這樣說的，包括說會結束、暫時，或沒提多久。",
+              "en": "The other pile: says it will end, is temporary, or gives no timing."
+            },
+            {
+              "zh": "撐很久那堆之後，家庭預期升幅，是另一堆兩倍多。",
+              "en": "Households' expectations rose over twice as much after 'lasts' news."
+            },
+            {
+              "zh": "企業只有五到十年預期超過兩倍，一年差距小。",
+              "en": "Firms' five-to-ten-year costs too; one-year gap was much smaller."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "哪類新聞",
+          "heading_en": "WHICH NEWS",
+          "labels": [
+            "家庭",
+            "企業",
+            "電費"
+          ],
+          "labels_en": [
+            "Households",
+            "Firms",
+            "Electric bill"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "電費、電力的新聞之後，預期升得最多。",
+              "en": "Electricity news came before the biggest rise in expectations."
+            },
+            {
+              "zh": "但這只看先後，不證明新聞造成。",
+              "en": "But that's timing, not proof the news caused it."
+            },
+            {
+              "zh": "調查對象是美國人，長期結果誤差大，未必適用台灣。",
+              "en": "Surveys were U.S.; long-run results are shaky. May not fit Taiwan."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "撐久預期升更多",
+          "big_text_en": "Lasts longer, expect more",
+          "lines": [
+            {
+              "zh": "這些資料顯示，預期的高低，和報導怎麼寫有關。",
+              "en": "The data link expectations to how the story is written."
+            },
+            {
+              "zh": "也就是說，報導說漲價會撐久，預期隨後升更多。",
+              "en": "In short: news saying 'it'll last' came before higher expectations."
+            }
+          ]
+        }
+      ],
+      "description_zh": "十萬多篇、近五十年的英文能源價格新聞，電腦一篇篇讀，標出它說漲還是跌、有沒有說會撐很久。對照美國每月問家庭和企業的問卷，說會撐很久的報導，之後預期升得比較多。這只是先後關係，不能證明新聞造成預期上升，長期結果也不穩，未必適用台灣。",
+      "description_en": "After English-language energy news said price pressure would last, households' and firms' expectations rose more, and earlier than prices actually moved. The researcher had a computer read about a hundred thousand articles over nearly fifty years (mostly the Financial Times and Wall Street Journal) and compared them with the University of Michigan consumer survey and the Atlanta Fed firm survey. It shows timing, not proof that the news caused it, and it may not carry over to Taiwan.",
+      "hashtags": [
+        "通膨預期",
+        "能源新聞",
+        "電費",
+        "物價",
+        "行為經濟學",
+        "InflationExpectations",
+        "EnergyNews",
+        "BehaviorDecoded"
+      ],
+      "keep_zh": "自我檢查：看到漲價新聞時，先問自己：它說的是只漲一陣子，還是會一直漲？它有講原因和時間嗎？先弄清楚這兩點，再決定要不要緊張。",
+      "keep_en": "Self-check: When you read a price-hike story, ask: does it say a short blip or a lasting rise? Does it give reasons and timing? Then decide how worried to be.",
+      "share_zh": "常被漲價新聞嚇到的朋友",
+      "share_en": "the friend who panics at price-hike headlines",
+      "method_summary": "The study builds a corpus of about 100,000 English-language newspaper articles on energy prices (Jan 1977 to Sep 2026, ten newspapers, mostly the Financial Times and Wall Street Journal). About 70% have energy prices as the main subject. A large language model (Llama) classifies each article's reported price pressure as strong or mild upward, neutral, or mild or strong downward, and separately whether it says price pressure will continue beyond a couple of months. Monthly averages form an 'energy inflation signal', split into persistent and non-persistent parts. Bayesian vector autoregressions, with the signal ordered after oil and macro variables, trace how prices and expectations respond to a one-standard-deviation signal innovation. Household one-year inflation expectations (Michigan survey) peak about 0.22 points after two months, about three months before energy inflation peaks. Firms' unit cost expectations (Atlanta Fed survey) respond similarly. For equally large innovations, the peak response of short- and long-term expectations is more than twice as large for persistent coverage. A topic model with nine topics shows both groups respond most to electricity and utilities news.",
+      "limitations": "The results show timing and statistical association, not proof that news causes expectations to change. Classifications come from a language model, though other models gave very similar signals. Firm long-run results rest on a short quarterly sample and are imprecise. The signal explains only a modest share of expectation swings, and the data are English-language newspapers (mostly the Financial Times and Wall Street Journal) and U.S. surveys, so it may not carry over to Taiwan.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "報導說會漲很久，之後預期升更多",
+          "十萬多篇能源新聞，怎麼看出來的？"
+        ],
+        [
+          "近五十年、十家報紙的英文能源價格新聞。",
+          "電腦一篇篇讀，看它說漲還是跌。",
+          "還要標記：這篇有沒有說會撐很久。"
+        ],
+        [
+          "美國密西根大學每月問家庭：物價會漲多少？",
+          "亞特蘭大聯儲也問企業：成本會漲多少？",
+          "新聞越來越偏漲，預期先升。",
+          "實際物價，晚了幾個月才漲。"
+        ],
+        [
+          "文章分兩堆：說會撐很久，和沒這麼說的。",
+          "沒這麼說的，含說會結束、暫時，或沒講多久。",
+          "說撐很久那堆，家庭預期升幅是另一堆兩倍多。",
+          "企業的五到十年成本也是；一年的差距小很多。"
+        ],
+        [
+          "新聞分九類，電費新聞之後預期升最多。",
+          "家庭和企業都是這樣。",
+          "但這只是先後，不是證明新聞造成的。",
+          "問卷是美國的，長期結果也不穩，未必適用台灣。"
+        ],
+        [
+          "資料把預期，跟報導怎麼寫連在一起。",
+          "簡單說：報導說會漲很久，之後預期升更多"
+        ]
+      ],
+      "icons": [
+        [],
+        [
+          "trending-up",
+          "hourglass"
+        ],
+        [
+          "news",
+          "crystal-ball",
+          "tag"
+        ],
+        [
+          "hourglass",
+          "question-mark"
+        ],
+        [
+          "home",
+          "building-factory",
+          "bolt"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 61.02,
+        "cover_offset_ms": 6477,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "juzKyy2rYFs",
+          "url": "https://youtube.com/shorts/juzKyy2rYFs"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261223-beyond-the-price-at-the-pump-energy-news",
+    "pick_reason": "Uses NLP on 100,000+ newspaper articles spanning five decades to build an energy-news signal and shows it shifts household and firm inflation expectations, a concrete computational study of how media shapes economic behavior that can be explained in 3-4 visual steps. Signals: Notes favor everyday topics a Taiwanese viewer relates to, such as money and prices, and alternating with non-AI topics, since recent episodes were mostly AI-related.",
+    "news": {
+      "title": "台股又摜破3萬8！台積電領逾1100家跳水 指數跌逾千點",
+      "source": "自由財經",
+      "published": "2026-12-23",
+      "region": "TW",
+      "link": "Headlines about market turmoil and Taiwan's stock slide show how news coverage and sentiment feed into economic expectations, which this paper measures for inflation."
+    }
   }
 ]
