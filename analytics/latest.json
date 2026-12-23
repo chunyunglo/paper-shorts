@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-22T07:52:59+00:00",
+ "collected_at": "2026-12-23T07:44:27+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 6,
-   "viewCount": 6423,
-   "videoCount": 92
+   "viewCount": 6484,
+   "videoCount": 93
   }
  },
  "notes": [
@@ -3589,7 +3589,7 @@
    "paper": "Climate Change in the European Political Debate: Testing the Incongruence between Elite Agendas and Audience Engagement",
    "created": "2026-12-01T06:13:18+00:00",
    "metrics": {
-    "views": 6,
+    "views": 7,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M15S",
@@ -4404,15 +4404,15 @@
    "paper": "Higher betting with physical dice: Evidence from a one-shot lottery",
    "created": "2026-12-18T06:08:03+00:00",
    "metrics": {
-    "views": 197,
+    "views": 203,
     "likes": 1,
     "comments": 1,
     "duration": "PT57S",
     "privacy": "public",
     "published": "2026-12-18T11:03:42Z",
     "estimatedMinutesWatched": 43,
-    "averageViewDuration": 30,
-    "averageViewPercentage": 53.56000000000001,
+    "averageViewDuration": 29,
+    "averageViewPercentage": 52.44,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4429,15 +4429,15 @@
    "paper": "Attitudinal and Behavioral Correlates of Verbatim AI-Output Submission: A Survey of 535 Japanese University Students",
    "created": "2026-12-19T06:09:54+00:00",
    "metrics": {
-    "views": 8,
+    "views": 13,
     "likes": 0,
     "comments": 1,
     "duration": "PT53S",
     "privacy": "public",
     "published": "2026-12-19T11:04:09Z",
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 27,
-    "averageViewPercentage": 52.26,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 33,
+    "averageViewPercentage": 64.13,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4454,12 +4454,17 @@
    "paper": "\"Some Peers Simply Cannot Stand Seeing Others Do Well\": Trolling, Social Comparison, and the Anatomy of Digital Hostility on Chinese Social Media",
    "created": "2026-12-20T06:11:01+00:00",
    "metrics": {
-    "views": 128,
+    "views": 98,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M10S",
     "privacy": "public",
-    "published": "2026-12-20T11:03:46Z"
+    "published": "2026-12-20T11:03:46Z",
+    "estimatedMinutesWatched": 38,
+    "averageViewDuration": 59,
+    "averageViewPercentage": 85.43,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4480,6 +4485,26 @@
     "duration": "PT1M10S",
     "privacy": "public",
     "published": "2026-12-21T11:03:37Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261222-how-do-stories-influence-online-conversa",
+   "title": "Does Telling a Story Make People Agree With You?",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "youtube",
+   "id": "opfB9rA2O7U",
+   "url": "https://youtube.com/shorts/opfB9rA2O7U",
+   "paper": "How Do Stories Influence Online Conversations?",
+   "created": "2026-12-22T06:21:06+00:00",
+   "metrics": {
+    "views": 1,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT1M16S",
+    "privacy": "public",
+    "published": "2026-12-22T11:03:27Z"
    }
   },
   {
