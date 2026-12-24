@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-24
+
+- **短影音 Short** · [聯合國發言，近一半有AI的影子 / Nearly Half of UN Speeches Show Signs of AI Writing](https://youtube.com/shorts/0OhRYsog2jo)
+  - 論文 Paper: [Generative AI in diplomacy: Evidence from the United Nations](https://arxiv.org/abs/2612.38665) (arXiv econ.GN)
+  - 為什麼 Why: It applies two AI detectors to more than 11,000 UN statements from 2022 to 2026 to show how generative AI use spread in diplomatic speech, a concrete and visual 3-step method on real behavior. Signals: Notes say AI-replacing-human-judgment topics have recently done well, but should alternate with non-AI topics; this one is AI-related yet novel and not close to recent episodes, and Taiwanese viewers relate to AI use in writing.
+
 ## 2026-12-23
 
 - **短影音 Short** · [報導說會漲很久，預期之後升更多 / News Saying Prices Will Last Came With Higher Expectations](https://youtube.com/shorts/juzKyy2rYFs)

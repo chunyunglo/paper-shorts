@@ -20571,5 +20571,308 @@
       "region": "TW",
       "link": "Headlines about market turmoil and Taiwan's stock slide show how news coverage and sentiment feed into economic expectations, which this paper measures for inflation."
     }
+  },
+  {
+    "episode": "20261224-generative-ai-in-diplomacy-evidence-from",
+    "created": "2026-12-24T06:08:56+00:00",
+    "paper": {
+      "id": "arxiv:2612.38665",
+      "title": "Generative AI in diplomacy: Evidence from the United Nations",
+      "abstract": "We examine the extent to which generative AI is used in diplomatic statements at the United Nations. We score more than 11,000 national statements from 2022 to 2026 with two commercial AI detectors, Pangram and GPTZero, and report three key findings. First, whereas the detectors flag no statements before the release of ChatGPT, in 2026 they identify between 43 and 53 percent of statements as incorporating at least some AI-generated text. Second, prevalence is highest among countries with fewer diplomats and low per-capita income, and lowest among major powers and in jointly negotiated resolutions. Third, AI-flagged statements use longer words, more nominalizations, and shorter sentences than other statements by the same country, but we do not find strong evidence of homogenization of content. Our findings suggest that AI-assisted drafting may compensate for a lack of diplomatic resources, and we discuss implications for participation, signaling, and deliberation in multilateral diplomacy.",
+      "authors": [
+        "Magnus Lundgren",
+        "Julian Walterskirchen"
+      ],
+      "venue": "arXiv econ.GN",
+      "url": "https://arxiv.org/abs/2612.38665",
+      "pdf_url": "https://arxiv.org/pdf/2612.38665v1",
+      "doi": null,
+      "published": "2026-12-23",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "各國代表在聯合國的發言，是AI寫的嗎？",
+      "answer_zh": "近一半發言含AI寫的部分，人手少的國家更常用",
+      "title_zh": "聯合國發言，近一半有AI的影子",
+      "title_en": "Nearly Half of UN Speeches Show Signs of AI Writing",
+      "paper_title_zh": "外交中的生成式AI：來自聯合國的證據",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "問題",
+          "heading_en": "THE QUESTION",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "近一半？",
+          "big_text_en": "Nearly half?",
+          "lines": [
+            {
+              "zh": "聯合國的發言稿，是AI寫的嗎？",
+              "en": "Are UN speeches written by AI?"
+            },
+            {
+              "zh": "研究掃描各國發言稿，結尾揭曉誰最愛用。",
+              "en": "Researchers scanned countries' speeches. Who uses AI most?"
+            }
+          ]
+        },
+        {
+          "visual": "paper",
+          "heading_zh": "論文",
+          "heading_en": "THE PAPER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "這是瑞典一所大學的研究。",
+              "en": "A study from a Swedish university."
+            }
+          ]
+        },
+        {
+          "visual": "funnel",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "發言稿",
+            "AI檢測"
+          ],
+          "labels_en": [
+            "Speeches",
+            "AI check"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "他們收集各國在聯合國的英文發言稿。",
+              "en": "They collected countries' English speeches at the UN."
+            },
+            {
+              "zh": "再用專門偵測AI文字的工具，逐篇檢查。",
+              "en": "Then AI-text detectors checked each one."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "檢驗",
+          "heading_en": "THE CHECK",
+          "labels": [
+            "ChatGPT前",
+            "偵測工具",
+            "零篇被抓"
+          ],
+          "labels_en": [
+            "Pre-ChatGPT",
+            "Detectors",
+            "None flagged"
+          ],
+          "values": [],
+          "big_text": "零篇被抓",
+          "big_text_en": "Zero flagged",
+          "lines": [
+            {
+              "zh": "怎麼確定工具不冤枉人？先測ChatGPT前的發言。",
+              "en": "How do we know they don't falsely accuse? Test speeches from before ChatGPT."
+            },
+            {
+              "zh": "那一千多篇不可能有AI幫忙。",
+              "en": "Those thousand-plus speeches couldn't have used AI."
+            },
+            {
+              "zh": "結果工具一篇都沒抓。",
+              "en": "And the detectors flagged none of them."
+            }
+          ]
+        },
+        {
+          "visual": "timeline",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [
+            "2022",
+            "2024",
+            "2026"
+          ],
+          "labels_en": [
+            "2022",
+            "2024",
+            "2026"
+          ],
+          "values": [
+            0.0,
+            6.4,
+            53.0
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "ChatGPT出現後，被標出的發言一年比一年多。",
+              "en": "After ChatGPT arrived, flagged speeches grew every year."
+            },
+            {
+              "zh": "不到四年，約每兩篇就有一篇被標出。",
+              "en": "Within four years, about one in two was flagged."
+            },
+            {
+              "zh": "也就是工具判斷，其中有部分像AI寫的。",
+              "en": "Meaning the detectors think some of the text looks AI-written."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "誰在用",
+          "heading_en": "WHO USES IT",
+          "labels": [
+            "外交官少",
+            "收入低",
+            "外交官多"
+          ],
+          "labels_en": [
+            "Few diplomats",
+            "Low income",
+            "Many diplomats"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "他們依外交官人數和平均收入，把國家分組。",
+              "en": "They grouped countries by number of diplomats and average income."
+            },
+            {
+              "zh": "外交官最少的一組，約每三篇有兩篇有AI。",
+              "en": "Countries with the fewest diplomats: about two in three had AI text."
+            },
+            {
+              "zh": "外交官最多的一組，不到一半。",
+              "en": "Countries with the most diplomats: fewer than half."
+            },
+            {
+              "zh": "收入最低的一組，也比最富的更常用。",
+              "en": "The poorest group also used it more than the richest."
+            }
+          ]
+        },
+        {
+          "visual": "magnify",
+          "heading_zh": "但是",
+          "heading_en": "THE CAVEAT",
+          "labels": [
+            "改過的稿"
+          ],
+          "labels_en": [
+            "Edited drafts"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "但偵測工具不完美，稿子被改過就很難抓到。",
+              "en": "But detectors aren't perfect. Edited drafts are hard to catch."
+            },
+            {
+              "zh": "所以真實的比例，可能比這個數字更高。",
+              "en": "So the real share may be higher than this."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "結論",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "近一半有AI幫忙",
+          "big_text_en": "Nearly half had AI help",
+          "lines": [
+            {
+              "zh": "答案是：很可能有，尤其是人手少的國家。",
+              "en": "The answer: very likely, especially for short-staffed countries."
+            },
+            {
+              "zh": "所以，聯合國的發言稿，是AI寫的嗎？",
+              "en": "So, are UN speeches written by AI?"
+            }
+          ]
+        }
+      ],
+      "description_zh": "各國代表在聯合國的發言，是AI寫的嗎？瑞典哥特堡大學的研究團隊用兩套偵測工具，檢查了一萬多篇發言。2026年，英文發言約有一半被標出含有AI寫的部分，外交官人手少、人均收入低的國家用得最多。不過偵測工具有限制，改過的稿子很難抓到，實際情況可能更多。",
+      "description_en": "How many UN speeches are written with AI? Researchers at the University of Gothenburg ran thousands of national statements through two AI detectors. None before ChatGPT were flagged, but by 2026 about half of English statements had some AI-written text, most often from small, lower-income delegations.",
+      "hashtags": [
+        "聯合國",
+        "AI",
+        "ChatGPT",
+        "外交",
+        "行為解碼",
+        "GenerativeAI",
+        "UnitedNations",
+        "Diplomacy"
+      ],
+      "keep_zh": "自我檢查：下次我請AI幫我寫要署名的東西，哪些立場是我自己真的相信的？讓AI幫忙整理文字沒問題，但立場要是自己的。",
+      "keep_en": "Self-check: Next time I let AI draft something with my name on it, which positions are truly mine? Polishing words is fine, but the stance should be mine.",
+      "share_zh": "愛用AI寫報告的朋友",
+      "share_en": "the friend who drafts everything with AI",
+      "method_summary": "The authors scored more than 11,000 national statements delivered at the UN between 2022 and 2026, covering the annual General Debate, the Security Council, and the General Assembly plenary and main committees. They included all General Debate speeches and a stratified 25 percent random sample of the others. The main analysis uses 7,084 English-language statements from 166 countries; the rest, in five other UN languages, are reported separately. Each text's first 1,200 words were scored by two commercial detectors, Pangram and GPTZero, and a statement counted as AI-flagged if a detector labeled it AI or mixed. As a false-positive check, none of about 1,500 to 1,800 statements from before ChatGPT's release were flagged. In English, the flagged share rose from 0 percent in 2022 to about 6 percent in 2024 and 43 to 53 percent in 2026, with 26 to 29 percent classified as fully AI-generated. In 2026, about 65 percent of statements from the smallest-mission third of countries were flagged by Pangram versus 43 percent for the largest third; the poorest third also had the highest prevalence, driven mainly by fully AI-generated statements. Prevalence was lowest among major powers and in negotiated resolutions (only one of 113 flagged). AI-flagged statements used longer words, more nominalizations and shorter sentences than other statements, but there was no strong evidence that their content was more alike.",
+      "limitations": "The study covers only the UN, so it may not generalize to other diplomacy. It relies on commercial detectors whose inner workings are not public, and which miss edited or lightly polished AI text, so the estimates are likely conservative. Detectors also cannot show at what stage of drafting AI was used, and country differences may partly reflect how much statements are revised. GPTZero's mixed class also includes human-written text polished by AI. The paper does not show that AI use changes diplomatic outcomes, influence or trust; these are discussed as possible implications. The paper is a working paper, not yet peer reviewed.",
+      "pt": null,
+      "zh_lines": [],
+      "icons": [
+        [],
+        [],
+        [
+          "microphone",
+          "robot"
+        ],
+        [
+          "calendar",
+          "search",
+          "shield-check"
+        ],
+        [
+          "calendar",
+          "calendar",
+          "calendar"
+        ],
+        [
+          "user",
+          "coin",
+          "users-group"
+        ],
+        [
+          "pencil"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 60.58,
+        "cover_offset_ms": 7298,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "0OhRYsog2jo",
+          "url": "https://youtube.com/shorts/0OhRYsog2jo"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261224-generative-ai-in-diplomacy-evidence-from",
+    "pick_reason": "It applies two AI detectors to more than 11,000 UN statements from 2022 to 2026 to show how generative AI use spread in diplomatic speech, a concrete and visual 3-step method on real behavior. Signals: Notes say AI-replacing-human-judgment topics have recently done well, but should alternate with non-AI topics; this one is AI-related yet novel and not close to recent episodes, and Taiwanese viewers relate to AI use in writing."
   }
 ]
