@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-24T07:47:43+00:00",
+ "collected_at": "2026-12-25T07:58:52+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 6,
-   "viewCount": 6493,
-   "videoCount": 94
+   "viewCount": 6554,
+   "videoCount": 95
   }
  },
  "notes": [
@@ -4454,7 +4454,7 @@
    "paper": "\"Some Peers Simply Cannot Stand Seeing Others Do Well\": Trolling, Social Comparison, and the Anatomy of Digital Hostility on Chinese Social Media",
    "created": "2026-12-20T06:11:01+00:00",
    "metrics": {
-    "views": 132,
+    "views": 129,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M10S",
@@ -4509,7 +4509,12 @@
     "comments": 1,
     "duration": "PT1M16S",
     "privacy": "public",
-    "published": "2026-12-22T11:03:27Z"
+    "published": "2026-12-22T11:03:27Z",
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 6,
+    "averageViewPercentage": 7.89,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4524,12 +4529,32 @@
    "paper": "Beyond the Price at the Pump: Energy News and Inflation Expectations",
    "created": "2026-12-23T06:17:14+00:00",
    "metrics": {
-    "views": 4,
+    "views": 3,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M2S",
     "privacy": "public",
     "published": "2026-12-23T11:05:17Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261224-generative-ai-in-diplomacy-evidence-from",
+   "title": "Nearly Half of UN Speeches Show Signs of AI Writing",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "youtube",
+   "id": "0OhRYsog2jo",
+   "url": "https://youtube.com/shorts/0OhRYsog2jo",
+   "paper": "Generative AI in diplomacy: Evidence from the United Nations",
+   "created": "2026-12-24T06:08:56+00:00",
+   "metrics": {
+    "views": 66,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT1M1S",
+    "privacy": "public",
+    "published": "2026-12-24T11:03:46Z"
    }
   },
   {
