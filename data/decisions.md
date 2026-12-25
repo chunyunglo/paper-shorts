@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-25
+
+- **短影音 Short** · [AI寫程式論壇的好評，幾個人在說？ / Who's Behind the Praise for AI Tools on r/vibecoding?](https://youtube.com/shorts/ssnhUyD3DIY)
+  - 論文 Paper: [How Many Speak for the Tool? Community Evaluations of AI Coding Tools on r/vibecoding](https://arxiv.org/abs/2612.38758) (arXiv cs.SI)
+  - 為什麼 Why: A local open-weight LLM is used as a measurement tool on 399,346 r/vibecoding comments to show whose experience the community's advice about AI coding tools rests on, a concrete finding that can be shown in 3-4 visual steps. Signals: Notes say AI-in-daily-decisions topics, like the forum and reviewer episodes, have done well recently, and a concrete 'who speaks for the tool' question fits that while staying distinct from recent episodes.
+
 ## 2026-12-24
 
 - **短影音 Short** · [聯合國發言，近一半有AI的影子 / Nearly Half of UN Speeches Show Signs of AI Writing](https://youtube.com/shorts/0OhRYsog2jo)

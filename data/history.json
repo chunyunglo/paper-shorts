@@ -20874,5 +20874,311 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261224-generative-ai-in-diplomacy-evidence-from",
     "pick_reason": "It applies two AI detectors to more than 11,000 UN statements from 2022 to 2026 to show how generative AI use spread in diplomatic speech, a concrete and visual 3-step method on real behavior. Signals: Notes say AI-replacing-human-judgment topics have recently done well, but should alternate with non-AI topics; this one is AI-related yet novel and not close to recent episodes, and Taiwanese viewers relate to AI use in writing."
+  },
+  {
+    "episode": "20261225-how-many-speak-for-the-tool-community-ev",
+    "created": "2026-12-25T06:09:49+00:00",
+    "paper": {
+      "id": "arxiv:2612.38758",
+      "title": "How Many Speak for the Tool? Community Evaluations of AI Coding Tools on r/vibecoding",
+      "abstract": "Online communities are one place where people learn which AI coding tools to use. We ask what the advice a community gives about these tools consists of, and whose experience it rests on. Using a locally run open-weight language model, checked against a human-adjudicated reference, we link evaluations in a corpus of 399,346 r/vibecoding comments to a named tool, an aspect, and an author, and extract reported tool choices. Speed was praised across tools, whereas evaluations of cost and access differed most between tools and were over-represented in criticism of tools people reported moving away from or advised against. Across 21 tools, net sentiment tracked how often a tool was named as a destination rather than an origin ($ρ$ = .78). Verdicts on the most-discussed tools rested on thousands of authors and kept their sign when each author counted once; in the long tail, a handful of authors often supplied most evaluations, which neither a thread nor a summary reveals. For most tools, the most active evaluators were more positive than other authors, so counting evaluations rather than people makes the community look more enthusiastic than its members. For studies and summaries that read opinion from online communities, whom they count is thus part of what they measure.",
+      "authors": [
+        "Michael Achmann-Denkler",
+        "Clara Helmig",
+        "Christian Wolff"
+      ],
+      "venue": "arXiv cs.SI",
+      "url": "https://arxiv.org/abs/2612.38758",
+      "pdf_url": "https://arxiv.org/pdf/2612.38758v1",
+      "doi": null,
+      "published": "2026-12-23",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "論壇都說這工具好，真的是大家都這樣想嗎？",
+      "answer_zh": "多數工具裡，最常留言的人評價比較好，只算留言會高估好評",
+      "title_zh": "AI寫程式論壇的好評，幾個人在說？",
+      "title_en": "Who's Behind the Praise for AI Tools on r/vibecoding?",
+      "paper_title_zh": "多少人在替工具發聲？r/vibecoding 上對AI寫程式工具的評價",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "答案",
+          "heading_en": "THE ANSWER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "活躍者評價較高",
+          "big_text_en": "Busiest rate higher",
+          "lines": [
+            {
+              "zh": "多數AI工具，常留言的人評價較好",
+              "en": "For most AI tools, the busiest commenters rate them higher."
+            },
+            {
+              "zh": "AI寫程式論壇近四十萬則留言，怎麼看出來？",
+              "en": "So how do you know, from nearly 400,000 comments on one AI coding forum?"
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "留言",
+            "工具",
+            "作者"
+          ],
+          "labels_en": [
+            "Comment",
+            "Tool",
+            "Author"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "他們收集一個AI寫程式論壇的留言，",
+              "en": "They gathered the comments from an AI coding forum."
+            },
+            {
+              "zh": "刪掉被刪除、太短和重複的。",
+              "en": "They dropped deleted, very short and repeated ones."
+            },
+            {
+              "zh": "電腦再篩出在評工具的留言，標出誇還是罵。",
+              "en": "A computer then flagged comments judging tools: praise or gripe."
+            },
+            {
+              "zh": "也記下每則是誰寫的。",
+              "en": "It also noted who wrote each one."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "兩種算法",
+          "heading_en": "TWO COUNTS",
+          "labels": [
+            "一則一票",
+            "一人一票"
+          ],
+          "labels_en": [
+            "1 vote/comment",
+            "1 vote/person"
+          ],
+          "values": [],
+          "big_text": "算留言還是算人",
+          "big_text_en": "Count posts vs people",
+          "lines": [
+            {
+              "zh": "接著算兩次。第一次，每則留言算一票。",
+              "en": "Then they counted twice. First, every comment is one vote."
+            },
+            {
+              "zh": "第二次，同一個人不管寫幾則，只算一票。",
+              "en": "Second, each person gets one vote, however much they write."
+            },
+            {
+              "zh": "兩種算法差多少，就看得出誰在說話。",
+              "en": "The gap between the two shows who's doing the talking."
+            }
+          ]
+        },
+        {
+          "visual": "bars",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [
+            "每則留言",
+            "每個人"
+          ],
+          "labels_en": [
+            "Per comment",
+            "Per person"
+          ],
+          "values": [
+            68.4,
+            62.9
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "算留言，將近七成的評價是正面的。",
+              "en": "Counting comments, nearly 7 in 10 evaluations were positive."
+            },
+            {
+              "zh": "改成每人一票，只剩大約六成。",
+              "en": "With one vote per person, it drops to about 6 in 10."
+            },
+            {
+              "zh": "多數工具裡，最活躍的評論者，評得比其他人正面。",
+              "en": "For most tools, the most active reviewers rated more positively."
+            },
+            {
+              "zh": "至於為什麼，論文還不能確定。",
+              "en": "Why that is, the paper can't say."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "冷門工具",
+          "heading_en": "OBSCURE TOOLS",
+          "labels": [
+            "冷門工具",
+            "一個人",
+            "評價"
+          ],
+          "labels_en": [
+            "Obscure tool",
+            "One person",
+            "Reviews"
+          ],
+          "values": [],
+          "big_text": "只有幾個人",
+          "big_text_en": "A few voices",
+          "lines": [
+            {
+              "zh": "最熱門的幾個工具，好壞方向沒變，只是分數有些移動。",
+              "en": "Top tools kept their direction, though scores still shifted."
+            },
+            {
+              "zh": "但冷門工具，常常只靠幾個人。",
+              "en": "But obscure tools often rested on just a handful of people."
+            },
+            {
+              "zh": "有個工具，幾乎全部評價出自同一個人。",
+              "en": "One tool's reviews came almost entirely from a single person."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "好評先問幾個人",
+          "big_text_en": "Ask how many people",
+          "lines": [
+            {
+              "zh": "所以看到滿滿的好評，先問有幾個人在說。",
+              "en": "So when you see lots of praise, ask how many people are behind it."
+            },
+            {
+              "zh": "也問問，是不是少數人貢獻了大半評價。",
+              "en": "And whether a few people wrote most of the reviews."
+            },
+            {
+              "zh": "為什麼活躍的人比較正面，目前還沒有答案。",
+              "en": "Why the active ones are more positive is still an open question."
+            },
+            {
+              "zh": "畢竟，多數AI工具，常留言的人評價較好。",
+              "en": "After all, for most AI tools, the busiest commenters rate them higher."
+            }
+          ]
+        }
+      ],
+      "description_zh": "研究團隊分析了一個AI寫程式論壇近四十萬則留言，看大家怎麼評價各種工具。同樣的資料，一則留言算一票，和一個人算一票，好評比例會不一樣。多數工具裡，最活躍的評論者評價比較好，所以只算留言可能高估好評。至於為什麼，論文目前還說不準。",
+      "description_en": "When a forum praises an AI coding tool, how many people are actually saying it? Researchers analyzed nearly 400,000 comments from one subreddit, r/vibecoding, and found that for most tools the most active reviewers were more positive than other authors, so counting one vote per person lowers the share of praise (about 68% vs 63%). For obscure tools, a few people often supply most of the reviews. The paper does not say why. Paper: Achmann-Denkler, Helmig and Wolff, arXiv 2026.",
+      "hashtags": [
+        "AI工具",
+        "vibecoding",
+        "Reddit",
+        "網路口碑",
+        "行為解碼",
+        "BehaviorDecoded",
+        "AIcoding",
+        "社群研究"
+      ],
+      "keep_zh": "自我檢查：下次看到論壇一面倒推薦某個工具，先問自己：這些好評是來自很多不同的人，還是同幾個帳號一直在講？",
+      "keep_en": "Self-check: Next time a forum loudly recommends a tool, ask yourself: is this praise from many different people, or from the same few accounts?",
+      "share_zh": "選工具前先爬文的朋友",
+      "share_en": "the friend who reads forums before picking tools",
+      "method_summary": "The researchers collected about 399,000 comments from the r/vibecoding subreddit (February 2025 to June 2026), a community discussing AI-assisted programming, after dropping deleted, removed, very short and repeated comments from 442,603 exported ones. A screening step first filtered comments likely to evaluate a tool; a locally run open-weight language model (Gemma) then extracted mentions of named AI coding tools, and for each one an aspect (such as performance, cost and access, speed, context handling) and a sentiment (positive, negative, mixed, neutral), plus the comment's author. A second pass extracted reported tool choices, meaning moves, intentions to try, and recommendations. Outputs were checked against a human-adjudicated reference sample. The key analysis compared estimates that count every evaluation with estimates where each author counts once within a tool. Across all tools, 68.4% of evaluations were positive when each evaluation counted, versus 62.9% when each author counted once. For 51 of 72 tools, author-weighted sentiment was lower, because the most active evaluators were usually more positive (the median shift was small, about 3 points); Bolt was the clearest exception. The most-discussed tools were judged by thousands of authors and kept their sign, though net sentiment shifted by up to 10 points; the sign changed only for Bolt and Famous.ai. In the long tail of less-discussed tools, a handful of authors, sometimes one, supplied most evaluations. Cost and access differed most between tools, and net sentiment tracked how often tools were named as a destination rather than an origin of moves.",
+      "limitations": "The data come from one subreddit over a bounded period, so they do not represent all programmers or all users of AI tools. The paper cannot say why the most active evaluators are more positive; continued users, promotional accounts or extraction errors could all play a role. All labels come from one language model, whose accuracy was not checked separately for frequent versus occasional authors. Mentions and evaluations do not measure market share or true tool quality. The work is a preprint and not peer-reviewed.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "多數工具，最常留言的人評價較高。",
+          "怎麼知道？看了AI寫程式論壇近四十萬則留言"
+        ],
+        [
+          "研究團隊抓下論壇四十四萬則留言，",
+          "刪掉已刪除、太短和重複的。",
+          "電腦再挑出評價工具的留言，標出稱讚或抱怨。",
+          "也記下每則是誰寫的。"
+        ],
+        [
+          "接著他們算了兩次。第一種，每則留言算一票。",
+          "第二種，每個人只算一票，不管他寫多少。",
+          "兩種結果的差距，就看得出誰在講話。"
+        ],
+        [
+          "照留言算，快七成的評價是正面的。",
+          "改成一人一票，掉到大約六成。",
+          "多數工具裡，最活躍的評論者評價比較好。",
+          "為什麼這樣，論文也說不準。"
+        ],
+        [
+          "熱門工具有幾千人評論，好壞方向沒變，",
+          "只是分數還是會動。",
+          "但冷門工具，常常只靠幾個人撐起來。",
+          "有個工具的評價，幾乎全出自同一個人。"
+        ],
+        [
+          "所以看到一堆好評，先問背後有幾個人。",
+          "再看是不是少數人寫了大半。",
+          "活躍的人為什麼評價比較高，還沒有答案。",
+          "畢竟多數工具，最常留言的人評價較高。"
+        ]
+      ],
+      "icons": [
+        [],
+        [
+          "message",
+          "tool",
+          "user"
+        ],
+        [
+          "bubble-text",
+          "user"
+        ],
+        [
+          "bubble-text",
+          "user"
+        ],
+        [
+          "tool",
+          "user",
+          "star"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 67.84,
+        "cover_offset_ms": 8417,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "ssnhUyD3DIY",
+          "url": "https://youtube.com/shorts/ssnhUyD3DIY"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261225-how-many-speak-for-the-tool-community-ev",
+    "pick_reason": "A local open-weight LLM is used as a measurement tool on 399,346 r/vibecoding comments to show whose experience the community's advice about AI coding tools rests on, a concrete finding that can be shown in 3-4 visual steps. Signals: Notes say AI-in-daily-decisions topics, like the forum and reviewer episodes, have done well recently, and a concrete 'who speaks for the tool' question fits that while staying distinct from recent episodes."
   }
 ]
