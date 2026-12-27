@@ -1,10 +1,10 @@
 # Channel analytics 頻道數據
 
-Updated 2026-12-26T07:42:57+00:00
+Updated 2026-12-27T07:41:04+00:00
 
 ```
-Collected 2026-12-26T07:42:57+00:00
-YouTube channel: 6 subscribers, 6582 total views, 96 videos
+Collected 2026-12-27T07:41:04+00:00
+YouTube channel: 6 subscribers, 6583 total views, 96 videos
 Note: instagram: no insights returned (token may lack the insights permission)
 Note: threads: no insights returned (token may lack the insights permission)
 Note: every short and talk show has one comment from us (the paper citation), and our replies to viewers count too, so comment counts overstate viewer comments; likes may include our own.
@@ -13,7 +13,7 @@ short on youtube: 95 posts, average 69 views
   by language: zh 99, en 17, pt 10
   - 824 views, 6 likes, 1 comments, avg watched 91%, +0 subs | zh | I Ask AI First. Do Forums Still Get Questions?
   - 387 views, 0 likes, 1 comments, avg watched 36%, +1 subs | zh | Talking Someone Out of a Conspiracy: Facts or Feelings?
-  - 350 views, 3 likes, 1 comments, avg watched 115%, +1 subs | zh | When Reviewers Use AI: More Questions, Less Variety
+  - 352 views, 3 likes, 1 comments, avg watched 115%, +1 subs | zh | When Reviewers Use AI: More Questions, Less Variety
   - 323 views, 0 likes, 0 comments, avg watched 59%, +0 subs | zh | Higher Speeding Fines: Would You Actually Slow Down?
   - 303 views, 2 likes, 1 comments, avg watched 36%, +0 subs | zh | Same Kinds of Celebrities, Different Names Worldwide
   - 1 views, 0 likes, 1 comments, avg watched 8%, +0 subs | zh | Does Telling a Story Make People Agree With You?
@@ -91,7 +91,7 @@ Written 2026-12-25
 |---|---|---|---|---|---|---|
 | short | youtube | zh | 824 | 6 | 1 | [I Ask AI First. Do Forums Still Get Questions?](https://youtube.com/shorts/ozzREq170YQ) |
 | short | youtube | zh | 387 | 0 | 1 | [Talking Someone Out of a Conspiracy: Facts or Feelings?](https://youtube.com/shorts/mNU27zRj9dE) |
-| short | youtube | zh | 350 | 3 | 1 | [When Reviewers Use AI: More Questions, Less Variety](https://youtube.com/shorts/i89jfxu40Kk) |
+| short | youtube | zh | 352 | 3 | 1 | [When Reviewers Use AI: More Questions, Less Variety](https://youtube.com/shorts/i89jfxu40Kk) |
 | short | youtube | zh | 323 | 0 | 0 | [Higher Speeding Fines: Would You Actually Slow Down?](https://youtube.com/shorts/POTOBQr_nwE) |
 | short | youtube | zh | 303 | 2 | 1 | [Same Kinds of Celebrities, Different Names Worldwide](https://youtube.com/shorts/av9N7K4LIu4) |
 | short | youtube | zh | 276 | 3 | 1 | [When Many People Copy the Shown Answer, the Crowd Gets Worse](https://youtube.com/shorts/JisJ0-14x6Y) |
@@ -113,8 +113,8 @@ Written 2026-12-25
 | short | youtube | en | 86 | 1 | 1 | [Skating Judges: Taste or Strategy?](https://youtube.com/shorts/K3-GSDT_iFA) |
 | short | youtube | zh | 78 | 0 | 1 | [Do You Trust the CDC? It Tracked Who Wore Masks](https://youtube.com/shorts/RX7_DlP9JNA) |
 | short | youtube | zh | 72 | 0 | 0 | [AI at Work Didn't Isolate People. It Rewired Their Teams](https://youtube.com/shorts/NIgmSuPHtns) |
-| short | youtube | zh | 70 | 0 | 1 | [Nearly Half of UN Speeches Show Signs of AI Writing](https://youtube.com/shorts/0OhRYsog2jo) |
 | short | youtube | zh | 68 | 0 | 1 | [Quit AI for Two Weeks: Less Lonely?](https://youtube.com/shorts/SFR4qSgXa0w) |
+| short | youtube | zh | 66 | 0 | 1 | [Nearly Half of UN Speeches Show Signs of AI Writing](https://youtube.com/shorts/0OhRYsog2jo) |
 | short | youtube | zh | 60 | 0 | 0 | [Your Favorite Picture: Are You Sure a Human Made It?](https://youtube.com/shorts/YxYLOOt3LPA) |
 | short | youtube | zh | 58 | 0 | 1 | [Did Taylor Swift's Endorsement Move Her Fans?](https://youtube.com/shorts/gv3GDb-S1sI) |
 | short | youtube | zh | 55 | 1 | 0 | [When Politicians Lean on the Fed, Do Markets Listen?](https://youtube.com/shorts/dLVVioAFTVQ) |

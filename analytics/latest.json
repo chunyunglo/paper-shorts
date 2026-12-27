@@ -1,9 +1,9 @@
 {
- "collected_at": "2026-12-26T07:42:57+00:00",
+ "collected_at": "2026-12-27T07:41:04+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 6,
-   "viewCount": 6582,
+   "viewCount": 6583,
    "videoCount": 96
   }
  },
@@ -4254,7 +4254,7 @@
    "paper": "Asymmetric rise in AI use during reviewer-author exchanges and shifts in peer review content and diversity",
    "created": "2026-12-13T06:08:53+00:00",
    "metrics": {
-    "views": 350,
+    "views": 352,
     "likes": 3,
     "comments": 1,
     "duration": "PT1M5S",
@@ -4554,12 +4554,17 @@
    "paper": "Generative AI in diplomacy: Evidence from the United Nations",
    "created": "2026-12-24T06:08:56+00:00",
    "metrics": {
-    "views": 70,
+    "views": 66,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M1S",
     "privacy": "public",
-    "published": "2026-12-24T11:03:46Z"
+    "published": "2026-12-24T11:03:46Z",
+    "estimatedMinutesWatched": 20,
+    "averageViewDuration": 36,
+    "averageViewPercentage": 59.089999999999996,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
