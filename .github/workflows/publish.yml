@@ -6,17 +6,27 @@
 name: Publish episode
 
 on:
-  # GitHub drops scheduled events under load (on this repo it has never fired publish at all),
-  # so a Claude scheduled task also dispatches each slot with auto=true. Repeats are
-  # harmless: prepare skips once today's review issue exists, and publish only posts what is
-  # approved and not yet out.
+  # GitHub often delivers scheduled events hours late, so a Claude scheduled task also
+  # dispatches each slot with auto=true. Repeats are harmless: prepare skips once today's
+  # review issue exists, and publish only posts what is approved and not yet out.
+  # Extra backups sit later in the same Taiwan windows so a moderate delay can still land
+  # in time. Watchdog slots after each window alert if the day was missed; they do not
+  # prepare after 18:30 or post after 23:30.
   schedule:
     - cron: "0 6 * * *"   # 14:00 Taiwan: prepare
     - cron: "40 6 * * *"  #   backup
     - cron: "20 7 * * *"  #   backup
+    - cron: "0 8 * * *"   # 16:00 Taiwan: prepare backup
+    - cron: "0 9 * * *"   # 17:00 Taiwan: prepare backup
+    - cron: "0 10 * * *"  # 18:00 Taiwan: prepare backup
+    - cron: "45 10 * * *" # 18:45 Taiwan: prepare watchdog (alert only)
     - cron: "0 11 * * *"  # 19:00 Taiwan: publish zh + en
     - cron: "25 11 * * *" #   backup
     - cron: "50 11 * * *" #   backup
+    - cron: "30 12 * * *" # 20:30 Taiwan: publish backup
+    - cron: "30 13 * * *" # 21:30 Taiwan: publish backup
+    - cron: "30 14 * * *" # 22:30 Taiwan: publish backup
+    - cron: "45 15 * * *" # 23:45 Taiwan: publish watchdog (alert only)
   workflow_dispatch:
     inputs:
       mode:
@@ -48,7 +58,7 @@ permissions:
 jobs:
   prepare:
     if: >-
-      (github.event_name == 'schedule' && contains(fromJSON('["0 6 * * *","40 6 * * *","20 7 * * *"]'), github.event.schedule) && vars.AUTO_PUBLISH == 'true')
+      (github.event_name == 'schedule' && contains(fromJSON('["0 6 * * *","40 6 * * *","20 7 * * *","0 8 * * *","0 9 * * *","0 10 * * *","45 10 * * *"]'), github.event.schedule) && vars.AUTO_PUBLISH == 'true')
       || (github.event_name == 'workflow_dispatch' && inputs.mode == 'prepare' && (!inputs.auto || vars.AUTO_PUBLISH == 'true'))
     runs-on: ubuntu-latest
     timeout-minutes: 75
@@ -70,14 +80,17 @@ jobs:
         if: github.event_name == 'schedule' || inputs.auto
         env:
           GH_TOKEN: ${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           today=$(TZ=Asia/Taipei date +%F)
           # GitHub often fires the cron hours late; a prepare after 18:30 Taiwan would run into the
           # night and get published in the early morning, so leave the day to the next slot
           hm=$(TZ=Asia/Taipei date +%H%M)
+          outside=0
           if [ "$hm" -lt 1300 ] || [ "$hm" -gt 1830 ]; then
             echo "Outside the prepare window (13:00-18:30 Taiwan); nothing to do."
             echo "SKIP=1" >> "$GITHUB_ENV"
+            outside=1
           fi
           if grep -qx "$today" data/skip_dates.txt; then
             echo "Today is in data/skip_dates.txt; nothing to do."
@@ -94,6 +107,16 @@ jobs:
           if [ -n "$(gh api "repos/$GITHUB_REPOSITORY/issues?state=all&since=$since&per_page=50" --jq ".[] | select(.pull_request == null and (.title | startswith(\"今天的短片沒有上\")) and .created_at >= \"$since\") | .number")" ]; then
             echo "Today's episode already failed once; not trying again automatically."
             echo "SKIP=1" >> "$GITHUB_ENV"
+          fi
+          # a late cron used to exit 0 here even when the day never prepared or published.
+          # this step runs before the render setup, so install the HTTP client the watch needs
+          python3 -m pip install -q requests
+          run_url="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          if [ "$outside" = 1 ]; then
+            python3 -m shorts schedule-watch --alert --run-url "$run_url"
+          else
+            # yesterday can still be missed while today's prepare is allowed to run
+            python3 -m shorts schedule-watch --alert --run-url "$run_url" || true
           fi
       - name: Load channel notes (analytics, viewer feedback)
         if: env.SKIP != '1'
@@ -155,8 +178,13 @@ jobs:
             out/*/visual_problems.txt
           if-no-files-found: ignore
           retention-days: 14
+      - name: Close a prepare-miss alert once today's review exists
+        if: env.SKIP != '1' && (github.event_name == 'schedule' || inputs.auto)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m shorts schedule-watch --close prepare
       - name: Tell the owner today's episode stopped
-        if: failure() && (github.event_name == 'schedule' || inputs.auto)
+        if: failure() && env.SKIP != '1' && (github.event_name == 'schedule' || inputs.auto)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -165,7 +193,7 @@ jobs:
 
   publish:
     if: >-
-      (github.event_name == 'schedule' && !contains(fromJSON('["0 6 * * *","40 6 * * *","20 7 * * *"]'), github.event.schedule) && vars.AUTO_PUBLISH == 'true')
+      (github.event_name == 'schedule' && !contains(fromJSON('["0 6 * * *","40 6 * * *","20 7 * * *","0 8 * * *","0 9 * * *","0 10 * * *","45 10 * * *"]'), github.event.schedule) && vars.AUTO_PUBLISH == 'true')
       || (github.event_name == 'workflow_dispatch' && inputs.mode == 'publish' && (!inputs.auto || vars.AUTO_PUBLISH == 'true'))
     runs-on: ubuntu-latest
     timeout-minutes: 60
@@ -204,7 +232,10 @@ jobs:
           hm=$(TZ=Asia/Taipei date +%H%M)
           if { [ "${{ github.event_name }}" = schedule ] || [ "${{ inputs.auto }}" = true ]; } && { [ "$hm" -lt 1800 ] || [ "$hm" -gt 2330 ]; }; then
             echo "Outside the publish window (18:00-23:30 Taiwan); nothing to do."
-            exit 0
+            # still fail and alert when an approved episode missed its evening, or prepare never ran
+            python -m shorts schedule-watch --alert \
+              --run-url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+            exit $?
           fi
           python -m shorts review-approved | grep -E '^[0-9]+ ep-' > approved.txt || true
           while read -r number tag; do
@@ -228,6 +259,9 @@ jobs:
             fi
           done < approved.txt
           python -m shorts review-skip-unapproved
+          if [ "$status" -eq 0 ]; then
+            python -m shorts schedule-watch --close publish || true
+          fi
           exit $status
       - name: Record history
         if: always()

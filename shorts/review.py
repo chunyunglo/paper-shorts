@@ -143,12 +143,19 @@ def comment(number: int, text: str) -> None:
          headers=_gh(), json={"body": text})
 
 
-def approved() -> list[tuple[int, str]]:
-    """(issue number, release tag) for each open review the owner approved."""
+def approved_issues() -> list[dict]:
+    """Open approved reviews with the fields the publish window watch needs."""
     out = []
     for issue in _open_reviews():
         if _is_approved(issue):
-            out.append((issue["number"], MARKER.search(issue["body"]).group(1)))
+            out.append({"number": issue["number"], "tag": MARKER.search(issue["body"]).group(1),
+                        "created_at": issue.get("created_at", ""), "title": issue.get("title", "")})
+    return out
+
+
+def approved() -> list[tuple[int, str]]:
+    """(issue number, release tag) for each open review the owner approved."""
+    out = [(item["number"], item["tag"]) for item in approved_issues()]
     log(f"Reviews: {len(out)} approved")
     return out
 
