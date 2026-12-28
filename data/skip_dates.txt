@@ -1,3 +1,5 @@
 # Taiwan dates (YYYY-MM-DD) on which the scheduled prepare/publish runs do nothing.
 2026-10-25
 2026-11-05
+2026-12-27
+2026-12-28
