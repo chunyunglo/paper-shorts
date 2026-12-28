@@ -144,7 +144,7 @@ def comment(number: int, text: str) -> None:
 
 
 def approved_issues() -> list[dict]:
-    """Open approved reviews with the fields the publish window watch needs."""
+    """Open approved reviews with the fields the schedule watch needs."""
     out = []
     for issue in _open_reviews():
         if _is_approved(issue):

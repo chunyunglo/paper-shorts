@@ -1,10 +1,8 @@
-"""Taiwan prepare/publish windows, and alerts when a scheduled day is missed.
+"""Alerts when a scheduled Taiwan prepare/publish day is missed.
 
-Automatic runs only prepare in 13:00-18:30 and publish in 18:00-23:30 Taiwan.
-GitHub often delivers those crons hours late; posting overnight gets no views,
-so a late run still skips the work. It must not look like a quiet success when
-an approved episode is still unpublished, or when the day's episode was never
-prepared.
+Automatic runs prepare and publish whenever GitHub delivers the slot, including
+late crons. A day is missed only after that Taiwan calendar day ends with no
+review issue, or with an approved episode still unpublished.
 """
 from __future__ import annotations
 
@@ -17,11 +15,17 @@ from . import config, review
 from .safelog import http, log
 
 TAIWAN = ZoneInfo("Asia/Taipei")
-PREPARE_START, PREPARE_END = 1300, 1830
-PUBLISH_START, PUBLISH_END = 1800, 2330
 LOOKBACK_DAYS = 3
-PREPARE_MISS_TITLE = "排程錯過：短片未準備 / Missed prepare window"
-PUBLISH_MISS_TITLE = "排程錯過：短片未上片 / Missed publish window"
+PREPARE_MISS_TITLE = "排程錯過：短片未準備 / Missed prepare day"
+PUBLISH_MISS_TITLE = "排程錯過：短片未上片 / Missed publish day"
+PREPARE_MISS_TITLES = {
+    PREPARE_MISS_TITLE,
+    "排程錯過：短片未準備 / Missed prepare window",
+}
+PUBLISH_MISS_TITLES = {
+    PUBLISH_MISS_TITLE,
+    "排程錯過：短片未上片 / Missed publish window",
+}
 PREPARE_FAIL_PREFIX = "今天的短片沒有上"
 SKIP_DATES = config.DATA / "skip_dates.txt"
 _DAY = re.compile(r"^(\d{4}-\d{2}-\d{2})$")
@@ -33,21 +37,6 @@ def taiwan_now(now: datetime | None = None) -> datetime:
     if now.tzinfo is None:
         return now.replace(tzinfo=TAIWAN)
     return now.astimezone(TAIWAN)
-
-
-def hhmm(now: datetime | None = None) -> int:
-    t = taiwan_now(now)
-    return t.hour * 100 + t.minute
-
-
-def in_prepare_window(now: datetime | None = None) -> bool:
-    n = hhmm(now)
-    return PREPARE_START <= n <= PREPARE_END
-
-
-def in_publish_window(now: datetime | None = None) -> bool:
-    n = hhmm(now)
-    return PUBLISH_START <= n <= PUBLISH_END
 
 
 def taiwan_date(iso_utc: str) -> date:
@@ -66,22 +55,12 @@ def skip_dates(path=SKIP_DATES) -> set[date]:
     return out
 
 
-def prepare_window_ended(day: date, now: datetime | None = None) -> bool:
-    t = taiwan_now(now)
-    if day < t.date():
-        return True
-    if day > t.date():
-        return False
-    return hhmm(t) > PREPARE_END
+def prepare_day_ended(day: date, now: datetime | None = None) -> bool:
+    return day < taiwan_now(now).date()
 
 
-def publish_window_ended(day: date, now: datetime | None = None) -> bool:
-    t = taiwan_now(now)
-    if day < t.date():
-        return True
-    if day > t.date():
-        return False
-    return hhmm(t) > PUBLISH_END
+def publish_day_ended(day: date, now: datetime | None = None) -> bool:
+    return day < taiwan_now(now).date()
 
 
 def overdue_approved(approved: list[dict], now: datetime | None = None) -> list[dict]:
@@ -91,11 +70,9 @@ def overdue_approved(approved: list[dict], now: datetime | None = None) -> list[
     for item in approved:
         created = item.get("created_at")
         if not created:
-            if not in_publish_window(t):
-                overdue.append(item)
             continue
         day = taiwan_date(created)
-        if publish_window_ended(day, t):
+        if publish_day_ended(day, t):
             overdue.append(item)
     return overdue
 
@@ -103,7 +80,7 @@ def overdue_approved(approved: list[dict], now: datetime | None = None) -> list[
 def missed_prepare_days(now: datetime | None = None, *, paused: set[date] | None = None,
                         prepared: set[date] | None = None, failed: set[date] | None = None,
                         lookback: int = LOOKBACK_DAYS) -> list[date]:
-    """Taiwan dates whose prepare window ended with no review and no recorded failure."""
+    """Taiwan dates that ended with no review and no recorded failure."""
     t = taiwan_now(now)
     paused = skip_dates() if paused is None else paused
     prepared = prepared or set()
@@ -111,7 +88,7 @@ def missed_prepare_days(now: datetime | None = None, *, paused: set[date] | None
     missed = []
     for i in range(lookback + 1):
         day = t.date() - timedelta(days=i)
-        if not prepare_window_ended(day, t):
+        if not prepare_day_ended(day, t):
             continue
         if day in paused or day in prepared or day in failed:
             continue
@@ -181,21 +158,21 @@ def _alert_body(kind: str, report: dict, run_url: str) -> str:
             lines.append(f"- #{item['number']} `{item['tag']}`（審核 issue 開於 {created}）")
         lines += [
             "",
-            "自動上片只在台灣 18:00-23:30 進行。請在下一個晚間時段前手動執行 Publish episode（mode=publish），"
-            "或等下一晚的自動上片補上仍保持核准的集數。",
-            "Automatic posting stays inside 18:00-23:30 Taiwan. Dispatch Publish episode with mode=publish, "
-            "or leave the review open for the next evening run.",
+            "自動上片會在 GitHub 送達排程時進行，不限時段。請手動執行 Publish episode（mode=publish），"
+            "或等下一個自動時段補上仍保持核准的集數。",
+            "Automatic posting runs whenever the scheduled slot arrives. Dispatch Publish episode with "
+            "mode=publish, or leave the review open for the next automatic run.",
         ]
     else:
-        lines.append("準備時段結束後仍沒有「今晚上片」審核 issue 的日期 / Days with no review issue after the prepare window:")
+        lines.append("日期結束後仍沒有「今晚上片」審核 issue 的日子 / Days with no review issue after the Taiwan date ended:")
         for day in report["missed_prepare"]:
             lines.append(f"- {day.isoformat()}")
         lines += [
             "",
-            "自動準備只在台灣 13:00-18:30 進行。請在時段內手動執行 Publish episode（mode=prepare），"
-            "或等下一個下午時段。",
-            "Automatic prepare stays inside 13:00-18:30 Taiwan. Dispatch Publish episode with mode=prepare "
-            "during that window, or wait for the next afternoon slot.",
+            "自動準備會在 GitHub 送達排程時進行，不限時段。請手動執行 Publish episode（mode=prepare），"
+            "或等下一個自動時段。",
+            "Automatic prepare runs whenever the scheduled slot arrives. Dispatch Publish episode with "
+            "mode=prepare, or wait for the next automatic slot.",
         ]
     if run_url:
         lines += ["", f"Actions: {run_url}"]
@@ -203,16 +180,16 @@ def _alert_body(kind: str, report: dict, run_url: str) -> str:
     return "\n".join(lines)
 
 
-def _open_alert(title: str) -> dict | None:
+def _open_alert(titles: set[str]) -> dict | None:
     issues = _gh_pages("issues", {"state": "open"})
     for issue in issues:
-        if (issue.get("title") or "") == title:
+        if (issue.get("title") or "") in titles:
             return issue
     return None
 
 
-def upsert_alert(title: str, body: str) -> None:
-    existing = _open_alert(title)
+def upsert_alert(title: str, body: str, titles: set[str] | None = None) -> None:
+    existing = _open_alert(titles or {title})
     if existing:
         http("github", "comment schedule alert", "POST",
              f"https://api.github.com/repos/{review.inbox()}/issues/{existing['number']}/comments",
@@ -234,8 +211,8 @@ def close_alerts(kind: str) -> None:
     if kind == "prepare" and report["missed_prepare"]:
         log("Prepare alert stays open: a prepare day is still missed.")
         return
-    title = PUBLISH_MISS_TITLE if kind == "publish" else PREPARE_MISS_TITLE
-    existing = _open_alert(title)
+    titles = PUBLISH_MISS_TITLES if kind == "publish" else PREPARE_MISS_TITLES
+    existing = _open_alert(titles)
     if not existing:
         return
     http("github", "comment schedule alert", "POST",
@@ -262,8 +239,8 @@ def run_watch(alert: bool = False, run_url: str = "", now: datetime | None = Non
     if alert:
         url = run_url or os.environ.get("RUN_URL", "")
         if overdue:
-            upsert_alert(PUBLISH_MISS_TITLE, _alert_body("publish", report, url))
+            upsert_alert(PUBLISH_MISS_TITLE, _alert_body("publish", report, url), PUBLISH_MISS_TITLES)
         if missed:
-            upsert_alert(PREPARE_MISS_TITLE, _alert_body("prepare", report, url))
+            upsert_alert(PREPARE_MISS_TITLE, _alert_body("prepare", report, url), PREPARE_MISS_TITLES)
     print("::error::Scheduled prepare/publish missed work; see the log and alert issue.")
     return 1

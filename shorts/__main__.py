@@ -7,7 +7,7 @@
   suggest-replies   email the owner drafted replies for related Threads posts (never posts)
   refresh-tokens    renew Instagram/Threads long-lived tokens and store them as repo secrets
   review-*          owner review issue: open / list approved / close / skip unapproved / classify
-  schedule-watch    fail if an approved episode missed its Taiwan publish day, or prepare never ran
+  schedule-watch    fail if a Taiwan prepare/publish day ended with unfinished work
   revise EP_JSON    apply the owner's feedback ($COMMENT): rewrite the script, re-render the videos
   voices            render one sentence in several voices for choosing (out/voices/)
   keepalive         re-enable scheduled workflows so GitHub never auto-disables them
@@ -66,7 +66,7 @@ def main() -> None:
     rc.add_argument("--published", action="store_true")
     rc.add_argument("--keep-open", action="store_true", help="only comment (a later run retries)")
     sub.add_parser("review-skip-unapproved")
-    sw = sub.add_parser("schedule-watch", help="alert when a Taiwan prepare/publish day was missed")
+    sw = sub.add_parser("schedule-watch", help="alert when a Taiwan prepare/publish day ended unfinished")
     sw.add_argument("--alert", action="store_true", help="open or update a GitHub issue")
     sw.add_argument("--run-url", default="", help="Actions run URL to put on the alert")
     sw.add_argument("--close", choices=["prepare", "publish"],

@@ -9,9 +9,8 @@ on:
   # GitHub often delivers scheduled events hours late, so a Claude scheduled task also
   # dispatches each slot with auto=true. Repeats are harmless: prepare skips once today's
   # review issue exists, and publish only posts what is approved and not yet out.
-  # Extra backups sit later in the same Taiwan windows so a moderate delay can still land
-  # in time. Watchdog slots after each window alert if the day was missed; they do not
-  # prepare after 18:30 or post after 23:30.
+  # Extra backups sit later in the day so a delayed cron can still prepare or post.
+  # Late runs are not skipped for the time of day.
   schedule:
     - cron: "0 6 * * *"   # 14:00 Taiwan: prepare
     - cron: "40 6 * * *"  #   backup
@@ -19,14 +18,14 @@ on:
     - cron: "0 8 * * *"   # 16:00 Taiwan: prepare backup
     - cron: "0 9 * * *"   # 17:00 Taiwan: prepare backup
     - cron: "0 10 * * *"  # 18:00 Taiwan: prepare backup
-    - cron: "45 10 * * *" # 18:45 Taiwan: prepare watchdog (alert only)
+    - cron: "45 10 * * *" # 18:45 Taiwan: prepare backup
     - cron: "0 11 * * *"  # 19:00 Taiwan: publish zh + en
     - cron: "25 11 * * *" #   backup
     - cron: "50 11 * * *" #   backup
     - cron: "30 12 * * *" # 20:30 Taiwan: publish backup
     - cron: "30 13 * * *" # 21:30 Taiwan: publish backup
     - cron: "30 14 * * *" # 22:30 Taiwan: publish backup
-    - cron: "45 15 * * *" # 23:45 Taiwan: publish watchdog (alert only)
+    - cron: "45 15 * * *" # 23:45 Taiwan: publish backup
   workflow_dispatch:
     inputs:
       mode:
@@ -83,39 +82,33 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           today=$(TZ=Asia/Taipei date +%F)
-          # GitHub often fires the cron hours late; a prepare after 18:30 Taiwan would run into the
-          # night and get published in the early morning, so leave the day to the next slot
-          hm=$(TZ=Asia/Taipei date +%H%M)
-          outside=0
-          if [ "$hm" -lt 1300 ] || [ "$hm" -gt 1830 ]; then
-            echo "Outside the prepare window (13:00-18:30 Taiwan); nothing to do."
-            echo "SKIP=1" >> "$GITHUB_ENV"
-            outside=1
-          fi
+          skip=0
           if grep -qx "$today" data/skip_dates.txt; then
             echo "Today is in data/skip_dates.txt; nothing to do."
             echo "SKIP=1" >> "$GITHUB_ENV"
+            skip=1
           fi
           # a backup slot, or a manual prepare earlier today, already opened today's review
           since=$(date -u -d "$today 00:00 +0800" +%FT%TZ)
           if [ -n "$(gh issue list -R "$GITHUB_REPOSITORY" --label review --state all --search "created:>=$since" --json number --jq '.[].number')" ]; then
             echo "Today's review issue already exists; nothing to do."
             echo "SKIP=1" >> "$GITHUB_ENV"
+            skip=1
           fi
           # one try a day: a failed episode costs money, and the late backup crons would retry it
           # with the same picks; a manual prepare (no auto) still runs
           if [ -n "$(gh api "repos/$GITHUB_REPOSITORY/issues?state=all&since=$since&per_page=50" --jq ".[] | select(.pull_request == null and (.title | startswith(\"今天的短片沒有上\")) and .created_at >= \"$since\") | .number")" ]; then
             echo "Today's episode already failed once; not trying again automatically."
             echo "SKIP=1" >> "$GITHUB_ENV"
+            skip=1
           fi
-          # a late cron used to exit 0 here even when the day never prepared or published.
+          # yesterday can still be missed while today's prepare is allowed to run.
           # this step runs before the render setup, so install the HTTP client the watch needs
           python3 -m pip install -q requests
           run_url="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
-          if [ "$outside" = 1 ]; then
+          if [ "$skip" = 1 ]; then
             python3 -m shorts schedule-watch --alert --run-url "$run_url"
           else
-            # yesterday can still be missed while today's prepare is allowed to run
             python3 -m shorts schedule-watch --alert --run-url "$run_url" || true
           fi
       - name: Load channel notes (analytics, viewer feedback)
@@ -228,15 +221,6 @@ jobs:
           THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
         run: |
           status=0
-          # late crons: posting at 2-5am Taiwan gets no views, so automatic runs only post in the evening
-          hm=$(TZ=Asia/Taipei date +%H%M)
-          if { [ "${{ github.event_name }}" = schedule ] || [ "${{ inputs.auto }}" = true ]; } && { [ "$hm" -lt 1800 ] || [ "$hm" -gt 2330 ]; }; then
-            echo "Outside the publish window (18:00-23:30 Taiwan); nothing to do."
-            # still fail and alert when an approved episode missed its evening, or prepare never ran
-            python -m shorts schedule-watch --alert \
-              --run-url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
-            exit $?
-          fi
           python -m shorts review-approved | grep -E '^[0-9]+ ep-' > approved.txt || true
           while read -r number tag; do
             dir="out/${tag#ep-}"
@@ -261,6 +245,11 @@ jobs:
           python -m shorts review-skip-unapproved
           if [ "$status" -eq 0 ]; then
             python -m shorts schedule-watch --close publish || true
+          fi
+          # scheduled runs still fail if a previous Taiwan day ended unfinished
+          if { [ "${{ github.event_name }}" = schedule ] || [ "${{ inputs.auto }}" = true ]; }; then
+            python -m shorts schedule-watch --alert \
+              --run-url "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || status=1
           fi
           exit $status
       - name: Record history
