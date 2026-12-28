@@ -5,6 +5,18 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-28
+
+- **短影音 Short** · [成人網站要驗年齡，你會驗還是換站？ / Age Checks on Adult Sites: Do People Verify or Switch?](https://youtube.com/shorts/pdGQGCrHRQo)
+  - 論文 Paper: [The Impact of US Age Verification Laws on Adult Content Consumption](https://arxiv.org/abs/2612.35940) (arXiv cs.HC)
+  - 為什麼 Why: A large-scale natural-experiment style analysis of how US age verification laws changed real online viewing behavior, which is concrete, surprising, and easy to explain in 3-4 visual steps (law, traffic shift, VPN/alternative sites, comparison). Signals: Notes favor relatable everyday behavior topics alternating with AI ones; the recent episodes were mostly AI-themed, so this non-AI, digital-trace pick fits.
+
+## 2026-12-26
+
+- **短影音 Short** · [遊戲進訂閱庫，成就達成率為何掉？ / Why Some Games' Achievement Rates Fell in Subscriptions](https://youtube.com/shorts/Z5bqxqzcZ9Q)
+  - 論文 Paper: [What Happens to Achievement Rates When Games Join PlayStation Plus or Xbox Game Pass?](https://arxiv.org/abs/2612.36059) (arXiv cs.HC)
+  - 為什麼 Why: It uses about 19,100 archived web captures and matched controls to measure how subscription services change achievement rates, a clear computational method that fits in 3-4 visual steps, with a concrete finding about gamers' real behavior that is relatable to everyday Taiwanese viewers. Signals: Notes say everyday non-AI topics should alternate with AI topics and that topics close to viewers' daily habits fit the playbook; this game-playing paper is non-AI and avoids recent topics.
+
 ## 2026-12-25
 
 - **短影音 Short** · [AI寫程式論壇的好評，幾個人在說？ / Who's Behind the Praise for AI Tools on r/vibecoding?](https://youtube.com/shorts/ssnhUyD3DIY)

@@ -21180,5 +21180,719 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261225-how-many-speak-for-the-tool-community-ev",
     "pick_reason": "A local open-weight LLM is used as a measurement tool on 399,346 r/vibecoding comments to show whose experience the community's advice about AI coding tools rests on, a concrete finding that can be shown in 3-4 visual steps. Signals: Notes say AI-in-daily-decisions topics, like the forum and reviewer episodes, have done well recently, and a concrete 'who speaks for the tool' question fits that while staying distinct from recent episodes."
+  },
+  {
+    "episode": "20261228-the-impact-of-us-age-verification-laws-o",
+    "created": "2026-12-28T16:07:54+00:00",
+    "paper": {
+      "id": "arxiv:2612.35940",
+      "title": "The Impact of US Age Verification Laws on Adult Content Consumption",
+      "abstract": "Age verification (AV) laws are gaining traction worldwide to reduce children's exposure to potentially harmful content online. However, critics argue that AV laws are either ineffective because they can be easily bypassed (e.g., with VPNs), or counterproductive because they may displace minors and adults alike from compliant to potentially less safe sites. Evaluating these hypotheses is challenging, as websites respond to AV laws differently (if at all), and experiments may fail to capture the sensitive, private context in which users encounter age verification. We address this challenge by combining a large panel of mobile browsing histories from 2022 to 2025 (n=107,444) with measurements of how 948 adult websites responded to AV laws across all 50 US states. We conduct two complementary difference-in-differences studies: the first exploits the staggered enactment of AV laws to estimate their impact on compliant and non-compliant adult website visits and VPN use; the second estimates how users respond to age-verification gates and geolocation-based blocks. We find that AV laws reduce time spent on compliant websites relative to non-compliant ones, but this substitution is driven more by geolocation-based blocks than by age-verification gates. When given the option to verify their age, many users do so rather than switch to a non-compliant website. Altogether, our findings suggest that the effects of AV laws depend critically on how websites comply and reveal a gap between users' stated privacy concerns and revealed behavior.",
+      "authors": [
+        "Alejandro Cuevas",
+        "Mohamed Moustafa Dawoud",
+        "Zhibin Shen",
+        "Ram Sundara Raman",
+        "Manoel Horta Ribeiro"
+      ],
+      "venue": "arXiv cs.HC",
+      "url": "https://arxiv.org/abs/2612.35940",
+      "pdf_url": "https://arxiv.org/pdf/2612.35940v1",
+      "doi": null,
+      "published": "2026-12-21",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "成人網站要驗年齡，你會照做還是換站？",
+      "answer_zh": "有路可驗，不少人會驗證；整個被擋掉，才會跑去別站。",
+      "title_zh": "成人網站要驗年齡，你會驗還是換站？",
+      "title_en": "Age Checks on Adult Sites: Do People Verify or Switch?",
+      "paper_title_zh": "美國年齡驗證法對成人內容消費的影響",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "驗證",
+          "heading_en": "VERIFY?",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "你會驗嗎？",
+          "big_text_en": "Verify?",
+          "lines": [
+            {
+              "zh": "成人網站要驗年齡，你會驗嗎？",
+              "en": "Adult sites ask your age. Do you verify?"
+            },
+            {
+              "zh": "美國多州立法後，看看人們到底去了哪裡。",
+              "en": "After US states passed these laws, where did people actually go?"
+            }
+          ]
+        },
+        {
+          "visual": "paper",
+          "heading_zh": "論文",
+          "heading_en": "THE PAPER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "這是美國普林斯頓大學團隊的研究。",
+              "en": "This is from a team at Princeton University in the US."
+            }
+          ]
+        },
+        {
+          "visual": "counter",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "支手機"
+          ],
+          "labels_en": [
+            "phones"
+          ],
+          "values": [
+            107444.0
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "他們拿到十萬多支手機的瀏覽紀錄。",
+              "en": "They got the browsing records of over a hundred thousand phones."
+            },
+            {
+              "zh": "先看有立法的州，法律上路前後，",
+              "en": "First, in states with the law, they looked at before and after it began,"
+            },
+            {
+              "zh": "人們花在這些網站的時間變了多少，",
+              "en": "and how much time people spent on these sites."
+            },
+            {
+              "zh": "再跟還沒立法的州同一時期比。",
+              "en": "Then they compared that with states without the law, over the same period."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "網站反應",
+          "heading_en": "SITE RESPONSES",
+          "labels": [
+            "年齡驗證",
+            "整州封鎖",
+            "先註冊",
+            "照常開放"
+          ],
+          "labels_en": [
+            "Age check",
+            "Geo-block",
+            "Sign-up wall",
+            "Stay open"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "各州法律不同，同一網站的反應也不同。",
+              "en": "Laws differ by state, and so does each site's response."
+            },
+            {
+              "zh": "所以他們用程式從每州各連一次，看網站怎麼擋。",
+              "en": "So a program visited every site from each state to see what it did."
+            },
+            {
+              "zh": "有的驗年齡，有的封鎖，有的要先註冊，有的開放。",
+              "en": "Some check ages, some block, some want sign-up, some stay open."
+            },
+            {
+              "zh": "前三種算照做，其中過半是要註冊的。",
+              "en": "The first three count; over half of those were sign-up walls."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "立法之後",
+          "heading_en": "AFTER THE LAW",
+          "labels": [
+            "有照做",
+            "沒照做"
+          ],
+          "labels_en": [
+            "Complying",
+            "Not complying"
+          ],
+          "values": [
+            -26.8,
+            14.1
+          ],
+          "big_text": "總量沒明顯變",
+          "big_text_en": "No clear change in total",
+          "lines": [
+            {
+              "zh": "法律上路後，總時間沒有明顯變少。",
+              "en": "After the laws, total viewing time didn't clearly drop."
+            },
+            {
+              "zh": "和沒立法的州比，照做的網站少了約四分之一。",
+              "en": "Versus states without the law, complying sites lost about a quarter."
+            },
+            {
+              "zh": "沒照做的網站，相對多了一些。",
+              "en": "Sites that didn't comply gained some, by the same comparison."
+            },
+            {
+              "zh": "整體看來，時間像是從一類網站移到另一類。",
+              "en": "Overall, time seems to shift from one kind of site to another."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "兩種門檻",
+          "heading_en": "TWO BARRIERS",
+          "labels": [
+            "年齡驗證",
+            "該州封鎖"
+          ],
+          "labels_en": [
+            "Age check",
+            "State block"
+          ],
+          "values": [],
+          "big_text": "被封鎖似乎推人走",
+          "big_text_en": "Blocks seem to push people away",
+          "lines": [
+            {
+              "zh": "接著是一個初步的探索分析。",
+              "en": "Next, a preliminary, exploratory look."
+            },
+            {
+              "zh": "遇到年齡驗證，沒看到明顯轉去別站。",
+              "en": "After an age check, no clear move to other sites."
+            },
+            {
+              "zh": "網站封鎖你那州時，似乎轉向沒照做的網站。",
+              "en": "Blocked in their state, people seemed to shift to non-complying sites."
+            },
+            {
+              "zh": "不過被封鎖後，多數人仍繼續看成人網站。",
+              "en": "Even then, most people kept browsing adult sites."
+            }
+          ]
+        },
+        {
+          "visual": "waffle",
+          "heading_zh": "驗證之後",
+          "heading_en": "AFTER THE CHECK",
+          "labels": [
+            "仍留在同站"
+          ],
+          "labels_en": [
+            "Stayed on site"
+          ],
+          "values": [
+            63.9
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "在看得出是哪個網站要驗證的手機裡，",
+              "en": "Among phones where they could see which site asked for verification,"
+            },
+            {
+              "zh": "約六成之後還繼續逛同一站，可能是驗證過了。",
+              "en": "about 6 in 10 kept browsing that same site, perhaps after verifying."
+            },
+            {
+              "zh": "但這只看成年人。",
+              "en": "But this covers adults only."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "有路可驗，似乎就留下",
+          "big_text_en": "A path to verify seems to keep people",
+          "lines": [
+            {
+              "zh": "所以有路可驗時，看起來不少人會選擇驗證。",
+              "en": "So when there's a way to verify, many seem to verify."
+            },
+            {
+              "zh": "網站直接擋掉你那州，人似乎才轉去別處。",
+              "en": "When a site blocks their state, people seem to move elsewhere."
+            },
+            {
+              "zh": "下次成人網站要驗年齡，你會驗嗎？",
+              "en": "Next time an adult site asks your age, will you verify?"
+            }
+          ]
+        }
+      ],
+      "description_zh": "美國多州立法要求成人網站驗證年齡。普林斯頓大學團隊用十萬多支手機的瀏覽紀錄，看大家是照做驗證，還是換去別的網站。結果發現，有路可驗時不少人會驗；整州被封鎖時，人才比較會轉去別站。",
+      "description_en": "US states now require adult sites to check visitors' ages, so what do people do? This study combined the browsing records of over 100,000 phones with a check of how nearly a thousand sites responded in each state. Total viewing didn't clearly drop, but time seemed to move from complying to non-complying sites overall. In an exploratory analysis, a site blocking a state was followed by a shift toward non-complying sites, while age checks were not. It covers adults only.",
+      "hashtags": [
+        "年齡驗證",
+        "行為解碼",
+        "網路隱私",
+        "美國法律",
+        "數位政策",
+        "AgeVerification",
+        "BehaviorDecoded",
+        "OnlinePrivacy"
+      ],
+      "keep_zh": "自我檢查：下次網站要你驗證年齡，先想一下：這個網站我信得過嗎？要交出什麼資料？想清楚再決定驗證或離開，不要只因為嫌麻煩就隨手換站。",
+      "keep_en": "Self-check: Next time a site asks you to verify your age, ask yourself: do I trust this site, and what data am I handing over? Decide on purpose, not just to dodge the hassle.",
+      "share_zh": "常說驗證很麻煩的朋友",
+      "share_en": "the friend who says age checks are just a hassle",
+      "method_summary": "The study combines two data sources. The first is Comscore's passively collected mobile browsing panel from 2022 to 2025, covering 107,444 devices whose owners consented to be tracked, including visits to adult websites and opening of VPN apps. The second is a measurement of how 948 adult websites responded in each of the 50 US states: an automated browser, routed through residential proxies, visited each site from every state, clicked through one round of prompts, and labeled what a visitor would meet (geo-block, age verification, account wall, one-click self-attestation, or nothing). Sites that used a compliant mechanism in nearly all states with laws were labeled compliant (28% of reachable sites; account walls were 57% of these, age verification 24%, geo-blocks 19%). Study 1 uses a stacked difference-in-differences design comparing states before and after their laws took effect (24 states). Total adult browsing did not change detectably, and VPN app use did not rise detectably. Time on compliant sites fell 26.8% and rose 14.1% on non-compliant sites, relative to states without the law. Study 2 is an exploratory mechanism analysis: it matched devices that first met an age gate (500 devices) or a geo-block (163 devices) with similar devices that had not. After age gates there was no detectable shift between site types; after geo-blocks, compliant-site time fell 21.7% and non-compliant rose 33.5%. About 63.9% of 1,141 traceable devices kept browsing the same site after a verification, suggesting they verified.",
+      "limitations": "The panel covers adult devices only, so the paper cannot say how minors respond. Devices are not people, and the panel skews lower-income and Android-heavy. Compliance was measured in April 2026, possibly after the laws took effect, and account walls were counted as compliant without confirming any age check. VPN results only capture opening VPN apps, so other circumvention could be missed. The study did not test whether non-compliant sites are less safe, nor compare specific verification methods. The encounter analysis is exploratory, rests on few geo-block devices, and verification itself is inferred, not observed. Results are group-level, not proof that the same people switched sites.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "成人網站要驗年齡，你會驗嗎？",
+          "美國多州立法後，大家到底去了哪？"
+        ],
+        [
+          "這是美國普林斯頓大學團隊的研究。"
+        ],
+        [
+          "他們拿到十萬多支手機的瀏覽紀錄。",
+          "先看有立法的州，生效前後花多少時間。",
+          "再拿沒立法的州，同一段時間來對照。"
+        ],
+        [
+          "各州規定不同，網站做法也不同。",
+          "所以團隊用程式，從每一州連進每個網站。",
+          "有的驗年齡，有的封鎖，有的要註冊，有的開放。",
+          "前三種算有遵守，其中超過一半是註冊牆。"
+        ],
+        [
+          "法律生效後，大家看的總時間沒明顯變少。",
+          "和沒立法的州相比，有遵守的網站少了約四分之一。",
+          "同樣的比法，沒遵守的網站多了一些。",
+          "整體看來，時間似乎從一類網站移到另一類。"
+        ],
+        [
+          "接下來是初步的探索性分析。",
+          "遇到年齡驗證，沒看到明顯轉去別站。",
+          "在自己州被網站封鎖，似乎轉去沒遵守的網站。",
+          "不過即使這樣，多數人還是繼續逛成人網站。"
+        ],
+        [
+          "有些手機，看得出是哪個網站要求驗證。",
+          "這些手機裡，約六成之後繼續逛同一站。",
+          "可能是驗證過了，但研究看不到。",
+          "而且這只涵蓋成年人。"
+        ],
+        [
+          "有路可以驗的時候，不少人似乎就驗了。",
+          "網站要是封鎖你那一州，人似乎就轉去別站。",
+          "那下次成人網站要驗年齡，你會驗嗎？"
+        ]
+      ],
+      "icons": [
+        [],
+        [],
+        [
+          "device-mobile"
+        ],
+        [
+          "rating-18-plus",
+          "world-x",
+          "paywall",
+          "door"
+        ],
+        [
+          "shield-check",
+          "forbid"
+        ],
+        [
+          "rating-18-plus",
+          "map-x"
+        ],
+        [
+          "user-check"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 75.23,
+        "cover_offset_ms": 5802,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "pdGQGCrHRQo",
+          "url": "https://youtube.com/shorts/pdGQGCrHRQo"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261228-the-impact-of-us-age-verification-laws-o",
+    "pick_reason": "A large-scale natural-experiment style analysis of how US age verification laws changed real online viewing behavior, which is concrete, surprising, and easy to explain in 3-4 visual steps (law, traffic shift, VPN/alternative sites, comparison). Signals: Notes favor relatable everyday behavior topics alternating with AI ones; the recent episodes were mostly AI-themed, so this non-AI, digital-trace pick fits."
+  },
+  {
+    "episode": "20261226-what-happens-to-achievement-rates-when-g",
+    "created": "2026-12-26T06:10:12+00:00",
+    "paper": {
+      "id": "arxiv:2612.36059",
+      "title": "What Happens to Achievement Rates When Games Join PlayStation Plus or Xbox Game Pass?",
+      "abstract": "Achievement completion rates are often read as stable game properties, but they describe whichever accounts the platform has counted so far. Using over 19,100 Wayback Machine captures, we compare games entering two subscription services, PlayStation Plus and Xbox Game Pass, with matched controls. Archives and matching retain 131 of 570 linked paid PlayStation entries. For 52 games at first subscription exposure, a frame defined after initial exploratory analysis, completion changes by -7.10 pp (-35% of baseline), and -3.36 pp across all 131. The decline appears within 90 days, persists after exit, and is smaller for a game's most commonly earned achievements. A smaller Xbox replication agrees in direction. As achievements cannot be un-earned, a falling rate signals accounts new to the game with below-average attainment. As quasi-experimental associations, they mean that studies using completion rates as difficulty or engagement measures should report each rate's population, observation date, and catalog history.",
+      "authors": [
+        "Haewoon Kwak"
+      ],
+      "venue": "arXiv cs.HC",
+      "url": "https://arxiv.org/abs/2612.36059",
+      "pdf_url": "https://arxiv.org/pdf/2612.36059v1",
+      "doi": "10.1145/3856830.3876112",
+      "published": "2026-12-22",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "遊戲進了訂閱庫，成就拿到比例為何掉？",
+      "answer_zh": "成就沒變難，是新來的玩家變多，把比例沖淡了。",
+      "title_zh": "遊戲進訂閱庫，成就達成率為何掉？",
+      "title_en": "Why Some Games' Achievement Rates Fell in Subscriptions",
+      "paper_title_zh": "遊戲加入 PlayStation Plus 或 Xbox Game Pass 後，成就完成率會如何？",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "問題",
+          "heading_en": "THE QUESTION",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "變難拿？",
+          "big_text_en": "Harder to earn?",
+          "lines": [
+            {
+              "zh": "同個遊戲成就，會突然變難拿嗎？",
+              "en": "Can a game achievement suddenly get harder to earn?"
+            },
+            {
+              "zh": "一批進了訂閱庫的遊戲，達成比例掉了，原因最後說。",
+              "en": "Some subscription games saw the share earning it fall. Why? Later."
+            }
+          ]
+        },
+        {
+          "visual": "paper",
+          "heading_zh": "研究",
+          "heading_en": "THE STUDY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "這是美國一所大學的學者做的研究。",
+              "en": "A researcher at a US university did this study."
+            }
+          ]
+        },
+        {
+          "visual": "funnel",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "舊網頁",
+            "可用遊戲"
+          ],
+          "labels_en": [
+            "Old web pages",
+            "Usable games"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "平台不公開以前的數字，所以學者去翻網路時光機。",
+              "en": "Platforms don't share old numbers, so he dug into the Wayback Machine."
+            },
+            {
+              "zh": "那是專門替網頁留舊照片的網站。",
+              "en": "It's a site that keeps old snapshots of web pages."
+            },
+            {
+              "zh": "從舊頁面，就看得出以前有幾成玩家拿到各個成就。",
+              "en": "Old pages show what share of players had earned each achievement."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "比較",
+          "heading_en": "THE COMPARISON",
+          "labels": [
+            "加入的",
+            "沒加入的"
+          ],
+          "labels_en": [
+            "Joined",
+            "Never joined"
+          ],
+          "values": [],
+          "big_text": "配對比較",
+          "big_text_en": "Matched pairs",
+          "lines": [
+            {
+              "zh": "每款加入的遊戲，配一款沒加入的當對照。",
+              "en": "Each game that joined got a similar one that never joined."
+            },
+            {
+              "zh": "兩款的類型、年份、玩家數都差不多。",
+              "en": "Same genre, release year and audience size."
+            },
+            {
+              "zh": "這樣才看得出，下降是不是只有加入的才有。",
+              "en": "That shows whether only the joiners dropped."
+            }
+          ]
+        },
+        {
+          "visual": "bars",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [
+            "加入前",
+            "加入後",
+            "配對前",
+            "配對後"
+          ],
+          "labels_en": [
+            "Before",
+            "After",
+            "Match before",
+            "Match after"
+          ],
+          "values": [
+            26.9,
+            19.7,
+            27.3,
+            27.1
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "他看52款第一次進索尼訂閱庫的遊戲。",
+              "en": "He looked at 52 games joining a PlayStation subscription first time."
+            },
+            {
+              "zh": "每一百位玩家，拿到某成就的，從約27人掉到20人。",
+              "en": "Per 100 players, earners of an achievement fell from about 27 to 20."
+            },
+            {
+              "zh": "類似但沒加入的遊戲，幾乎沒變。",
+              "en": "Similar games that never joined barely moved."
+            }
+          ]
+        },
+        {
+          "visual": "crowd",
+          "heading_zh": "原因",
+          "heading_en": "THE WHY",
+          "labels": [
+            "原本玩家",
+            "新來玩家"
+          ],
+          "labels_en": [
+            "Old players",
+            "New players"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "成就一旦拿到，就不會被收回。",
+              "en": "An achievement you've earned can't be taken away."
+            },
+            {
+              "zh": "所以比例掉了，代表新來的玩家多半還沒拿到。",
+              "en": "So a falling rate means many new players hadn't earned it yet."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "答案",
+          "heading_en": "THE ANSWER",
+          "labels": [
+            "被沖淡",
+            "沒變難"
+          ],
+          "labels_en": [
+            "Watered down",
+            "Not harder"
+          ],
+          "values": [],
+          "big_text": "沖淡，不是變難",
+          "big_text_en": "Watered down, not harder",
+          "lines": [
+            {
+              "zh": "在這批遊戲裡，成就沒變難，是新玩家把比例沖淡。",
+              "en": "In these games, it wasn't harder; new players watered down the rate."
+            },
+            {
+              "zh": "但只有少數遊戲留有網頁存檔，主要是索尼的。",
+              "en": "But only a few, mostly PlayStation, games had web archives."
+            },
+            {
+              "zh": "Xbox方向類似，但遊戲更少、更不確定。",
+              "en": "Xbox pointed the same way, with fewer games and less certainty."
+            },
+            {
+              "zh": "分組是看過初步結果才定，只能說有關聯。",
+              "en": "Groups were set after early results. A link, not proof of cause."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "比例掉，不等於變難",
+          "big_text_en": "A lower share isn't harder",
+          "lines": [
+            {
+              "zh": "這批遊戲比例掉，是新玩家變多，不是變難。",
+              "en": "Here the rate fell as new players joined, not as it got harder."
+            },
+            {
+              "zh": "所以，同個遊戲成就，會突然變難拿嗎？",
+              "en": "So, can a game achievement suddenly get harder to earn?"
+            }
+          ]
+        }
+      ],
+      "description_zh": "有些遊戲加入月費服務後，拿到某個成就的玩家比例掉了。研究者用網路舊網頁，比對52款第一次加入PlayStation月費服務的遊戲和沒加入的類似遊戲，發現比例掉是因為新玩家變多，不是成就變難。不過這只涵蓋有網頁存檔的少數遊戲，Xbox的樣本更小，分組也是看過初步結果才定，只能說有關，不能證明因果。",
+      "description_en": "In this study, for a set of games that joined a subscription library, the share of players who earned an achievement dropped. A researcher used archived web pages to compare them with similar games that never joined. The drop fits new players watering down the rate, not a harder game. It covers only a few archive-supported games, mostly PlayStation, with a smaller Xbox check pointing the same way, and shows a link, not proof of cause.",
+      "hashtags": [
+        "遊戲成就",
+        "訂閱制",
+        "PlayStation",
+        "XboxGamePass",
+        "行為解碼",
+        "GameAchievements",
+        "BehaviorDecoded",
+        "研究"
+      ],
+      "keep_zh": "自我檢查：下次看到成就的稀有度，先問自己三件事：這個比例是算哪一群玩家？是哪一年看的？這款遊戲是不是剛進了訂閱服務？",
+      "keep_en": "Self-check: when you see an achievement's rarity, ask: which group of players is this rate counted over, when was it captured, and did the game recently join a subscription?",
+      "share_zh": "愛蒐集成就的朋友",
+      "share_en": "the friend who hunts every game achievement",
+      "method_summary": "The study asks what happens to public achievement (trophy) completion rates when games enter subscription catalogs. Because platforms do not publish past rates or catalog histories, the author rebuilt them from over 19,100 Wayback Machine captures of trophy-tracking sites and archived catalog lists. The main design is a matched difference-in-differences: games entering PlayStation Plus Extra were compared with similar never-catalog games on genre, release year, audience size and pre-entry completion, looking at each trophy's rate on a last pre-entry and a post-entry capture. Archives and matching retained 131 of 570 linked paid PlayStation entries. In the 52 games at first subscription exposure (a frame defined after exploratory analysis), completion fell by 7.10 percentage points, about 35% of baseline, with the treated mean dropping from 26.9% to 19.7% while controls stayed near 27%. Across all 131 games the drop was 3.36 points, smaller because many had earlier exposure through other programs. The decline appeared within 90 days and showed no detectable rebound after exit. A smaller Xbox Game Pass replication (24 games) pointed the same way. Since earned trophies cannot be un-earned, a falling rate implies new accounts with below-average attainment, a dilution of the rate. The decline was smaller for a game's most commonly earned trophies.",
+      "limitations": "These are quasi-experimental associations, not randomized results. Only a minority of catalog games had usable archived pages (131 of 570 paid PlayStation entries; 24 Xbox games), so results do not extend to the full catalog. The primary frame was chosen after exploratory analysis. Data are aggregate rates, so the study cannot tell why entrants had lower attainment, such as stopping early, skipping optional content, or limited time. Capture dates differ from observation dates, prior exposure through other programs may be missed, and unobserved promotions or patches could coincide with entry. Parallel trends remains an assumption.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "遊戲成就，會突然變難拿嗎？",
+          "有些遊戲進月費服務後，拿到成就的比例掉了。",
+          "為什麼？答案在最後。"
+        ],
+        [
+          "一位美國大學的研究者，查了這件事。"
+        ],
+        [
+          "平台不公開以前的數字，所以他翻了網路時光機。",
+          "那是個替網頁留舊照片的網站。",
+          "舊網頁上，寫著每個成就有多少比例的玩家拿到。"
+        ],
+        [
+          "每款加入的遊戲，配一款沒加入的。",
+          "類型、發行年份、玩家數都差不多。",
+          "這樣才看得出，是不是只有加入的那批掉了。"
+        ],
+        [
+          "他看了52款，第一次加入PlayStation月費服務的遊戲。",
+          "每一百個玩家裡，拿到某個成就的，",
+          "從約27個掉到約20個。",
+          "差不多但沒加入的遊戲，幾乎沒變。"
+        ],
+        [
+          "拿到的成就，不會被收回去。",
+          "所以比例掉了，代表新來的玩家很多還沒拿到。"
+        ],
+        [
+          "這幾款遊戲不是變難，是新玩家把比例沖淡了。",
+          "但有存檔的遊戲不多，多半是PlayStation的。",
+          "Xbox方向一樣，只是遊戲更少、把握更小。",
+          "分組是看過初步結果才定。只是有關，不是證明。"
+        ],
+        [
+          "這些遊戲裡，比例掉是因為新玩家進來，不是變難。",
+          "所以，遊戲成就會突然變難拿嗎？"
+        ]
+      ],
+      "icons": [
+        [],
+        [],
+        [
+          "history",
+          "device-gamepad"
+        ],
+        [
+          "login",
+          "door-exit"
+        ],
+        [
+          "chart-bar",
+          "trending-down",
+          "users",
+          "chart-line"
+        ],
+        [
+          "users"
+        ],
+        [
+          "sparkles",
+          "scale"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 71.52,
+        "cover_offset_ms": 10099,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "Z5bqxqzcZ9Q",
+          "url": "https://youtube.com/shorts/Z5bqxqzcZ9Q"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261226-what-happens-to-achievement-rates-when-g",
+    "pick_reason": "It uses about 19,100 archived web captures and matched controls to measure how subscription services change achievement rates, a clear computational method that fits in 3-4 visual steps, with a concrete finding about gamers' real behavior that is relatable to everyday Taiwanese viewers. Signals: Notes say everyday non-AI topics should alternate with AI topics and that topics close to viewers' daily habits fit the playbook; this game-playing paper is non-AI and avoids recent topics."
   }
 ]
