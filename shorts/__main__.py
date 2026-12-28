@@ -7,6 +7,7 @@
   suggest-replies   email the owner drafted replies for related Threads posts (never posts)
   refresh-tokens    renew Instagram/Threads long-lived tokens and store them as repo secrets
   review-*          owner review issue: open / list approved / close / skip unapproved / classify
+  schedule-watch    fail if an approved episode missed its Taiwan publish day, or prepare never ran
   revise EP_JSON    apply the owner's feedback ($COMMENT): rewrite the script, re-render the videos
   voices            render one sentence in several voices for choosing (out/voices/)
   keepalive         re-enable scheduled workflows so GitHub never auto-disables them
@@ -65,6 +66,11 @@ def main() -> None:
     rc.add_argument("--published", action="store_true")
     rc.add_argument("--keep-open", action="store_true", help="only comment (a later run retries)")
     sub.add_parser("review-skip-unapproved")
+    sw = sub.add_parser("schedule-watch", help="alert when a Taiwan prepare/publish day was missed")
+    sw.add_argument("--alert", action="store_true", help="open or update a GitHub issue")
+    sw.add_argument("--run-url", default="", help="Actions run URL to put on the alert")
+    sw.add_argument("--close", choices=["prepare", "publish"],
+                    help="close the matching alert after the missed work is done")
     sub.add_parser("review-kind", help="classify the comment in $COMMENT: approve / reject / feedback")
     rt = sub.add_parser("review-tag")
     rt.add_argument("number", type=int)
@@ -166,6 +172,14 @@ def main() -> None:
             review.close(args.number, args.message, args.published, args.keep_open)
         else:
             review.skip_unapproved()
+    elif args.cmd == "schedule-watch":
+        install_excepthook(strict=True)
+        from .schedule import close_alerts, run_watch
+
+        if args.close:
+            close_alerts(args.close)
+        else:
+            raise SystemExit(run_watch(alert=args.alert, run_url=args.run_url))
     elif args.cmd == "test-email":
         install_excepthook(strict=True)
         from .notify import _smtp
