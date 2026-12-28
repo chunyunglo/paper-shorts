@@ -1,10 +1,10 @@
 # Channel analytics 頻道數據
 
-Updated 2026-12-27T07:41:04+00:00
+Updated 2026-12-28T08:43:31+00:00
 
 ```
-Collected 2026-12-27T07:41:04+00:00
-YouTube channel: 6 subscribers, 6583 total views, 96 videos
+Collected 2026-12-28T08:43:31+00:00
+YouTube channel: 6 subscribers, 6585 total views, 96 videos
 Note: instagram: no insights returned (token may lack the insights permission)
 Note: threads: no insights returned (token may lack the insights permission)
 Note: every short and talk show has one comment from us (the paper citation), and our replies to viewers count too, so comment counts overstate viewer comments; likes may include our own.
@@ -97,7 +97,7 @@ Written 2026-12-25
 | short | youtube | zh | 276 | 3 | 1 | [When Many People Copy the Shown Answer, the Crowd Gets Worse](https://youtube.com/shorts/JisJ0-14x6Y) |
 | short | youtube | zh | 236 | 1 | 1 | [When Everyone Uses AI on Resumes, Rankings Reshuffle](https://youtube.com/shorts/u1qGpeaFTIU) |
 | short | youtube | zh | 235 | 1 | 1 | [Secret AI Swaps: Did Users Notice?](https://youtube.com/shorts/XgMM4V9TQgU) |
-| short | youtube | zh | 202 | 1 | 1 | [Roll It Yourself, Bet More? Real Dice vs. Computer](https://youtube.com/shorts/AoY2YJbGwiA) |
+| short | youtube | zh | 203 | 1 | 1 | [Roll It Yourself, Bet More? Real Dice vs. Computer](https://youtube.com/shorts/AoY2YJbGwiA) |
 | short | youtube | zh | 197 | 0 | 1 | [Ask AI First on Homework? Students Felt Less Sure](https://youtube.com/shorts/cRXS-YQl5HU) |
 | short | youtube | zh | 182 | 0 | 1 | [Skating Judges: Taste or Strategy?](https://youtube.com/shorts/o4YTFOy84dc) |
 | short | youtube | zh | 152 | 0 | 1 | [Does Seeing the Other Side Make You More Moderate?](https://youtube.com/shorts/YpHckZ_TXxU) |
@@ -113,8 +113,8 @@ Written 2026-12-25
 | short | youtube | en | 86 | 1 | 1 | [Skating Judges: Taste or Strategy?](https://youtube.com/shorts/K3-GSDT_iFA) |
 | short | youtube | zh | 78 | 0 | 1 | [Do You Trust the CDC? It Tracked Who Wore Masks](https://youtube.com/shorts/RX7_DlP9JNA) |
 | short | youtube | zh | 72 | 0 | 0 | [AI at Work Didn't Isolate People. It Rewired Their Teams](https://youtube.com/shorts/NIgmSuPHtns) |
+| short | youtube | zh | 71 | 0 | 1 | [Nearly Half of UN Speeches Show Signs of AI Writing](https://youtube.com/shorts/0OhRYsog2jo) |
 | short | youtube | zh | 68 | 0 | 1 | [Quit AI for Two Weeks: Less Lonely?](https://youtube.com/shorts/SFR4qSgXa0w) |
-| short | youtube | zh | 66 | 0 | 1 | [Nearly Half of UN Speeches Show Signs of AI Writing](https://youtube.com/shorts/0OhRYsog2jo) |
 | short | youtube | zh | 60 | 0 | 0 | [Your Favorite Picture: Are You Sure a Human Made It?](https://youtube.com/shorts/YxYLOOt3LPA) |
 | short | youtube | zh | 58 | 0 | 1 | [Did Taylor Swift's Endorsement Move Her Fans?](https://youtube.com/shorts/gv3GDb-S1sI) |
 | short | youtube | zh | 55 | 1 | 0 | [When Politicians Lean on the Fed, Do Markets Listen?](https://youtube.com/shorts/dLVVioAFTVQ) |
