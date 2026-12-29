@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-29
+
+- **短影音 Short** · [通知連環跳，少一則有差嗎？ / Back-to-Back Alerts Compete for the Same Taps](https://youtube.com/shorts/9CuAAvY_HkY)
+  - 論文 Paper: [Pushes in a Burst Share Their Clicks: Randomized Evidence from a Notification Filter](https://arxiv.org/abs/2612.44087) (arXiv cs.IR)
+  - 為什麼 Why: A randomized holdout on a social network's push-notification filter shows that pushes sent in a burst share their clicks, which is a concrete finding about phone behavior that is easy to show in 3-4 steps and that viewers will recognize from their own daily lives. Signals: The channel playbook favors topics close to everyday phone habits, and past results suggest relatable daily-life behavior topics do well; this pick also avoids the recent AI-tool and school topics.
+
 ## 2026-12-28
 
 - **短影音 Short** · [成人網站要驗年齡，你會驗還是換站？ / Age Checks on Adult Sites: Do People Verify or Switch?](https://youtube.com/shorts/pdGQGCrHRQo)

@@ -21894,5 +21894,355 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261226-what-happens-to-achievement-rates-when-g",
     "pick_reason": "It uses about 19,100 archived web captures and matched controls to measure how subscription services change achievement rates, a clear computational method that fits in 3-4 visual steps, with a concrete finding about gamers' real behavior that is relatable to everyday Taiwanese viewers. Signals: Notes say everyday non-AI topics should alternate with AI topics and that topics close to viewers' daily habits fit the playbook; this game-playing paper is non-AI and avoids recent topics."
+  },
+  {
+    "episode": "20261229-pushes-in-a-burst-share-their-clicks-ran",
+    "created": "2026-12-29T16:17:54+00:00",
+    "paper": {
+      "id": "arxiv:2612.44087",
+      "title": "Pushes in a Burst Share Their Clicks: Randomized Evidence from a Notification Filter",
+      "abstract": "Push notification filters decide which pushes to send by predicting the clicks each will receive. On a social network, pushes arrive in bursts, and pushes in a burst are substitutes: a click on one is often a click another would have received. We measure this substitution with a randomized holdout in a push filter: for a random set of users, every push the filter scores is withheld with a small fixed probability. When another push is triggered within a minute of a withheld push, 60% of the clicks the withheld push would have received go instead to the pushes that follow it within the hour, so such a push, when sent, adds only 40% of the clicks credited to it. Across all candidates, including those with no later candidate within the hour, only 6% of lost clicks are recovered. We also find that a sent push lowers clicks on the next push for only one to two hours, while a naive comparison in logs puts the effect at many hours. Both findings point to a simple signal for deciding which pushes to cut: how recently the previous push arrived and whether it has the same notification type, such as comment or mention. In an offline evaluation of removing 10% of delivered pushes, a rule that adds this signal to a coarse version of the filter's score loses 44% fewer clicks than the coarse score alone.",
+      "authors": [
+        "Yufan Liu",
+        "Bharath Narasimhan"
+      ],
+      "venue": "arXiv cs.IR",
+      "url": "https://arxiv.org/abs/2612.44087",
+      "pdf_url": "https://arxiv.org/pdf/2612.44087v1",
+      "doi": "10.1145/3862322.3877454",
+      "published": "2026-12-28",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "通知一連跳好幾則，少一則有差嗎？",
+      "answer_zh": "連著跳的通知會搶同一份點擊，少一則，後面的常會補上。",
+      "title_zh": "通知連環跳，少一則有差嗎？",
+      "title_en": "Back-to-Back Alerts Compete for the Same Taps",
+      "paper_title_zh": "連發的推播共享點擊：來自通知過濾器的隨機實驗證據",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "通知連發",
+          "heading_en": "ALERT BURST",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "通知搶點擊",
+          "big_text_en": "Alerts steal taps",
+          "lines": [
+            {
+              "zh": "通知連跳好幾則，你每則都點嗎？",
+              "en": "Phone buzzing nonstop. Do you tap every alert?"
+            },
+            {
+              "zh": "社群網站隨機扣下一些通知，看點擊去了哪。",
+              "en": "A social site randomly held back alerts to see where taps went."
+            }
+          ]
+        },
+        {
+          "visual": "paper",
+          "heading_zh": "論文",
+          "heading_en": "THE PAPER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "這是 Meta 兩位研究員，在大型社群網站做的實驗。",
+              "en": "Two researchers at Meta ran this on a large social network."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "連發",
+          "heading_en": "BURSTS",
+          "labels": [
+            "留言",
+            "被標註",
+            "直播"
+          ],
+          "labels_en": [
+            "Comment",
+            "Tagged",
+            "Live video"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "一則熱門留言或一場直播，常讓通知一口氣連跳。",
+              "en": "One viral comment or a live video can set off alerts in a row."
+            },
+            {
+              "zh": "常常點了一則，另一則就沒人點了。",
+              "en": "Often a tap on one means no tap on the next."
+            }
+          ]
+        },
+        {
+          "visual": "experiment",
+          "heading_zh": "隨機擋下",
+          "heading_en": "RANDOM HOLDBACK",
+          "labels": [
+            "照常發送",
+            "隨機擋下"
+          ],
+          "labels_en": [
+            "Sent as usual",
+            "Randomly held"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "一小群用戶的每則通知，都有一點機率被抽籤扣下。",
+              "en": "For some users, each alert had a small random chance of being held."
+            },
+            {
+              "zh": "抽籤決定，兩邊本來沒差別，差別只在有沒有被擋。",
+              "en": "Chance decides, so the two sides start alike. Only the holdback differs."
+            }
+          ]
+        },
+        {
+          "visual": "journey",
+          "heading_zh": "點擊去哪",
+          "heading_en": "WHERE TAPS GO",
+          "labels": [
+            "被擋的通知",
+            "後面的通知",
+            "被點開"
+          ],
+          "labels_en": [
+            "Held alert",
+            "Later alerts",
+            "Tapped"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "接著數：後面的通知，有沒有多拿到那些點擊？",
+              "en": "Then they counted: did later alerts pick up the missing taps?"
+            }
+          ]
+        },
+        {
+          "visual": "waffle",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [
+            "點擊轉移了"
+          ],
+          "labels_en": [
+            "Taps moved on"
+          ],
+          "values": [
+            60.0
+          ],
+          "big_text": "約六成",
+          "big_text_en": "About 6 in 10",
+          "lines": [
+            {
+              "zh": "一分鐘內又有通知，約六成點擊轉到後面。",
+              "en": "If another alert came within a minute, 6 in 10 taps moved to it."
+            },
+            {
+              "zh": "也就是說，少發這則，只真的少掉約四成點擊。",
+              "en": "So cutting this one really loses only about 4 in 10 of its taps."
+            }
+          ]
+        },
+        {
+          "visual": "bars",
+          "heading_zh": "間隔",
+          "heading_en": "LONGER GAP",
+          "labels": [
+            "1分鐘內 60%",
+            "1–5 分鐘 22%",
+            "5–60 分鐘 6%"
+          ],
+          "labels_en": [
+            "Under 1 min",
+            "1–5 min",
+            "5–60 min"
+          ],
+          "values": [
+            60.0,
+            22.0,
+            6.0
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "間隔隔了幾分鐘，轉走的只剩約兩成。",
+              "en": "A few minutes apart, only about 2 in 10 move."
+            },
+            {
+              "zh": "再久一點，就不到一成。",
+              "en": "Longer than that, under 1 in 10."
+            },
+            {
+              "zh": "所以主要是連著跳的通知，才會互搶。",
+              "en": "So it's alerts in a burst that compete."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "但書",
+          "heading_en": "A CAVEAT",
+          "labels": [
+            "只算點擊",
+            "關掉通知"
+          ],
+          "labels_en": [
+            "Taps only",
+            "Muting alerts"
+          ],
+          "values": [],
+          "big_text": "只算點擊",
+          "big_text_en": "Taps only",
+          "lines": [
+            {
+              "zh": "但這只數了點擊。",
+              "en": "But it only counted taps."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "連發通知共享點擊",
+          "big_text_en": "Burst alerts share taps",
+          "lines": [
+            {
+              "zh": "所以連著跳的通知，少一則常有別則補上。",
+              "en": "So in a burst, cutting one alert often just shifts the taps."
+            },
+            {
+              "zh": "下次手機連跳好幾則，你每則都點嗎？",
+              "en": "Next time your phone buzzes nonstop, will you tap them all?"
+            }
+          ]
+        }
+      ],
+      "description_zh": "手機一直震，少發一則通知真的會少一次點擊嗎？Meta 的研究員在大型社群網站，隨機擋下一些通知，看點擊跑去哪。結果是一分鐘內連著跳的通知，約六成點擊會轉到後面那幾則，間隔越長轉得越少。不過研究只算了點擊。",
+      "description_en": "When your phone buzzes several times in a row, does cutting one alert really lose a tap? Researchers at Meta randomly held back some alerts on a large social network. When another alert followed within a minute, most of the missing taps went to the later alerts. The study only counted taps, not people turning alerts off.",
+      "hashtags": [
+        "推播通知",
+        "通知疲勞",
+        "行為科學",
+        "隨機實驗",
+        "社群網站",
+        "pushnotifications",
+        "behavioralscience",
+        "recommendersystems"
+      ],
+      "keep_zh": "自我檢查：下次手機連跳好幾則通知，先問自己：我點開的，是我最想看的那一則，還是最先跳出來的那一則？",
+      "keep_en": "Self-check: next time your phone buzzes several times in a row, ask yourself: did I tap the one I most wanted, or just the first one that popped up?",
+      "share_zh": "手機通知總是連環跳的朋友",
+      "share_en": "the friend whose phone buzzes nonstop",
+      "method_summary": "The paper studies push notification filters on a large social network, where events like comments, mentions or live videos often trigger several candidate pushes for the same user within seconds or minutes. The authors use a randomized holdout built into the filter: for a random cohort of users, every candidate push the filter scores is withheld independently with a small fixed probability. Because withholding is random, they can compare clicks on later pushes when an earlier push was withheld versus kept, using twelve days of data (billions of scored candidates) and replicating on five later days. They define a recovered share: the extra clicks that later pushes within the hour receive, divided by the clicks lost on the withheld push. When another candidate follows within a minute, 60% of the lost clicks are recovered, so a sent push adds only 40% of its credited clicks; this falls to 22% at 1 to 5 minutes and 6% at 5 to 60 minutes. Pooled over all candidates, only 6% is recovered. The effect of a sent push on the next one fades within one to two hours, much sooner than a naive log comparison suggests. An offline rule using gap to the previous push and notification type loses 44% fewer clicks than a coarse score alone when removing 10% of pushes.",
+      "limitations": "The study measures push clicks only. It does not measure people turning notifications off, which may track daily volume more than clicks do. Clicks cannot separate people tired of pushes from people already in the app, and some recovered clicks may reflect how taps on stacked pushes are credited. A withheld push still appears in the app. Small imbalances exist between arms because withholding can change which candidates arrive. Standard errors ignore that users recur across days. The cut rules were tested only offline, not in a live filter, and scheduled pushes were not analyzed.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "手機一直震，你每則都點嗎？",
+          "社群網站隨機擋掉一些通知，看點擊跑去哪。"
+        ],
+        [
+          "Meta 的兩位研究員，在大型社群網站做了這個實驗。"
+        ],
+        [
+          "一則爆紅留言、一場直播，通知就會連著來。",
+          "你點了前一則，後一則常常就沒人點。"
+        ],
+        [
+          "有些使用者的每則通知，都有小小機率被擋下。",
+          "像抽籤一樣，兩邊的人本來就差不多，只差有沒有被擋。"
+        ],
+        [
+          "接著數：被擋掉的點擊，後面的通知有沒有接走？"
+        ],
+        [
+          "一分鐘內又跳出新通知，十個點擊有六個轉去後面。",
+          "所以少發這則，其實只少掉約四成的點擊。"
+        ],
+        [
+          "隔幾分鐘，只剩約兩成會轉走。",
+          "隔更久，不到一成。",
+          "所以搶點擊的，是連著跳的那幾則。"
+        ],
+        [
+          "不過這份研究只算了點擊。"
+        ],
+        [
+          "所以連環通知裡砍掉一則，點擊常常只是轉去別則。",
+          "下次手機又狂震，你每則都會點嗎？"
+        ]
+      ],
+      "icons": [
+        [],
+        [],
+        [
+          "message",
+          "tag",
+          "video"
+        ],
+        [
+          "send",
+          "ban"
+        ],
+        [
+          "bell-x",
+          "bell",
+          "pointer"
+        ],
+        [
+          "corner-right-down"
+        ],
+        [
+          "stopwatch",
+          "clock",
+          "hourglass"
+        ],
+        [
+          "pointer",
+          "bell-x"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 57.53,
+        "cover_offset_ms": 7349,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "9CuAAvY_HkY",
+          "url": "https://youtube.com/shorts/9CuAAvY_HkY"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261229-pushes-in-a-burst-share-their-clicks-ran",
+    "pick_reason": "A randomized holdout on a social network's push-notification filter shows that pushes sent in a burst share their clicks, which is a concrete finding about phone behavior that is easy to show in 3-4 steps and that viewers will recognize from their own daily lives. Signals: The channel playbook favors topics close to everyday phone habits, and past results suggest relatable daily-life behavior topics do well; this pick also avoids the recent AI-tool and school topics."
   }
 ]
