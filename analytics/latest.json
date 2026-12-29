@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-28T08:43:31+00:00",
+ "collected_at": "2026-12-29T08:45:27+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 6,
-   "viewCount": 6585,
-   "videoCount": 96
+   "viewCount": 6586,
+   "videoCount": 98
   }
  },
  "notes": [
@@ -3806,7 +3806,7 @@
    "paper": "Reducing belief in conspiracy theories as they unfold using large language models",
    "created": "2026-12-05T06:15:00+00:00",
    "metrics": {
-    "views": 109,
+    "views": 110,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M13S",
@@ -4504,15 +4504,15 @@
    "paper": "How Do Stories Influence Online Conversations?",
    "created": "2026-12-22T06:21:06+00:00",
    "metrics": {
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M16S",
     "privacy": "public",
     "published": "2026-12-22T11:03:27Z",
     "estimatedMinutesWatched": 0,
-    "averageViewDuration": 6,
-    "averageViewPercentage": 7.89,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 15.839999999999998,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4554,15 +4554,15 @@
    "paper": "Generative AI in diplomacy: Evidence from the United Nations",
    "created": "2026-12-24T06:08:56+00:00",
    "metrics": {
-    "views": 71,
+    "views": 70,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M1S",
     "privacy": "public",
     "published": "2026-12-24T11:03:46Z",
-    "estimatedMinutesWatched": 23,
+    "estimatedMinutesWatched": 22,
     "averageViewDuration": 36,
-    "averageViewPercentage": 59.74,
+    "averageViewPercentage": 59.88,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4590,6 +4590,46 @@
     "averageViewPercentage": 42.26,
     "shares": 0,
     "subscribersGained": 0
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261228-the-impact-of-us-age-verification-laws-o",
+   "title": "Age Checks on Adult Sites: Do People Verify or Switch?",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "youtube",
+   "id": "pdGQGCrHRQo",
+   "url": "https://youtube.com/shorts/pdGQGCrHRQo",
+   "paper": "The Impact of US Age Verification Laws on Adult Content Consumption",
+   "created": "2026-12-28T16:07:54+00:00",
+   "metrics": {
+    "views": 20,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT1M16S",
+    "privacy": "public",
+    "published": "2026-12-28T21:21:43Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261226-what-happens-to-achievement-rates-when-g",
+   "title": "Why Some Games' Achievement Rates Fell in Subscriptions",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "youtube",
+   "id": "Z5bqxqzcZ9Q",
+   "url": "https://youtube.com/shorts/Z5bqxqzcZ9Q",
+   "paper": "What Happens to Achievement Rates When Games Join PlayStation Plus or Xbox Game Pass?",
+   "created": "2026-12-26T06:10:12+00:00",
+   "metrics": {
+    "views": 71,
+    "likes": 2,
+    "comments": 1,
+    "duration": "PT1M12S",
+    "privacy": "public",
+    "published": "2026-12-28T21:22:06Z"
    }
   },
   {

@@ -1,22 +1,22 @@
 # Channel analytics 頻道數據
 
-Updated 2026-12-28T08:43:31+00:00
+Updated 2026-12-29T08:45:27+00:00
 
 ```
-Collected 2026-12-28T08:43:31+00:00
-YouTube channel: 6 subscribers, 6585 total views, 96 videos
+Collected 2026-12-29T08:45:27+00:00
+YouTube channel: 6 subscribers, 6586 total views, 98 videos
 Note: instagram: no insights returned (token may lack the insights permission)
 Note: threads: no insights returned (token may lack the insights permission)
 Note: every short and talk show has one comment from us (the paper citation), and our replies to viewers count too, so comment counts overstate viewer comments; likes may include our own.
 
-short on youtube: 95 posts, average 69 views
-  by language: zh 99, en 17, pt 10
+short on youtube: 97 posts, average 69 views
+  by language: zh 97, en 17, pt 10
   - 824 views, 6 likes, 1 comments, avg watched 91%, +0 subs | zh | I Ask AI First. Do Forums Still Get Questions?
   - 387 views, 0 likes, 1 comments, avg watched 36%, +1 subs | zh | Talking Someone Out of a Conspiracy: Facts or Feelings?
   - 352 views, 3 likes, 1 comments, avg watched 115%, +1 subs | zh | When Reviewers Use AI: More Questions, Less Variety
   - 323 views, 0 likes, 0 comments, avg watched 59%, +0 subs | zh | Higher Speeding Fines: Would You Actually Slow Down?
   - 303 views, 2 likes, 1 comments, avg watched 36%, +0 subs | zh | Same Kinds of Celebrities, Different Names Worldwide
-  - 1 views, 0 likes, 1 comments, avg watched 8%, +0 subs | zh | Does Telling a Story Make People Agree With You?
+  - 1 views, 0 likes, 1 comments, avg watched 0%, +0 subs | en | Same Groceries, Different Combos: A Health Clue
   - 0 views, 0 likes, 1 comments | zh | It's Packed. Why Do You Still Take That Train?
   - 0 views, 0 likes, 1 comments, avg watched 0%, +0 subs | zh | ChatGPT-Style Words Rose Unevenly Across Q&A Sites
 
@@ -106,14 +106,15 @@ Written 2026-12-25
 | short | youtube | zh | 130 | 1 | 1 | [Seen as AI, You Get a Smaller Share](https://youtube.com/shorts/c9S6CDi9wTY) |
 | short | youtube | zh | 128 | 0 | 1 | [What Trolls Sneer At When You Share a Win](https://youtube.com/shorts/hNjLGJchrV0) |
 | short | youtube | zh | 117 | 0 | 0 | [Jobs Dropped the Degree. So Who Got Hired?](https://youtube.com/shorts/pwq_zfcaHyw) |
-| short | youtube | zh | 109 | 0 | 1 | [Can an AI Chat Cool Conspiracy Theories as They Spread?](https://youtube.com/shorts/REVfJB0z25o) |
+| short | youtube | zh | 110 | 0 | 1 | [Can an AI Chat Cool Conspiracy Theories as They Spread?](https://youtube.com/shorts/REVfJB0z25o) |
 | short | youtube | zh | 108 | 0 | 0 | [Chat With AI Before You Argue? The Debate Got Better](https://youtube.com/shorts/LQQu8Wod-wA) |
 | short | youtube | zh | 96 | 0 | 1 | [News Hoppers Narrowed More Than News Returners](https://youtube.com/shorts/dIZEEq7Yxr4) |
 | short | youtube | en | 88 | 0 | 1 | [Talking Someone Out of a Conspiracy: Facts or Feelings?](https://youtube.com/shorts/dBHNZqPBrDY) |
 | short | youtube | en | 86 | 1 | 1 | [Skating Judges: Taste or Strategy?](https://youtube.com/shorts/K3-GSDT_iFA) |
 | short | youtube | zh | 78 | 0 | 1 | [Do You Trust the CDC? It Tracked Who Wore Masks](https://youtube.com/shorts/RX7_DlP9JNA) |
 | short | youtube | zh | 72 | 0 | 0 | [AI at Work Didn't Isolate People. It Rewired Their Teams](https://youtube.com/shorts/NIgmSuPHtns) |
-| short | youtube | zh | 71 | 0 | 1 | [Nearly Half of UN Speeches Show Signs of AI Writing](https://youtube.com/shorts/0OhRYsog2jo) |
+| short | youtube | zh | 71 | 2 | 1 | [Why Some Games' Achievement Rates Fell in Subscriptions](https://youtube.com/shorts/Z5bqxqzcZ9Q) |
+| short | youtube | zh | 70 | 0 | 1 | [Nearly Half of UN Speeches Show Signs of AI Writing](https://youtube.com/shorts/0OhRYsog2jo) |
 | short | youtube | zh | 68 | 0 | 1 | [Quit AI for Two Weeks: Less Lonely?](https://youtube.com/shorts/SFR4qSgXa0w) |
 | short | youtube | zh | 60 | 0 | 0 | [Your Favorite Picture: Are You Sure a Human Made It?](https://youtube.com/shorts/YxYLOOt3LPA) |
 | short | youtube | zh | 58 | 0 | 1 | [Did Taylor Swift's Endorsement Move Her Fans?](https://youtube.com/shorts/gv3GDb-S1sI) |
@@ -149,6 +150,7 @@ Written 2026-12-25
 | short | youtube | pt | 21 | 0 | 0 | [Jobs Dropped the Degree. So Who Got Hired?](https://youtube.com/shorts/I5rjoNK0K8g) |
 | short | youtube | en | 21 | 0 | 1 | [People Prefer AI Advice, But Donations Didn't Change](https://youtube.com/shorts/wNIXWmVJiuk) |
 | short | youtube | zh | 20 | 0 | 1 | [Do Early Fans Abandon a Band When It Blows Up?](https://youtube.com/shorts/TzB7K2sWbP8) |
+| short | youtube | zh | 20 | 0 | 1 | [Age Checks on Adult Sites: Do People Verify or Switch?](https://youtube.com/shorts/pdGQGCrHRQo) |
 | short | youtube | en | 18 | 0 | 0 | [AI at Work Didn't Isolate People. It Rewired Their Teams](https://youtube.com/shorts/9MExpUEuD7o) |
 | short | youtube | en | 18 | 0 | 0 | [Higher Speeding Fines: Would You Actually Slow Down?](https://youtube.com/shorts/JkrFUJU1lTQ) |
 | short | youtube | zh | 18 | 0 | 1 | [Who's Behind the Praise for AI Tools on r/vibecoding?](https://youtube.com/shorts/ssnhUyD3DIY) |
@@ -179,9 +181,9 @@ Written 2026-12-25
 | short | youtube | zh | 3 | 0 | 1 | [News Saying Prices Will Last Came With Higher Expectations](https://youtube.com/shorts/juzKyy2rYFs) |
 | short | youtube | en | 2 | 0 | 0 | [AI Wrote the Petitions. Did They Win More?](https://youtube.com/shorts/NsR5-mIU90A) |
 | short | youtube | en | 2 | 0 | 0 | [It's Packed. Why Do You Still Take That Train?](https://youtube.com/shorts/T25QvwF5z3M) |
+| short | youtube | zh | 2 | 0 | 1 | [Does Telling a Story Make People Agree With You?](https://youtube.com/shorts/opfB9rA2O7U) |
 | short | youtube | en | 1 | 0 | 0 | [Caught Using Slave Labor: Do Ranches Really Stop?](https://youtube.com/shorts/l6unhYxCxGw) |
 | short | youtube | en | 1 | 0 | 0 | [You vs. the Algorithm: Who Knows Your Taste Better?](https://youtube.com/shorts/3GkKhtr082Q) |
 | short | youtube | en | 1 | 0 | 1 | [Same Groceries, Different Combos: A Health Clue](https://youtube.com/shorts/THHE0wMWU1M) |
-| short | youtube | zh | 1 | 0 | 1 | [Does Telling a Story Make People Agree With You?](https://youtube.com/shorts/opfB9rA2O7U) |
 | short | youtube | zh | 0 | 0 | 1 | [It's Packed. Why Do You Still Take That Train?](https://youtube.com/shorts/FzQa6ofOyII) |
 | short | youtube | zh | 0 | 0 | 1 | [ChatGPT-Style Words Rose Unevenly Across Q&A Sites](https://youtube.com/shorts/hdFiqU1_80M) |
