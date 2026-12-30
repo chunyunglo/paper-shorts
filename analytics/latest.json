@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-29T08:45:27+00:00",
+ "collected_at": "2026-12-30T08:26:29+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 6,
-   "viewCount": 6586,
-   "videoCount": 98
+   "viewCount": 6675,
+   "videoCount": 99
   }
  },
  "notes": [
@@ -4604,7 +4604,7 @@
    "paper": "The Impact of US Age Verification Laws on Adult Content Consumption",
    "created": "2026-12-28T16:07:54+00:00",
    "metrics": {
-    "views": 20,
+    "views": 21,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M16S",
@@ -4624,12 +4624,32 @@
    "paper": "What Happens to Achievement Rates When Games Join PlayStation Plus or Xbox Game Pass?",
    "created": "2026-12-26T06:10:12+00:00",
    "metrics": {
-    "views": 71,
+    "views": 68,
     "likes": 2,
     "comments": 1,
     "duration": "PT1M12S",
     "privacy": "public",
     "published": "2026-12-28T21:22:06Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261229-pushes-in-a-burst-share-their-clicks-ran",
+   "title": "Back-to-Back Alerts Compete for the Same Taps",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "youtube",
+   "id": "9CuAAvY_HkY",
+   "url": "https://youtube.com/shorts/9CuAAvY_HkY",
+   "paper": "Pushes in a Burst Share Their Clicks: Randomized Evidence from a Notification Filter",
+   "created": "2026-12-29T16:17:54+00:00",
+   "metrics": {
+    "views": 0,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT58S",
+    "privacy": "public",
+    "published": "2026-12-29T18:30:21Z"
    }
   },
   {
