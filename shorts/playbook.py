@@ -72,11 +72,10 @@ class Playbook(BaseModel):
     method_depth: Literal["deep", "brief"] = Field(
         "brief", description="deep = the method is the heart of the video and gets the most time; brief = only "
         "what a viewer needs to believe the finding, 2 method scenes at most")
-    # "loop" from 2026-12-17: growth experiment, the next after everyday_relevance (kept 12-16) and the clarity
-    # rewrite (12-06). Judge on 12-30 against the shorts of 12-07..12-16, by YouTube average view percentage
-    # and views at day 3 (Meta is locked, so YouTube only)
+    # "loop" was tried 2026-12-17..12-26 and reverted to "follow" on 12-30: YouTube zh day-3 median views
+    # fell 102 -> 50 and average view % 58 -> 42 (10 shorts each side, the 12-07..12-16 window vs the test)
     ending: Literal["follow", "loop"] = Field(
-        "loop", description="follow = takeaway, then a short line pointing to the usable tip in the first comment "
+        "follow", description="follow = takeaway, then a short line pointing to the usable tip in the first comment "
         "and asking viewers to save the video; loop = the last line leads straight back into the first line so a "
         "replay feels seamless, no call-to-action line (the end card still points to the comment)")
     # ---- shorts: which papers

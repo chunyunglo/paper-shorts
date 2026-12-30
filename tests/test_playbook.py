@@ -32,31 +32,31 @@ def test_defaults_keep_todays_behaviour(state):
     assert pb.max_seconds == 120 and "at most 120 seconds" in notes
     # method_depth defaults to "brief" since 2026-12-06 (videos were hard to follow): length rule + brief rule
     assert pb.method_depth == "brief" and "at most 2 scenes" in notes
-    # ending defaults to "loop" since 2026-12-17 (growth experiment): length + brief + loop
-    assert pb.ending == "loop" and "seamless" in notes and notes.count("\n- ") == 3
+    # ending defaults to "follow" again (the loop test of 12-17..12-26 did worse): length + brief + follow
+    assert pb.ending == "follow" and "seamless" not in notes and notes.count("\n- ") == 2
     # everyday_relevance defaults to "major" since the 2026-12-02 growth experiment
     assert pb.everyday_relevance == "major" and "Taiwanese viewer" in pbm.pick_notes()
     assert threads_budget.daily_cap() == 2 and social.max_threads_per_day() == 2
 
 
 def test_applied_change_reaches_the_pipelines(state):
-    lines = pbm.apply(pbm.Proposal(check="c", changes=[change("ending", "follow"), change("threads_daily_cap", 3)]), NOW)
+    lines = pbm.apply(pbm.Proposal(check="c", changes=[change("ending", "loop"), change("threads_daily_cap", 3)]), NOW)
     assert all(l.startswith("- ✅") for l in lines)
-    assert "Do NOT add a call-to-action line" not in pbm.script_notes("answer_first")
+    assert "Do NOT add a call-to-action line" in pbm.script_notes("answer_first")
     assert threads_budget.daily_cap() == 3
     assert "## 2026-12-20" in (state / "playbook_log.md").read_text(encoding="utf-8")
 
 
 def test_guardrails(state, monkeypatch):
     p = pbm.Proposal(check="c", changes=[change("threads_daily_cap", 9), change("nope", 1),
-                                         change("stock_slots", []), change("ending", "follow"),
+                                         change("stock_slots", []), change("ending", "loop"),
                                          change("hook_style", "result"), change("method_depth", "brief")])
     lines = pbm.apply(p, NOW)
     assert [l[:3] for l in lines] == ["- ❌", "- ❌", "- ❌", "- ✅", "- ✅", "- ❌"]  # range, field, empty, max 2
     # cooldown: no new change to the same field within two weeks, but a revert is fine
     later = datetime(2026, 12, 24, tzinfo=timezone.utc)
-    assert pbm.apply(pbm.Proposal(check="c", changes=[change("ending", "loop")]), later)[0].startswith("- ❌")
-    assert pbm.apply(pbm.Proposal(check="c", changes=[change("ending", "loop", revert=True)]),
+    assert pbm.apply(pbm.Proposal(check="c", changes=[change("ending", "follow")]), later)[0].startswith("- ❌")
+    assert pbm.apply(pbm.Proposal(check="c", changes=[change("ending", "follow", revert=True)]),
                      datetime(2026, 12, 28, tzinfo=timezone.utc))[0].startswith("- ✅")
     monkeypatch.setenv("PLAYBOOK_PINNED", "ig_per_week")
     assert "PLAYBOOK_PINNED" in pbm.apply(pbm.Proposal(check="c", changes=[change("ig_per_week", 1)]), later)[0]
@@ -74,8 +74,8 @@ def test_ab_test_is_locked_and_env_vars_still_win(state, monkeypatch):
 
 def test_propose_off_only_suggests(state, monkeypatch):
     monkeypatch.setenv("PLAYBOOK_AUTO", "off")
-    assert pbm.apply(pbm.Proposal(check="c", changes=[change("ending", "follow")]), NOW)[0].startswith("- 💡")
-    assert pbm.load().ending == "loop" and not (state / "playbook.json").exists()
+    assert pbm.apply(pbm.Proposal(check="c", changes=[change("ending", "loop")]), NOW)[0].startswith("- 💡")
+    assert pbm.load().ending == "follow" and not (state / "playbook.json").exists()
 
 
 def test_bad_file_falls_back_per_field(state):
