@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-30
+
+- **短影音 Short** · [藏起拒絕鈕，拒絕的人少了近七成 / Hide the Reject Button and Far Fewer People Reject](https://youtube.com/shorts/tdDxpI9voQ0)
+  - 論文 Paper: [Designing Consent: Choice Architecture and Consumer Welfare in Data Sharing](https://arxiv.org/abs/2612.47146) (arXiv econ.GN)
+  - 為什麼 Why: A framed field experiment randomizing cookie-consent banners shows that visual nudges barely matter but obstruction does, a concrete finding about an everyday online behavior that can be shown in 3-4 steps. Signals: Notes favor relatable daily-life topics, and the cookie banner is something viewers meet on their phones every day; it is not close to recent episodes, and the opening can address the viewer directly.
+
 ## 2026-12-29
 
 - **短影音 Short** · [通知連環跳，少一則有差嗎？ / Back-to-Back Alerts Compete for the Same Taps](https://youtube.com/shorts/9CuAAvY_HkY)

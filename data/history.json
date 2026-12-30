@@ -22244,5 +22244,283 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261229-pushes-in-a-burst-share-their-clicks-ran",
     "pick_reason": "A randomized holdout on a social network's push-notification filter shows that pushes sent in a burst share their clicks, which is a concrete finding about phone behavior that is easy to show in 3-4 steps and that viewers will recognize from their own daily lives. Signals: The channel playbook favors topics close to everyday phone habits, and past results suggest relatable daily-life behavior topics do well; this pick also avoids the recent AI-tool and school topics."
+  },
+  {
+    "episode": "20261230-designing-consent-choice-architecture-an",
+    "created": "2026-12-30T16:58:37+00:00",
+    "paper": {
+      "id": "arxiv:2612.47146",
+      "title": "Designing Consent: Choice Architecture and Consumer Welfare in Data Sharing",
+      "abstract": "We study how cookie-consent design affects consumer welfare using a framed field experiment that randomizes consent banners. We examine three margins: visual nudges, defaults when users dismiss banners, and whether consent is set at the website or browser level. Visual changes have little effect, but deliberate obstruction such as hiding \"reject all\" substantially shifts choices. Because many users close banners, welfare depends on both the website default and users' beliefs about defaults. We estimate a model of consumer choice. The model estimates show that when consent is requested on a site-by-site basis, the optimal design eliminates obstructions and aligns defaults with the majority preference. Relative to this optimum, typical U.S. consent practices cost 20% of surplus through obstruction, and typical EU consent practices decrease surplus by 6%. Correcting users' beliefs about website default raises surplus by 15% compared to the optimal site-by-site consent. The largest welfare gains, however, come from replacing site-by-site consent with browser-level consent, which helps consumers avoid the time costs of making repeated consent decisions.",
+      "authors": [
+        "Chiara Farronato",
+        "Andrey Fradkin",
+        "Tesary Lin"
+      ],
+      "venue": "arXiv econ.GN",
+      "url": "https://arxiv.org/abs/2612.47146",
+      "pdf_url": "https://arxiv.org/pdf/2612.47146v1",
+      "doi": "10.1287/mnsc.2025.05405",
+      "published": "2026-12-29",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "網站把拒絕鈕藏起來，我會照樣按同意嗎？",
+      "answer_zh": "藏起拒絕鈕，拒絕的人少很多；換顏色或順序，影響很小。",
+      "title_zh": "藏起拒絕鈕，拒絕的人少了近七成",
+      "title_en": "Hide the Reject Button and Far Fewer People Reject",
+      "paper_title_zh": "設計同意：資料分享中的選擇架構與消費者福利",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "答案",
+          "heading_en": "THE ANSWER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "拒絕少七成",
+          "big_text_en": "Rejects down ~70%",
+          "lines": [
+            {
+              "zh": "藏起拒絕鈕，拒絕的人少快七成",
+              "en": "Hide 'reject' and nearly 70% fewer people reject."
+            },
+            {
+              "zh": "怎麼知道？他們讓幾百人上網一週，隨機換視窗。",
+              "en": "How do we know? Hundreds of people browsed for a week with random pop-ups."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "彈出視窗",
+          "heading_en": "THE POP-UP",
+          "labels": [
+            "全部接受",
+            "全部拒絕",
+            "更多設定"
+          ],
+          "labels_en": [
+            "Accept all",
+            "Reject all",
+            "More settings"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "網站跳視窗，問你讓不讓它記錄上網習慣。",
+              "en": "Websites pop up a box asking to track your browsing habits."
+            },
+            {
+              "zh": "選項有全部接受、全部拒絕，或自己挑。",
+              "en": "You can accept all, reject all, or pick for yourself."
+            }
+          ]
+        },
+        {
+          "visual": "experiment",
+          "heading_zh": "實驗",
+          "heading_en": "THE TEST",
+          "labels": [
+            "一般版面",
+            "藏起拒絕"
+          ],
+          "labels_en": [
+            "Normal banner",
+            "Hidden reject"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "研究團隊請幾百位美國人，在瀏覽器裝個小程式。",
+              "en": "Researchers had hundreds of Americans add a small program to their browser."
+            },
+            {
+              "zh": "它會在新網站，隨機換上不同版本的同意視窗。",
+              "en": "On new sites, it swapped in a random version of the consent pop-up."
+            },
+            {
+              "zh": "有的版本把拒絕鈕藏起來。",
+              "en": "In some versions, the reject button was hidden."
+            },
+            {
+              "zh": "程式盡量幫你套用選擇，所以大家有理由照實按。",
+              "en": "It applied your choice where it could, so honest clicks mattered."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "結果",
+          "heading_en": "RESULT",
+          "labels": [
+            "藏起拒絕",
+            "顏色和順序"
+          ],
+          "labels_en": [
+            "Hide reject",
+            "Color & order"
+          ],
+          "values": [],
+          "big_text": "差很大",
+          "big_text_en": "Big gap",
+          "lines": [
+            {
+              "zh": "三個選項都擺出來時，約五人有一人按拒絕。",
+              "en": "With all three options shown, about 1 in 5 people hit reject."
+            },
+            {
+              "zh": "藏起拒絕鈕後，不到十人有一人拒絕。",
+              "en": "Hide the button, and fewer than 1 in 10 reject."
+            },
+            {
+              "zh": "但把同意放最上面、塗亮色，每百人只多三人同意。",
+              "en": "But putting accept on top in bright color won only 3 more per 100."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "重點",
+          "heading_en": "THE POINT",
+          "labels": [
+            "多按幾下",
+            "顏色",
+            "順序"
+          ],
+          "labels_en": [
+            "Extra clicks",
+            "Colors",
+            "Order"
+          ],
+          "values": [],
+          "big_text": "麻煩有用",
+          "big_text_en": "Hassle works",
+          "lines": [
+            {
+              "zh": "所以重點不是長相，是讓拒絕變麻煩。",
+              "en": "So it's not about looks. It's about making rejecting a hassle."
+            },
+            {
+              "zh": "不過這是實驗結果，真實網站可能不太一樣。",
+              "en": "But this was an experiment; real sites may differ."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "帶走",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "沒有拒絕鈕？可能被藏起來",
+          "big_text_en": "No reject button? It may be hidden",
+          "lines": [
+            {
+              "zh": "下次只看到「同意」，先去設定裡找拒絕鈕。",
+              "en": "Next time you only see 'accept', look in settings for reject."
+            },
+            {
+              "zh": "留言區有一句自我提醒，先收藏。",
+              "en": "There's a quick self-check in the comments. Save this."
+            }
+          ]
+        }
+      ],
+      "description_zh": "網站跳出的同意視窗，如果把「拒絕」藏進設定裡，會怎樣？研究團隊請五百多位美國人，在上網一週時隨機看到不同版本的視窗。結果藏起拒絕鈕，拒絕的人少了近七成；換顏色或順序，影響就小很多。這只是實驗，真實網站可能不一樣。",
+      "description_en": "If a cookie pop-up hides the 'reject all' button, rejections fall by nearly 70%. Changing colors or order barely matters. Researchers Farronato, Fradkin and Lin had 500-some Americans install a browser add-on that showed random pop-up versions for a week. The results come from US desktop Chrome users and may not apply to everyone.",
+      "hashtags": [
+        "cookie",
+        "隱私",
+        "行為經濟學",
+        "暗黑設計",
+        "dark patterns",
+        "privacy",
+        "nudge",
+        "行為解碼"
+      ],
+      "keep_zh": "自我檢查：下次視窗只有「接受」時，先問自己：我是真的想同意，還是只是找不到拒絕在哪？先看看「設定」裡有沒有拒絕的選項，再決定。",
+      "keep_en": "Self-check: when a pop-up only shows 'accept', ask: do I really agree, or can I just not find reject? Check 'settings' before you decide.",
+      "share_zh": "手快就按接受的朋友",
+      "share_en": "the friend who taps 'accept' on every pop-up",
+      "method_summary": "The authors ran a framed field experiment with a custom Chrome extension called Cookie Manager. About 563 US participants recruited on Prolific, in the main sample, installed it. In a first phase they visited 20 assigned websites. In a second phase they browsed freely for a week. On new domains, the extension replaced consent banners with one of six randomly assigned designs, varying whether the reject or accept option was hidden behind a settings menu (obstruction), which option was listed first, and which option was highlighted. The extension tried to enforce each choice on the real website. Compared with the baseline banner with all three options visible (about 19% rejected), hiding 'reject all' cut rejection by 12.9 percentage points (a 68% decline), and many users switched to accepting. Reordering or highlighting changed acceptance by only about 3 points. Many users also simply closed the banner. A structural model with three latent user types was then used to estimate welfare, and it found larger gains from browser-level consent settings than from the best site-by-site banner.",
+      "limitations": "Participants were US-based Prolific users on desktop Chrome, who knew they were in a study and saw a standardized banner rather than real site designs, so results may not carry over to other people, browsers or phones. The welfare estimates rest on modeling assumptions, such as valuing time at an hourly wage. The study covers short-term behavior over one week and does not examine competition or effects on websites.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "藏起拒絕鈕，拒絕的人少了近七成",
+          "怎麼知道？五百多人上網一週，視窗隨機換版"
+        ],
+        [
+          "網站會跳出視窗，問能不能追蹤你的瀏覽習慣。",
+          "你可以全部同意、全部拒絕，或自己挑。"
+        ],
+        [
+          "研究團隊請五百多位美國人，在瀏覽器裝個小程式。",
+          "它會在新網站，隨機換上不同版本的同意視窗。",
+          "有一種版本，把拒絕鈕藏進設定裡。",
+          "你的選擇，程式會盡量幫你套用，照實按才有意義。"
+        ],
+        [
+          "三個選項都擺出來，大約每五人有一人按拒絕。",
+          "把拒絕藏起來，不到十人有一人拒絕。",
+          "把同意放最上面、塗亮色，每一百人只多三人同意。"
+        ],
+        [
+          "所以重點不是好不好看，是讓拒絕變麻煩。",
+          "不過這只是實驗，真實網站可能不一樣。"
+        ],
+        [
+          "下次只看到「同意」，先到設定裡找拒絕。",
+          "問問自己：我是真想同意，還是找不到拒絕？",
+          "完整的小檢查在留言，先存起來。"
+        ]
+      ],
+      "icons": [
+        [],
+        [
+          "checks",
+          "ban",
+          "settings"
+        ],
+        [
+          "browser",
+          "eye-closed"
+        ],
+        [
+          "eye-closed",
+          "color-swatch"
+        ],
+        [
+          "click",
+          "palette",
+          "list-numbers"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 57.41,
+        "cover_offset_ms": 8328,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "tdDxpI9voQ0",
+          "url": "https://youtube.com/shorts/tdDxpI9voQ0"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261230-designing-consent-choice-architecture-an",
+    "pick_reason": "A framed field experiment randomizing cookie-consent banners shows that visual nudges barely matter but obstruction does, a concrete finding about an everyday online behavior that can be shown in 3-4 steps. Signals: Notes favor relatable daily-life topics, and the cookie banner is something viewers meet on their phones every day; it is not close to recent episodes, and the opening can address the viewer directly."
   }
 ]
