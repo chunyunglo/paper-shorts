@@ -22522,5 +22522,320 @@
     },
     "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261230-designing-consent-choice-architecture-an",
     "pick_reason": "A framed field experiment randomizing cookie-consent banners shows that visual nudges barely matter but obstruction does, a concrete finding about an everyday online behavior that can be shown in 3-4 steps. Signals: Notes favor relatable daily-life topics, and the cookie banner is something viewers meet on their phones every day; it is not close to recent episodes, and the opening can address the viewer directly."
+  },
+  {
+    "episode": "20261231-asking-or-confirming-how-people-and-simu",
+    "created": "2026-12-31T17:07:59+00:00",
+    "paper": {
+      "id": "arxiv:2612.49042",
+      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "abstract": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users, the three shares are 33%, 46% and 21%. We then give a sample of the same questions to LLM-based user simulators. People often leave the menu: they type their own answer or give none. Developers do so in 17% of the sampled questions and general users in 34%. Three Claude models acting as the user do so in at most 4%, even when told how often people do. This accounts for most of their surplus of first options. Once on the menu, Claude Opus 5.6 takes the first option about as often as people. The assistant bias of simulated users looks like siding with the agent, but it is mostly a user who never walks away. Asked for probabilities instead of an answer, Opus predicts which option a person will take better than fixed answer rates do. When an agent asks several questions at once, people mostly leave or keep the menu for all of them. A user simulator should therefore decide about the menu first, mostly once for all questions asked together, and only then choose options. The probabilities also rank an agent's interruptions by how likely a different answer is. Skipping the lowest-ranked quarter keeps 91% (developers) and 85% (general users) of those with a different answer. Evaluations with simulated users should report two baselines that need no model: the first-option rule and fixed answer rates.",
+      "authors": [
+        "Zihan Chen",
+        "Di Zhu",
+        "Zixuan Li",
+        "Lei Nico Zheng"
+      ],
+      "venue": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.49042",
+      "pdf_url": "https://arxiv.org/pdf/2612.49042v1",
+      "doi": null,
+      "published": "2026-12-30",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "AI給我選項，我該照它的選嗎？",
+      "answer_zh": "寫程式的人多半照選，一般人常另有想法。",
+      "title_zh": "AI給你選項，你都選第一個嗎？",
+      "title_en": "When AI Offers Options, Do You Just Pick the First?",
+      "paper_title_zh": "問還是確認？人與模擬使用者如何回答AI代理的釐清問題",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "問題",
+          "heading_en": "THE QUESTION",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "都選第一個？",
+          "big_text_en": "Pick #1?",
+          "lines": [
+            {
+              "zh": "AI給你選項，你都選第一個嗎？",
+              "en": "When AI offers options, do you always pick number one?"
+            },
+            {
+              "zh": "三千多人被AI問選擇題，誰最愛照單全收？",
+              "en": "AI asked 3,000 people to choose. Who just goes along?"
+            }
+          ]
+        },
+        {
+          "visual": "paper",
+          "heading_zh": "論文",
+          "heading_en": "THE PAPER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "史蒂文斯理工學院的研究。",
+              "en": "From Stevens Institute of Technology."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "AI助手",
+            "選項",
+            "真人"
+          ],
+          "labels_en": [
+            "AI agent",
+            "Menu",
+            "Real person"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "AI幫你做事時，常停下來給你選項。",
+              "en": "When AI works for you, it often stops and offers choices."
+            },
+            {
+              "zh": "選項它自己寫，偏好的通常放第一個。",
+              "en": "It writes the options itself, its favorite usually first."
+            },
+            {
+              "zh": "一份公開紀錄是工程師請AI寫程式。",
+              "en": "One public log is engineers having AI write code."
+            },
+            {
+              "zh": "另一份是一般民眾請AI做自己的事。",
+              "en": "The other is everyday people asking AI for their own tasks."
+            }
+          ]
+        },
+        {
+          "visual": "clusters",
+          "heading_zh": "分類",
+          "heading_en": "SORTING",
+          "labels": [
+            "照單全收",
+            "改變方向",
+            "問題懸著"
+          ],
+          "labels_en": [
+            "Agreed",
+            "Redirected",
+            "Left open"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "他們把回答分成三種。",
+              "en": "They sorted the answers into three kinds."
+            },
+            {
+              "zh": "選第一個，就是照單全收。",
+              "en": "Taking the first option means agreeing."
+            },
+            {
+              "zh": "改選別的，或給自己的答案，就是改變方向。",
+              "en": "Picking another option or giving your own answer redirects it."
+            },
+            {
+              "zh": "反問、丟回給AI，或沒回答，就是問題懸著。",
+              "en": "Asking back, handing it back, or no answer leaves it open."
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "結果",
+          "heading_en": "THE RESULT",
+          "labels": [
+            "寫程式的人",
+            "一般使用者"
+          ],
+          "labels_en": [
+            "Programmers",
+            "Everyday users"
+          ],
+          "values": [
+            59.0,
+            33.0
+          ],
+          "big_text": "",
+          "big_text_en": "6 in 10 vs 3 in 10",
+          "lines": [
+            {
+              "zh": "請AI寫程式的人，大約六成選第一個。",
+              "en": "Among programmers, about 6 in 10 took the first option."
+            },
+            {
+              "zh": "一般民眾只有大約三成。",
+              "en": "Among everyday users, only about 3 in 10."
+            },
+            {
+              "zh": "所以AI是問還是確認，要看它問誰。",
+              "en": "So whether AI is asking or confirming depends on who it asks."
+            }
+          ]
+        },
+        {
+          "visual": "waffle",
+          "heading_zh": "改變方向",
+          "heading_en": "REDIRECTED",
+          "labels": [
+            "改變方向"
+          ],
+          "labels_en": [
+            "Redirected"
+          ],
+          "values": [
+            46.0
+          ],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "一般人近一半，改選別的或給了自己的答案。",
+              "en": "Almost half picked another option or gave their own answer."
+            },
+            {
+              "zh": "有時候，AI的選單裡就是沒有他們要的答案。",
+              "en": "Sometimes the menu simply didn't hold what they wanted."
+            },
+            {
+              "zh": "不過，我們只是假設第一個就是AI本來想做的。",
+              "en": "Caveat: we assume the first option is what the AI planned anyway."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "重點",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "Options are just a proposal",
+          "lines": [
+            {
+              "zh": "AI的選項只是提議，不夠好就自己打字。",
+              "en": "An AI's menu is just a proposal. If it's off, type your own answer."
+            },
+            {
+              "zh": "留言區有一句問自己的話，先收藏。",
+              "en": "A question to ask yourself is in the comments. Save this."
+            }
+          ]
+        }
+      ],
+      "description_zh": "AI幫你做事時，常會停下來給你選項，而且最想選的通常放第一個。研究團隊看了三千多人的真實回答，發現寫程式的人約六成照選，一般人只有三成左右。AI的選單只是提議，不合適就自己打字。",
+      "description_en": "When AI agents work for you, they often stop and offer a menu of options, usually putting their favorite first. This study looked at the real answers of more than 3,000 people. About 6 in 10 programmers took the first option, versus about 3 in 10 everyday users, and almost half of everyday users picked another option or gave their own answer. Whether the AI is asking or confirming depends on who it asks.",
+      "hashtags": [
+        "AI代理",
+        "行為解碼",
+        "人機互動",
+        "使用者行為",
+        "AI助理",
+        "BehaviorDecoded",
+        "AIagents",
+        "HumanAI"
+      ],
+      "keep_zh": "自我檢查：下次AI給你選項時，先問自己：我是真的覺得第一個對，還是只是懶得想？如果每個都不對，就直接打字告訴它你要什麼。",
+      "keep_en": "Self-check: next time AI offers options, ask yourself: do I really think the first one is right, or am I just being lazy? If none fit, type what you want.",
+      "share_zh": "總是照AI第一選項的朋友",
+      "share_en": "the friend who always takes AI's first suggestion",
+      "method_summary": "The paper analyses 21,289 multiple-choice clarifying questions that AI agents put to more than 3,000 real people in two public logs. SWE-chat holds developers working with coding agents in their own repositories, mostly Claude Code. Agent Arena holds members of the public giving their own tasks to an agent whose model was drawn at random. For each question the authors know the options, their order, whether one was marked as recommended, and what the person did: clicked the first option, clicked another, typed an answer (in the question field or in a message after closing it), or did nothing. Typed answers were coded with a codebook into three groups: confirming (takes the first option), redirecting (takes another option or gives an answer of the person's own), or leaving the question open (for example asking back, handing the choice to the agent, or turning to something else). Developers confirmed the agent's first option in 59% of questions, redirected in 31% and left 10% open; general users confirmed in 33%, redirected in 46% and left 21% open. A mark on the first option went with more clicks on it. The authors also gave a sample of questions to LLM-based simulated users, which almost never left the menu (at most 4% versus 17% and 34% for people), explaining most of their surplus of first options. Asking models for probabilities rather than one answer predicted which option people take better than fixed rates, and the probabilities could rank which interruptions are likely to draw a different answer.",
+      "limitations": "The agent's first option is treated as its most likely default, but this is only directly visible in the few questions nobody answered. The mark comparisons are observational: agents chose which questions to mark, so effects of marks and order on people are not separated from the reasons agents use them. The logs cover only menu questions, mostly one family of coding agents and one comparison platform, so other products may differ. The simulated users were Claude models plus one GPT model on part of the calls, and the paper does not test how well models write the typed answers people give.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "AI給你選項，你都選第一個嗎？",
+          "三千多人被AI問過選擇題，誰最愛照單全收？"
+        ],
+        [
+          "美國史蒂文斯理工學院做的研究。"
+        ],
+        [
+          "AI幫你做事，常會停下來給你選項。",
+          "選項是它自己寫的，最想選的放第一個。",
+          "一份公開紀錄，是工程師請AI寫程式。",
+          "另一份，是一般人請AI處理自己的事。"
+        ],
+        [
+          "他們把回答分成三種。",
+          "選第一個，就是照單全收。",
+          "選別的選項，或給自己的答案，就是改變方向。",
+          "反問、丟回給AI，或沒回答，就算問題懸著。"
+        ],
+        [
+          "工程師常跟AI合作專案，約六成選第一個。",
+          "一般人拿各種事來問AI，只有三成左右。",
+          "所以AI是在問你，還是要你點頭，看問的是誰。"
+        ],
+        [
+          "一般人近一半，選了別的選項或自己給答案。",
+          "有時是選單裡，根本沒有他們要的。",
+          "不過這裡假設，第一個就是AI本來會做的事。"
+        ],
+        [
+          "AI的選單只是提議，不對就自己打字。",
+          "留言有一個問自己的問題，先存起來。"
+        ]
+      ],
+      "icons": [
+        [],
+        [],
+        [
+          "robot",
+          "list",
+          "user"
+        ],
+        [
+          "check",
+          "corner-up-right",
+          "help-circle"
+        ],
+        [
+          "code",
+          "users"
+        ],
+        [
+          "corner-up-right"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 57.72,
+        "cover_offset_ms": 7412,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "ht-1K0VLXEg",
+          "url": "https://youtube.com/shorts/ht-1K0VLXEg"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20261231-asking-or-confirming-how-people-and-simu",
+    "pick_reason": "A large-scale analysis of 21,289 real answers to AI agents' multiple-choice clarifying questions, comparing people with simulated users, is a concrete and relatable behavior question that can be shown in 3-4 visual steps. Signals: Notes say everyday AI-use topics have often done well but not reliably, and that a 'you' opening line is worth testing again; this paper fits that and sits apart from recent episodes."
   }
 ]

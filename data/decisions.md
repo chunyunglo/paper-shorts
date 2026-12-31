@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2026-12-31
+
+- **短影音 Short** · [AI給你選項，你都選第一個嗎？ / When AI Offers Options, Do You Just Pick the First?](https://youtube.com/shorts/ht-1K0VLXEg)
+  - 論文 Paper: [Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions](https://arxiv.org/abs/2612.49042) (arXiv cs.CL)
+  - 為什麼 Why: A large-scale analysis of 21,289 real answers to AI agents' multiple-choice clarifying questions, comparing people with simulated users, is a concrete and relatable behavior question that can be shown in 3-4 visual steps. Signals: Notes say everyday AI-use topics have often done well but not reliably, and that a 'you' opening line is worth testing again; this paper fits that and sits apart from recent episodes.
+
 ## 2026-12-30
 
 - **短影音 Short** · [藏起拒絕鈕，拒絕的人少了近七成 / Hide the Reject Button and Far Fewer People Reject](https://youtube.com/shorts/tdDxpI9voQ0)
