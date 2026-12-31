@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-30T08:26:29+00:00",
+ "collected_at": "2026-12-31T08:29:04+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 6,
-   "viewCount": 6675,
-   "videoCount": 99
+   "viewCount": 6686,
+   "videoCount": 100
   }
  },
  "notes": [
@@ -3934,7 +3934,7 @@
    "paper": "Resume optimization with large language models disrupts candidate rankings in recruitment",
    "created": "2026-12-07T06:10:33+00:00",
    "metrics": {
-    "views": 236,
+    "views": 237,
     "likes": 1,
     "comments": 1,
     "duration": "PT1M1S",
@@ -4254,15 +4254,15 @@
    "paper": "Asymmetric rise in AI use during reviewer-author exchanges and shifts in peer review content and diversity",
    "created": "2026-12-13T06:08:53+00:00",
    "metrics": {
-    "views": 352,
+    "views": 353,
     "likes": 3,
     "comments": 1,
     "duration": "PT1M5S",
     "privacy": "public",
     "published": "2026-12-13T11:04:00Z",
-    "estimatedMinutesWatched": 186,
-    "averageViewDuration": 75,
-    "averageViewPercentage": 115.48,
+    "estimatedMinutesWatched": 187,
+    "averageViewDuration": 74,
+    "averageViewPercentage": 115.34,
     "shares": 1,
     "subscribersGained": 1
    }
@@ -4604,12 +4604,17 @@
    "paper": "The Impact of US Age Verification Laws on Adult Content Consumption",
    "created": "2026-12-28T16:07:54+00:00",
    "metrics": {
-    "views": 21,
+    "views": 20,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M16S",
     "privacy": "public",
-    "published": "2026-12-28T21:21:43Z"
+    "published": "2026-12-28T21:21:43Z",
+    "estimatedMinutesWatched": 1,
+    "averageViewDuration": 12,
+    "averageViewPercentage": 16.31,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4624,12 +4629,17 @@
    "paper": "What Happens to Achievement Rates When Games Join PlayStation Plus or Xbox Game Pass?",
    "created": "2026-12-26T06:10:12+00:00",
    "metrics": {
-    "views": 68,
+    "views": 71,
     "likes": 2,
     "comments": 1,
     "duration": "PT1M12S",
     "privacy": "public",
-    "published": "2026-12-28T21:22:06Z"
+    "published": "2026-12-28T21:22:06Z",
+    "estimatedMinutesWatched": 19,
+    "averageViewDuration": 33,
+    "averageViewPercentage": 45.89,
+    "shares": 1,
+    "subscribersGained": 0
    }
   },
   {
@@ -4644,12 +4654,32 @@
    "paper": "Pushes in a Burst Share Their Clicks: Randomized Evidence from a Notification Filter",
    "created": "2026-12-29T16:17:54+00:00",
    "metrics": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 1,
     "duration": "PT58S",
     "privacy": "public",
     "published": "2026-12-29T18:30:21Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261230-designing-consent-choice-architecture-an",
+   "title": "Hide the Reject Button and Far Fewer People Reject",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "youtube",
+   "id": "tdDxpI9voQ0",
+   "url": "https://youtube.com/shorts/tdDxpI9voQ0",
+   "paper": "Designing Consent: Choice Architecture and Consumer Welfare in Data Sharing",
+   "created": "2026-12-30T16:58:37+00:00",
+   "metrics": {
+    "views": 9,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT58S",
+    "privacy": "public",
+    "published": "2026-12-30T18:16:31Z"
    }
   },
   {

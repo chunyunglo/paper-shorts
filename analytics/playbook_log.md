@@ -71,3 +71,9 @@
 **上次變更的檢討：** 變更紀錄裡沒有正在評估的 playbook 變更，前幾次都決定不改。script_format 的 A/B 測試已經可以解鎖。YouTube 上 answer_first 仍明顯領先：第 3 天 34 對 16（n=18），第 7 天 47 對 24（n=16）。不過 Instagram 自 12-07 後沒有發文，Instagram 和 Threads 也都沒有回傳 insights，這兩個平台的數字停在舊資料。舊資料裡 answer_first 在 Instagram 略輸（第 7 天 89 對 93，只有 n=6），Threads 只差個位數（4.5 對 6），三個平台沒有共同的贏家，所以繼續 alternate。自評的建議多半在 playbook 之外，例如上架檢查、開頭句對照、恢復 follow-up 和股市系列，沒有數字明確指向要改哪個欄位，因此本週不改。
 
 - 本週不改。
+
+## 2026-12-31
+
+**上次變更的檢討：** 變更紀錄裡沒有正在評估的 playbook 變更，前幾次都決定不改。script_format 的 A/B 測試已可解鎖。YouTube 上 answer_first 仍領先：第 3 天 34 對 17.5（n=18），第 7 天 42 對 24（n=17）。不過第 7 天的差距比 12-28 的 47 對 24 略為縮小。Instagram 自 12-07 後沒有發文，Instagram 和 Threads 也都沒有回傳 insights，所以這兩個平台的數字停在舊資料。舊資料裡 answer_first 在 Instagram 略輸（第 7 天 89 對 93，n=6），在 Threads 只差個位數（4.5 對 6）。三個平台沒有共同的贏家，所以繼續 alternate，本週不改。
+
+- 本週不改。
