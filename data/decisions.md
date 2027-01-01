@@ -5,6 +5,13 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2027-01-01
+
+- **短影音 Short** · [AI說你對，比誇你更讓人不想和好？ / AI Agreeing With You Hurts More Than Praise](https://youtube.com/shorts/ETrnJXZTQuc)
+  - 論文 Paper: [Praise Is More Obvious, Agreement Is More Harmful: Two Forms of AI Sycophancy Have Different Consequences](https://arxiv.org/abs/2612.49626) (arXiv cs.HC)
+  - 為什麼 Why: A preregistered experiment that separates AI praise from AI agreement shows they have different consequences, a surprising and relatable finding about how people react to chatbots that fits a 3-4 step visual explanation. Signals: Notes say AI-in-daily-life topics have done well on this channel, but AI and non-AI topics are roughly tied in views, so a recognizable everyday chatbot behavior was chosen on paper quality, and the channel's Taiwanese viewers use chatbots daily.
+  - 時事 News hook: Changing one word flips AI detector Pangram's verdict from 100 percent AI to fully human (The Decoder). The AI detector story and the sycophancy paper both deal with how people judge and trust AI output, though the link is loose.
+
 ## 2026-12-31
 
 - **短影音 Short** · [AI給你選項，你都選第一個嗎？ / When AI Offers Options, Do You Just Pick the First?](https://youtube.com/shorts/ht-1K0VLXEg)
