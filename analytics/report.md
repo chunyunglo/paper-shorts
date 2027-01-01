@@ -1,24 +1,24 @@
 # Channel analytics 頻道數據
 
-Updated 2026-12-31T08:29:04+00:00
+Updated 2027-01-01T08:50:33+00:00
 
 ```
-Collected 2026-12-31T08:29:04+00:00
-YouTube channel: 6 subscribers, 6686 total views, 100 videos
+Collected 2027-01-01T08:50:33+00:00
+YouTube channel: 6 subscribers, 6763 total views, 101 videos
 Note: instagram: no insights returned (token may lack the insights permission)
 Note: threads: no insights returned (token may lack the insights permission)
 Note: every short and talk show has one comment from us (the paper citation), and our replies to viewers count too, so comment counts overstate viewer comments; likes may include our own.
 
-short on youtube: 99 posts, average 68 views
+short on youtube: 100 posts, average 68 views
   by language: zh 94, en 17, pt 10
   - 824 views, 6 likes, 1 comments, avg watched 91%, +0 subs | zh | I Ask AI First. Do Forums Still Get Questions?
   - 387 views, 0 likes, 1 comments, avg watched 36%, +1 subs | zh | Talking Someone Out of a Conspiracy: Facts or Feelings?
   - 353 views, 3 likes, 1 comments, avg watched 115%, +1 subs | zh | When Reviewers Use AI: More Questions, Less Variety
   - 323 views, 0 likes, 0 comments, avg watched 59%, +0 subs | zh | Higher Speeding Fines: Would You Actually Slow Down?
   - 303 views, 2 likes, 1 comments, avg watched 36%, +0 subs | zh | Same Kinds of Celebrities, Different Names Worldwide
-  - 1 views, 0 likes, 1 comments | zh | Back-to-Back Alerts Compete for the Same Taps
   - 0 views, 0 likes, 1 comments | zh | It's Packed. Why Do You Still Take That Train?
   - 0 views, 0 likes, 1 comments, avg watched 0%, +0 subs | zh | ChatGPT-Style Words Rose Unevenly Across Q&A Sites
+  - 0 views, 0 likes, 1 comments, avg watched 0%, +0 subs | zh | Back-to-Back Alerts Compete for the Same Taps
 
 podcast on youtube: 1 posts, average 4 views
   - 4 views, 1 likes, 0 comments, avg watched 10%, +0 subs | en | AI Helped With Homework. Did It Help on the Exam?
@@ -26,46 +26,44 @@ podcast on youtube: 1 posts, average 4 views
 
 ## Strategy 經營策略 (written by Claude)
 
-Written 2026-12-25
+Written 2027-01-01
 
-- YouTube 短片 94 支、平均 70 次，但分佈極不平均：最高的「I Ask AI First. Do Forums Still Get Questions?」有 824 次、91% 看完，前 8 支都在 235–824 之間，而「Does Telling a Story Make People Agree With You?」只有 1 次、8% 看完，另有兩支 0 次，平均值被少數幾支撐起來。
-- 語言差距明顯：zh 平均 100 次，en 17 次，pt 10 次；目前的觀看幾乎都來自中文短片。
-- 看完率在破百的影片裡差異很大：審稿 115%、論壇 91%、AI 換版本 68%，陰謀論 36%、名人 36%、猜數字 37%。陰謀論那支雖有 387 次，看完率卻偏低，不過樣本只有 8 支，不能當規則。
-- 「It's Packed. Why Do You Still Take That Train?」和「ChatGPT-Style Words Rose Unevenly Across Q&A Sites」在 youtube/zh 仍是 0 次，比較像上架或分發問題，不像題材問題；上架檢查到現在還沒有任何紀錄。
-- talk show 只有 1 集，4 次觀看、10% 看完、+0 訂閱；頻道 6 位訂閱者、總觀看 6554 次，訂閱轉換仍接近零（單支最多 +1）。
-- Instagram 和 Threads 這次沒有回傳 insights，社群貼文和股市系列沒有任何新數字可以判斷。
+- 頻道目前 6 位訂閱、101 支影片、總觀看 6763；shorts 共 100 支，平均 68 次。所有帶來訂閱的只有兩支：「Talking Someone Out of a Conspiracy」387 次 +1，「When Reviewers Use AI」353 次 +1。觀看和訂閱的轉換都非常薄。
+- 前 8 名都在 235 到 824 次之間，AI 題和非 AI 題各占一半。AI 題是論壇 824、審稿 353、履歷 237、AI 換版本 235；非 AI 題是陰謀論 387、超速罰款 323、名人 303、從眾答案 276。依這份清單，看不出哪一類明顯勝出。
+- 有 3 支 zh 短片是 0 次：「It's Packed. Why Do You Still Take That Train?」、「ChatGPT-Style Words Rose Unevenly Across Q&A Sites」、「Back-to-Back Alerts Compete for the Same Taps」。其中東京通勤和 ChatGPT-Style Words 在 instagram/zh 曾有 1795 和 559 次，所以 youtube 上的 0 次很可能是上架或分發問題，不是題材問題。未登入檢查至今仍沒有紀錄。
+- 觀看破百的短片中，看完率差距很大：審稿 115%、論壇 91%、AI 換版本 68%、超速 59%，陰謀論、名人和從眾答案則只有 36% 到 37%。陰謀論那支看完率雖然低，卻仍帶來 1 位訂閱，可見看完率和訂閱之間沒有簡單的對應關係。
+- 各語言的平均觀看是 zh 94、en 17、pt 10。pt 是首次出現在數據裡，目前沒有逐支明細可以判斷。實際上仍只有 youtube/zh 在帶動觀看。
+- talk show 唯一一集「AI Helped With Homework. Did It Help on the Exam?」只有 4 次、10% 看完，沒有新數據。
 
-**短片：** 繼續以中文短片為主，延續 AI 題與非 AI 日常題交替。前段班多半是「人改用 AI 之後行為怎麼變」（論壇 824、審稿 350、履歷 235、換版本 235）和貼近日常的決策題（超速罰款 323），但 AI 題和非 AI 題的中位數差距不大，不要只做 AI 題。標題問句與陳述句都可以用，前提是忠於論文結論。開頭句的「你」與第三人稱對照照計畫跑 4 支，並記錄第 3 天和第 10 天的數字。凡是第 3 天低於 15 次的影片（例如講故事那支 1 次），先用未登入帳號檢查上架狀態再討論題材；英文和 pt 版本不要增加產能。
+**短片：** 下週規劃前，先用未登入帳號檢查上面 3 支 0 次的影片，以及檢討中列出的低觀看短片，結果寫進紀錄；查出有上架問題的影片不計入任何判斷。題材繼續讓「人改用 AI 取代求助或判斷」和非 AI 日常決策題（超速罰款、陰謀論、從眾這類）交替，兩類在前 8 名各占 4 支。標題可以問句和陳述句並用，但要忠於論文結論，不誇大效果。1 月上片前先把 4 支題材相近的短片分組：兩支開頭用「你」、兩支用第三人稱，記錄第 3 天和第 10 天的 youtube/zh 觀看與看完率，再和當週滾動中位數（目前約 70）比較。
 
-**Podcast：** talk show 維持正式暫停，不排進每週規劃；唯一一集只有 4 次、10% 看完，沒有理由投入。如果之後真的排出產能，建議直接挑短片已驗證的論文（例如論壇 824、審稿 350 那兩篇），由 Kai 和 Anne 討論，並縮短長度、把結論放在開頭，再看看完率有沒有改善。
+**Podcast：** talk show 維持正式暫停，不排進每週規劃。唯一一集只有 4 次、10% 看完，資料不足以判斷題材或格式。若日後有產能重啟，優先挑 shorts 已驗證過的論文延伸討論，例如論壇 824 次、審稿 353 次那一類「AI 取代人工判斷」的題目。也可以先試把單集剪短，或從 Kai 和 Anne 的精華片段剪成 short 導流，不要直接恢復完整長集。
 
-**免費貼文：** Instagram 和 Threads 目前沒有 insights，無法評估。本週先修好權限，只替第 3 天破百的短片寫中文 Threads follow-up。股市系列要明確二選一：恢復並只選讀者自己交易行為的研究，或者在紀錄裡寫下正式暫停的原因。
-
-_YouTube 短片雖有 94 支，真正破百的只有約 8 支，talk show 只有 1 集，社群和股市系列沒有新數據，所以以上都只是方向性的參考，不能當成確定的趨勢。_
+_每支短片只有幾十到幾百次觀看，又遇上年底假期和疑似上架問題，而且 Instagram 與 Threads 沒有 insights 數據，以上都只能當方向參考，不能當成穩定趨勢。_
 
 
 ## Self-review 自我檢討 (past decisions vs. results)
 
-Written 2026-12-25
+Written 2027-01-01
 
-**過去的策略有用嗎？** 12-18 的建議裡，實際執行的只有三項：短片題材交替 AI 與非 AI（12-18 到 12-24 共 7 支，AI 題 3 支、非 AI 題 4 支，交替得很確實）、talk show 維持暫停，以及標題同時使用問句與陳述句。其餘都沒有執行：中文 Threads follow-up 自 12-11 後一則都沒有，這是第三次建議恢復卻沒做；股市系列自 12-08 起停發，午間產業前沿也沒有恢復；Instagram 自 12-07 後沒有任何發文，所以英文版試行其實沒有跑；論壇第二角度貼文、未登入上架檢查、第 3 天和第 10 天的標題紀錄也都沒有。交替執行的這一週，已滿數天的 5 支裡，骰子 202、酸成就 129 高於整體，但日本大學生 13、eBay 殺價 33、講故事 1 偏低，表現明顯比前一週分散。單一週、每類只有兩三支，看不出交替本身有沒有幫助，而且講故事那支的 1 次很可能是上架問題，不是題材問題。
+**過去的策略有用嗎？** 12-25 的建議中，有執行的是題材交替（12-25 到 12-31 共 6 支：AI 題 2 支、非 AI 題 4 支，略偏非 AI）、talk show 維持暫停，以及問句與陳述句標題並用。開頭句用「你」和用第三人稱的短片也都有，但沒有事先分組，也沒有第 3 天和第 10 天的紀錄，所以不算對照。沒有執行的是：未登入上架檢查（已提第八次，仍無紀錄）、股市系列的二選一，以及免費貼文暫停原因的紀錄；Threads follow-up 因為沒有任何一支在第 3 天破百，所以一則也沒寫。已滿 3 天的 12-21 到 12-28 短片，中位數只有約 21 次，遠低於 12-12 到 12-20 的約 200 次，但這段時間剛好遇上年底假期，也有疑似上架問題（通知那支上片 3 天仍是 0 次），無法歸因到任何策略，現在判斷還太早。
 
 **檢討心得：**
-- [talk_show, high, kept] talk show 維持正式暫停，不排進每週規劃；除非有人實際排出產能，否則不再每週提出。（證據：唯一一集只有 youtube/en 約 4 次、10% 看完。12-18 到 12-24 沒有新集，也沒有新數據。）
-- [other, medium, revised] 同一週出現多支異常低的短片時，先用未登入帳號檢查上架狀態並寫進紀錄，再拿它們討論題材；具體做法是把「第 3 天低於 15 次就檢查」列為固定步驟。（證據：12-22「講個故事，別人比較會同意你嗎？」只有 1 次、8% 看完；12-19「日本大學生調查」13 次；12-23「報導說會漲很久」上片兩天只有 3 次，而 12-24 的聯合國那支一天就有 66 次。舊案例「東京通勤」與「ChatGPT-Style Words」的 youtube/zh 仍是 0 次（同片 instagram/zh 有 1795 和 559）。這項已經提了七次，至今沒有任何檢查紀錄。）
-- [other, medium, revised] 「typical（median 60）」的標籤仍然過時；判斷好壞改用已滿 3 天短片的兩週滾動中位數（目前約 166），並且只拿年齡相近的影片互相比較。（證據：12-11 到 12-21 已滿數天的 12 支：1、13、33、96、129、136、197、202、235、276、350、824，中位數約 166。用 60 當基準，12-13 到 12-20 幾乎每支都被標成 above typical。另外，作業從 117 長到 197、AI 換版本從 199 長到 235、選舉假消息從 83 長到 136，可見影片年齡對數字影響很大。）
-- [script, low, revised] 看完率仍只在觀看破百時才拿來判斷；初步看來，開頭句用「你」把觀眾放進情境的短片看完率較高，值得用對照再試一次，不要直接定成規則。（證據：破百的 8 支中，開頭句有「你」的：論壇 91%（有問題，你會先問AI嗎？）、AI換版本 68%、酸成就 73%、骰子 52%。用第三人稱開頭的：作業 36%、選舉假消息 36%。反例有兩個：審稿 115% 是第三人稱陳述，猜數字 37% 則有「你」。小樣本裡看完率很亂，例如講故事 1 次、8%，轉貼 11 次、75%，所以只看破百的影片。）
-- [topic, low, revised] 「人改用 AI 取代求助或人工判斷」這類題目仍值得與非 AI 日常題交替嘗試，但它不保證表現好，學校相關的 AI 題也一樣。（證據：已滿數天的 AI 題：論壇 824、審稿 350、AI換版本 235、作業 197、選舉假消息 136、eBay 殺價 33、日本大學生 13，中位數約 197。非 AI 題：猜數字 276、骰子 202、酸成就 129、新聞亂逛 96、講故事 1，中位數約 129。差距不大，而且很容易被 824 那一支和可能的上架問題左右。日本大學生（學校加 AI）只有 13 次，和「學校 AI 題好做」的說法相反。）
-- [title_and_hook, low, revised] 問句和陳述句標題仍然不能下結論，標題裡有沒有「你」也一樣；要真正比較，必須記錄第 3 天和第 10 天的數字，而且兩種寫法都要忠於論文。（證據：12-12 之後的問句標題：論壇 824、猜數字 276、AI換版本 235、骰子 202、酸成就 129、殺價 33、講故事 1，中位數 202。陳述句標題：審稿 350、作業 197、選舉假消息 136、日本大學生 13，中位數約 166。問句裡沒有「你」的三支（824、276、235）反而比有「你」的四支（202、129、33、1）高。這段期間仍沒有任何第 3 天和第 10 天的紀錄，所以這些都不算對照。）
-- [free_posts, low, revised] 中文 Threads follow-up 已連續三次被建議恢復卻沒有執行；要嘛縮小範圍恢復，例如只替破百的短片寫，要嘛在紀錄裡正式寫下暫停和原因，不要再默默停著。（證據：最後一則 follow-up 是 12-11。12-12 到 12-24 共 13 支短片，其中 8 支破百（例如論壇 824、審稿 350），卻沒有任何延伸貼文。支持 follow-up 的數字都是舊資料（學歷門檻 186、超速 57）。12-18 起 Instagram 和 Threads 都沒有回傳 insights，所以目前無法驗證。）
-- [other, low, revised] 股市系列（含午間產業前沿）兩週前就決定恢復，但實際上沒有恢復；下週要明確二選一：恢復並只選讀者自己交易行為的研究，或者正式記錄暫停。（證據：最後一則是 12-08，午間產業前沿自 11-24 起停發。舊數據顯示讀者自身交易題較高（家戶帳戶 68、台灣散戶 58），抽象題偏低（房價預期 2、Twitter 情緒 1）。目前沒有新數據，也沒有任何暫停理由的紀錄。）
-- [language_and_platform, low, revised] Instagram 英文版的兩週試行實際上沒有跑，不能拿來下結論；在 insights 權限修好、確實有發文之前，不要決定英文版的去留，也不要增加英文產能。（證據：12-07 之後沒有任何 Instagram 發文，12-18 起 insights 沒有回傳數字。上次的對照（en vs zh）：泰勒絲 153 vs 209、履歷 11 vs 145，Dota 是反例 101 vs 17。YouTube 英文版自 11-25 後沒有再出現在紀錄中，週報平均只有 17 次。）
-- [script, low, kept] 用手機 GPS 或平台紀錄的研究，腳本或 follow-up 加一句說明論文怎麼處理資料品質問題；論文沒寫就直接說沒寫。（證據：仍然只有東京上班族碰面那支的一則觀眾留言（問到一人多機或多張 SIM 卡），本期沒有新的觀眾回饋。）
+- [talk_show, high, kept] talk show 維持正式暫停，不排進每週規劃；除非有人實際排出產能，否則不再每週提出。（證據：唯一一集只有 youtube/en 約 4 次、10% 看完；12-25 到 12-31 沒有新集，也沒有新數據。）
+- [other, medium, revised] 把未登入上架檢查列為下週規劃前必須先完成的步驟：第 3 天低於 15 次的短片，沒查過就不拿來討論題材，查出有上架問題的影片也不計入選題判斷。（證據：12-29「通知連環跳，少一則有差嗎？」上片 3 天仍是 0 次；12-22「講個故事」過了 9 天只有 2 次；12-23「報導說會漲很久」3 次；12-19「日本大學生調查」13 次；12-30「藏起拒絕鈕」2 天 11 次。舊案例東京通勤、ChatGPT-Style Words 的 youtube/zh 仍是 0 次（instagram/zh 有 1795 和 559）。這項已提第八次，至今沒有任何檢查紀錄。）
+- [other, medium, revised] 判斷好壞繼續用已滿 3 天短片的兩週滾動中位數，每週重算並寫明數字，只拿年齡相近的影片互相比較；目前基準約 70，不是上週的 166。（證據：12-15 到 12-28 已滿 3 天的 13 支：2、3、13、18、21、33、70、71、128、136、197、203、235，中位數 70。上週同一算法約 166，一週內就差了一倍多，可見固定基準很快過時。系統標籤「median 58」這週反而接近滾動值，但那只是巧合。）
+- [timing, low, new] 12 月下旬到 1 月上旬的觀看普遍偏低，可能和假期或分發變化有關；這段期間的數字先不用來判斷題材或標題好壞，等 1 月中之後的資料再比較。（證據：12-12 到 12-20 已滿數天的 9 支，有 8 支破百（論壇 824、審稿 353、猜數字 276 等）。12-21 到 12-28 的 7 支中位數只有約 21，不論 AI 題（eBay 33、聯合國 70、vibecoding 18）或非 AI 題（講故事 2、能源新聞 3、年齡驗證 21、遊戲成就 71）都偏低。不過其中幾支可能是上架問題，目前只有一段期間，無法分辨原因。）
+- [topic, low, revised] 「人改用 AI 取代求助或人工判斷」的題目和非 AI 日常題繼續交替；AI 題的中位數看起來略高，但幾乎都集中在 12 月中那一週，不能當成穩定優勢。（證據：12-12 到 12-28 已滿數天的 AI 題：824、353、235、197、136、70、33、18、13，中位數 136。非 AI 題：276、203、128、96、71、21、3、2，中位數約 84。AI 題的高數字全部出現在 12-12 到 12-17；12-21 之後兩類都掉到兩位數以下。）
+- [script, low, kept] 看完率仍只在觀看破百時才拿來判斷；開頭句用「你」把觀眾放進情境，可能有助於提高看完率，值得用事先分組的對照再試，不要定成規則。（證據：本週沒有新的破百短片可以補充。舊證據：開頭有「你」的論壇 91%、AI 換版本 68%、酸成就 74%、骰子 52%；第三人稱的作業 36%、選舉假消息 36%。反例是審稿 115%（第三人稱）和猜數字 37%（有「你」）。小樣本的看完率很亂，例如講故事 2 次、16%。）
+- [title_and_hook, low, kept] 問句和陳述句標題仍然不能下結論；要比較，就必須記錄第 3 天和第 10 天的數字，而且兩種寫法都要忠於論文。（證據：12-21 之後的問句標題：遊戲成就 71、eBay 33、年齡驗證 21、vibecoding 18、講故事 2、通知 0；陳述句標題：聯合國 70、能源新聞 3、cookie 11（才 2 天）。兩組都很低，而且和假期、疑似上架問題混在一起。第 3 天和第 10 天的紀錄仍然一筆都沒有。）
+- [free_posts, low, revised] 免費貼文和股市系列比照 talk show 處理：在紀錄裡寫下正式暫停和原因，不再每週提出恢復；想重啟時，Threads follow-up 門檻改用「第 3 天高於滾動中位數」，不要用固定的破百。（證據：中文 Threads follow-up 最後一則是 12-11，Instagram 是 12-07，股市系列是 12-08，午間產業前沿自 11-24 起停發。「第 3 天破百」這週沒有任何一支達到，等於一則都不會寫。支持 follow-up 和散戶交易題的都是舊資料（學歷門檻 186、家戶帳戶 68、台灣散戶 58），而且 12-18 起 insights 沒有回傳，無法驗證。）
+- [language_and_platform, low, kept] 在 insights 權限修好、確實有發文之前，不要決定英文版的去留，也不要增加英文產能；目前實際上只剩 youtube/zh 在運作。（證據：Instagram 英文試行從未真正執行（12-07 後沒有發文）；YouTube 英文版自 11-25 後就沒有出現在紀錄中，週報平均只有 en 17、pt 10，zh 則是 100。舊對照 en vs zh：泰勒絲 153 vs 209、履歷 11 vs 145，Dota 是反例 101 vs 17。）
+- [script, low, kept] 用手機 GPS、網站流量或平台紀錄的研究，腳本或 follow-up 加一句說明論文怎麼處理資料品質問題（例如一人多機、VPN）；論文沒寫就直接說沒寫。（證據：目前仍只有東京上班族碰面那支的一則觀眾留言（問到一人多機或多張 SIM 卡）。12-28 年齡驗證那支涉及 VPN 換站，但觀看只有 21 次，本期沒有新的觀眾回饋。）
 
 **接下來試試：**
-- 上架檢查：本週用未登入帳號檢查「講個故事，別人比較會同意你嗎？」、「日本大學生調查」、「報導說會漲很久」的 youtube/zh，以及東京通勤、ChatGPT-Style Words，把結果寫進紀錄。之後凡是第 3 天低於 15 次的短片都照做，查出上架問題的影片不計入選題判斷。
-- 開頭句對照：接下來 4 支題材相近的短片，兩支開頭用「你」把觀眾放進情境（例如問觀眾自己的習慣），兩支用第三人稱直接講結論，兩種都必須忠於論文、不誇大。記錄第 3 天和第 10 天的 youtube/zh 觀看與看完率，和兩週滾動中位數比較。
-- 免費貼文最小化重啟：先修好 Instagram 和 Threads 的 insights 權限。接下來一週只替第 3 天破百的短片寫中文 Threads follow-up，記錄第 3 天觀看；我們自己的引用留言與回覆不算進留言數。若沒有產能，就在紀錄裡寫一句正式暫停的原因。
+- 本週先做上架檢查：用未登入帳號檢查「通知連環跳，少一則有差嗎？」、「講個故事，別人比較會同意你嗎？」、「報導說會漲很久，預期之後升更多」、「日本大學生調查」、「藏起拒絕鈕」，以及東京通勤、ChatGPT-Style Words 的 youtube/zh，把結果寫進紀錄；查出問題的影片不計入任何題材或標題判斷。
+- 開頭句對照在 1 月上片前就先分組：4 支題材相近的短片，兩支用「你」把觀眾放進情境，兩支用第三人稱直接講結論，都必須忠於論文、不誇大。記錄第 3 天和第 10 天的 youtube/zh 觀看與看完率，和當週的滾動中位數比較；1 月中以前的結果只當參考。
+- 用來分辨是季節還是題材：1 月上旬和 1 月中以後，各挑一篇和論壇、審稿同類（人改用 AI 取代求助或判斷）、方法扎實的論文，看是否回到破百。同時把 Threads follow-up 門檻改成「第 3 天高於滾動中位數」試跑一週，記錄第 3 天觀看，我們自己的引用留言與回覆不算進留言數；若沒有產能，就寫一句正式暫停的原因。
 
 ## Playbook 頻道策略設定 (changed by the weekly review)
 
@@ -109,6 +107,7 @@ Written 2026-12-25
 | short | youtube | zh | 110 | 0 | 1 | [Can an AI Chat Cool Conspiracy Theories as They Spread?](https://youtube.com/shorts/REVfJB0z25o) |
 | short | youtube | zh | 108 | 0 | 0 | [Chat With AI Before You Argue? The Debate Got Better](https://youtube.com/shorts/LQQu8Wod-wA) |
 | short | youtube | zh | 96 | 0 | 1 | [News Hoppers Narrowed More Than News Returners](https://youtube.com/shorts/dIZEEq7Yxr4) |
+| short | youtube | zh | 90 | 0 | 1 | [When AI Offers Options, Do You Just Pick the First?](https://youtube.com/shorts/ht-1K0VLXEg) |
 | short | youtube | en | 88 | 0 | 1 | [Talking Someone Out of a Conspiracy: Facts or Feelings?](https://youtube.com/shorts/dBHNZqPBrDY) |
 | short | youtube | en | 86 | 1 | 1 | [Skating Judges: Taste or Strategy?](https://youtube.com/shorts/K3-GSDT_iFA) |
 | short | youtube | zh | 78 | 0 | 1 | [Do You Trust the CDC? It Tracked Who Wore Masks](https://youtube.com/shorts/RX7_DlP9JNA) |
@@ -149,8 +148,8 @@ Written 2026-12-25
 | short | youtube | zh | 22 | 0 | 1 | [People Prefer AI Advice, But Donations Didn't Change](https://youtube.com/shorts/gDJVKOM4Hkc) |
 | short | youtube | pt | 21 | 0 | 0 | [Jobs Dropped the Degree. So Who Got Hired?](https://youtube.com/shorts/I5rjoNK0K8g) |
 | short | youtube | en | 21 | 0 | 1 | [People Prefer AI Advice, But Donations Didn't Change](https://youtube.com/shorts/wNIXWmVJiuk) |
+| short | youtube | zh | 21 | 0 | 1 | [Age Checks on Adult Sites: Do People Verify or Switch?](https://youtube.com/shorts/pdGQGCrHRQo) |
 | short | youtube | zh | 20 | 0 | 1 | [Do Early Fans Abandon a Band When It Blows Up?](https://youtube.com/shorts/TzB7K2sWbP8) |
-| short | youtube | zh | 20 | 0 | 1 | [Age Checks on Adult Sites: Do People Verify or Switch?](https://youtube.com/shorts/pdGQGCrHRQo) |
 | short | youtube | en | 18 | 0 | 0 | [AI at Work Didn't Isolate People. It Rewired Their Teams](https://youtube.com/shorts/9MExpUEuD7o) |
 | short | youtube | en | 18 | 0 | 0 | [Higher Speeding Fines: Would You Actually Slow Down?](https://youtube.com/shorts/JkrFUJU1lTQ) |
 | short | youtube | zh | 18 | 0 | 1 | [Who's Behind the Praise for AI Tools on r/vibecoding?](https://youtube.com/shorts/ssnhUyD3DIY) |
@@ -164,9 +163,9 @@ Written 2026-12-25
 | short | youtube | zh | 13 | 0 | 1 | [Japan: Trusting AI More Linked to Handing It In Unedited](https://youtube.com/shorts/hNr471qvm4s) |
 | short | youtube | en | 12 | 0 | 0 | [Your Favorite Picture: Are You Sure a Human Made It?](https://youtube.com/shorts/Mqje8Ha4bv8) |
 | short | youtube | zh | 12 | 0 | 1 | [On a New Platform, Can a Computer Still Guess Who Reposts?](https://youtube.com/shorts/v33tfEUQYFI) |
+| short | youtube | zh | 11 | 0 | 1 | [Hide the Reject Button and Far Fewer People Reject](https://youtube.com/shorts/tdDxpI9voQ0) |
 | short | youtube | en | 10 | 0 | 0 | [Could a Heat Wave Change Your Vote?](https://youtube.com/shorts/dSoqOfinKmw) |
 | short | youtube | en | 10 | 0 | 1 | [Quit AI for Two Weeks: Less Lonely?](https://youtube.com/shorts/SzaJxq_HGQg) |
-| short | youtube | zh | 9 | 0 | 1 | [Hide the Reject Button and Far Fewer People Reject](https://youtube.com/shorts/tdDxpI9voQ0) |
 | short | youtube | en | 8 | 0 | 0 | [Asking AI Before a Doctor Visit: Does It Help?](https://youtube.com/shorts/QyuzKp_UWgQ) |
 | short | youtube | en | 7 | 0 | 0 | [Near Cram Schools: Paying for Now or Betting on Later?](https://youtube.com/shorts/jUkMRmeQZaQ) |
 | short | youtube | en | 7 | 0 | 1 | [Ask AI Who to Vote For? Helpful, but Biased](https://youtube.com/shorts/FJ8h6qcuHi4) |
@@ -186,6 +185,6 @@ Written 2026-12-25
 | short | youtube | en | 1 | 0 | 0 | [Caught Using Slave Labor: Do Ranches Really Stop?](https://youtube.com/shorts/l6unhYxCxGw) |
 | short | youtube | en | 1 | 0 | 0 | [You vs. the Algorithm: Who Knows Your Taste Better?](https://youtube.com/shorts/3GkKhtr082Q) |
 | short | youtube | en | 1 | 0 | 1 | [Same Groceries, Different Combos: A Health Clue](https://youtube.com/shorts/THHE0wMWU1M) |
-| short | youtube | zh | 1 | 0 | 1 | [Back-to-Back Alerts Compete for the Same Taps](https://youtube.com/shorts/9CuAAvY_HkY) |
 | short | youtube | zh | 0 | 0 | 1 | [It's Packed. Why Do You Still Take That Train?](https://youtube.com/shorts/FzQa6ofOyII) |
 | short | youtube | zh | 0 | 0 | 1 | [ChatGPT-Style Words Rose Unevenly Across Q&A Sites](https://youtube.com/shorts/hdFiqU1_80M) |
+| short | youtube | zh | 0 | 0 | 1 | [Back-to-Back Alerts Compete for the Same Taps](https://youtube.com/shorts/9CuAAvY_HkY) |

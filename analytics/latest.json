@@ -1,10 +1,10 @@
 {
- "collected_at": "2026-12-31T08:29:04+00:00",
+ "collected_at": "2027-01-01T08:50:33+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 6,
-   "viewCount": 6686,
-   "videoCount": 100
+   "viewCount": 6763,
+   "videoCount": 101
   }
  },
  "notes": [
@@ -4604,15 +4604,15 @@
    "paper": "The Impact of US Age Verification Laws on Adult Content Consumption",
    "created": "2026-12-28T16:07:54+00:00",
    "metrics": {
-    "views": 20,
+    "views": 21,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M16S",
     "privacy": "public",
     "published": "2026-12-28T21:21:43Z",
-    "estimatedMinutesWatched": 1,
-    "averageViewDuration": 12,
-    "averageViewPercentage": 16.31,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 14,
+    "averageViewPercentage": 19.69,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4654,12 +4654,17 @@
    "paper": "Pushes in a Burst Share Their Clicks: Randomized Evidence from a Notification Filter",
    "created": "2026-12-29T16:17:54+00:00",
    "metrics": {
-    "views": 1,
+    "views": 0,
     "likes": 0,
     "comments": 1,
     "duration": "PT58S",
     "privacy": "public",
-    "published": "2026-12-29T18:30:21Z"
+    "published": "2026-12-29T18:30:21Z",
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 0,
+    "averageViewPercentage": 0,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4674,12 +4679,32 @@
    "paper": "Designing Consent: Choice Architecture and Consumer Welfare in Data Sharing",
    "created": "2026-12-30T16:58:37+00:00",
    "metrics": {
-    "views": 9,
+    "views": 11,
     "likes": 0,
     "comments": 1,
     "duration": "PT58S",
     "privacy": "public",
     "published": "2026-12-30T18:16:31Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20261231-asking-or-confirming-how-people-and-simu",
+   "title": "When AI Offers Options, Do You Just Pick the First?",
+   "lang": "zh",
+   "format": "classic",
+   "platform": "youtube",
+   "id": "ht-1K0VLXEg",
+   "url": "https://youtube.com/shorts/ht-1K0VLXEg",
+   "paper": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+   "created": "2026-12-31T17:07:59+00:00",
+   "metrics": {
+    "views": 90,
+    "likes": 0,
+    "comments": 1,
+    "duration": "PT58S",
+    "privacy": "public",
+    "published": "2026-12-31T18:24:06Z"
    }
   },
   {
