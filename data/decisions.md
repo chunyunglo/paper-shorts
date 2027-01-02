@@ -5,6 +5,12 @@ Rebuilt after every post from data/*.json: why each post went out. Newest first.
 Weekly strategy notes: `analytics/strategy_log.md` on the `state` branch; the weekly self-review of these decisions against their results: `analytics/lessons.md` (history in `lessons_log.md`).
 
 
+## 2027-01-02
+
+- **短影音 Short** · [想請AI改政府，少公文還是要公正？ / Fix Government With AI: Less Red Tape or Less Corruption?](https://youtube.com/shorts/1Hrk6qfLHVg)
+  - 論文 Paper: [Using AI to deal with the state: paperwork, corruption, and what people want kept human](https://arxiv.org/abs/2612.49847) (arXiv econ.GN)
+  - 為什麼 Why: A large-scale analysis of 187,098 AI-led interviews across 81 countries shows what people ask AI to do when dealing with government paperwork and what they want kept human, which is relatable and explainable in 3-4 steps. Signals: Notes favor AI-in-daily-life topics that viewers recognize, and the playbook favors daily-life relevance; this paper is a relatable cross-country text analysis and not too close to the recent diplomacy episode.
+
 ## 2027-01-01
 
 - **短影音 Short** · [AI說你對，比誇你更讓人不想和好？ / AI Agreeing With You Hurts More Than Praise](https://youtube.com/shorts/ETrnJXZTQuc)

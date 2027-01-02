@@ -23190,5 +23190,350 @@
       "region": "tech",
       "link": "The AI detector story and the sycophancy paper both deal with how people judge and trust AI output, though the link is loose."
     }
+  },
+  {
+    "episode": "20270102-using-ai-to-deal-with-the-state-paperwor",
+    "created": "2027-01-02T16:09:07+00:00",
+    "paper": {
+      "id": "arxiv:2612.49847",
+      "title": "Using AI to deal with the state: paperwork, corruption, and what people want kept human",
+      "abstract": "People bring AI assistants to help them deal with the state, and many hold views on what AI should change in government. We examine both in 187,098 public interviews that an AI interviewer held with users of Claude, an AI assistant, in late 2026. We use the tags released with the interviews and three country measures in 81 countries: compliance burden (the time and procedures that official requirements take), online public services, and control of corruption. Six tests were specified before any model was run. Several findings go against or qualify two expectations from earlier research. On one view, red tape creates openings for bribery, so people who want less red tape should also want less corruption. Wishes for less red tape (friction wishes) and wishes for less corruption or less concentrated power (integrity wishes) rarely come together. Among interviews with a wish about government, an integrity wish is present in 13.0% of those with a friction wish and in 28.2% of those without. Among interviews with either kind of wish, the share with an integrity wish decreases by 5.8 percentage points when control of corruption increases by one standard deviation. In an exploratory analysis among interviews with a wish about government, the share with a wish for less corruption decreases by 4.7 points when control of corruption increases by one standard deviation, and the share with a friction wish shows no clear association. On another view, people seek help where the state asks more of them, so AI should be used most where official procedures are heaviest. We find that 8.1% of interviews report using AI for official paperwork, and this share increases with compliance burden only where online public services are strong. \"AI for government\" is therefore not one demand, and the pattern of use fits an assistant that adds to online public services, not one that stands in for them.",
+      "authors": [
+        "Yingda Lu"
+      ],
+      "venue": "arXiv econ.GN",
+      "url": "https://arxiv.org/abs/2612.49847",
+      "pdf_url": "https://arxiv.org/pdf/2612.49847v1",
+      "doi": null,
+      "published": "2026-12-31",
+      "source": "arxiv"
+    },
+    "script": {
+      "core_question_zh": "想請AI改政府，是嫌公文煩，還是怕貪污？",
+      "answer_zh": "想少點公文和想少點貪污，是兩種不同的心願。",
+      "title_zh": "想請AI改政府，少公文還是要公正？",
+      "title_en": "Fix Government With AI: Less Red Tape or Less Corruption?",
+      "paper_title_zh": "用AI與政府打交道：文書、貪腐，以及人們希望留給人類的事",
+      "scenes": [
+        {
+          "visual": "hook",
+          "heading_zh": "你的心願",
+          "heading_en": "YOUR WISH",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "公文還是貪污",
+          "big_text_en": "Red tape or bribes?",
+          "lines": [
+            {
+              "zh": "想請AI改政府，你最想改什麼？",
+              "en": "If AI could fix government, what would you fix?"
+            },
+            {
+              "zh": "十幾萬AI用戶受訪，想少公文的人，也想要公正嗎？",
+              "en": "100,000+ AI users were asked. Do red-tape wishers want fairness too?"
+            }
+          ]
+        },
+        {
+          "visual": "paper",
+          "heading_zh": "論文",
+          "heading_en": "THE PAPER",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "美國一位大學教授的研究，用的是公開訪談。",
+              "en": "A US professor studied these public interviews."
+            }
+          ]
+        },
+        {
+          "visual": "chat",
+          "heading_zh": "資料",
+          "heading_en": "THE DATA",
+          "labels": [
+            "想改什麼？",
+            "少點公文",
+            "少點貪污"
+          ],
+          "labels_en": [
+            "What to change?",
+            "Less paperwork",
+            "Less bribery"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "這批訪談：一家AI公司請AI訪問自家用戶。",
+              "en": "These are interviews an AI company's AI held with its own users."
+            },
+            {
+              "zh": "訪談有九題，其中一題問：想請AI改變什麼？",
+              "en": "Nine main questions each. One: what would you like AI to change?"
+            },
+            {
+              "zh": "公司替每份回答貼上標籤，作者再用標籤歸類。",
+              "en": "The company tagged answers; the author grouped wishes by tag."
+            }
+          ]
+        },
+        {
+          "visual": "icons",
+          "heading_zh": "兩種心願",
+          "heading_en": "TWO WISHES",
+          "labels": [
+            "少點公文",
+            "要公正"
+          ],
+          "labels_en": [
+            "Less red tape",
+            "Fairness wish"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "作者把想改政府的回答，分成兩種。",
+              "en": "The researcher sorted government wishes into two kinds."
+            },
+            {
+              "zh": "想少點公文、服務快一點，算「少麻煩心願」。",
+              "en": "Less paperwork, faster service: the red-tape wish."
+            },
+            {
+              "zh": "想少貪污、少數人獨攬權力，算「公正心願」。",
+              "en": "Less corruption, or less power held by a few: the fairness wish."
+            },
+            {
+              "zh": "那想少點麻煩的人，也會想要公正嗎？",
+              "en": "So: do red-tape wishers also wish for fairer power?"
+            }
+          ]
+        },
+        {
+          "visual": "contrast",
+          "heading_zh": "發現",
+          "heading_en": "THE FINDING",
+          "labels": [
+            "提到省麻煩",
+            "沒提到"
+          ],
+          "labels_en": [
+            "Red-tape wish",
+            "No such wish"
+          ],
+          "values": [
+            13.0,
+            28.2
+          ],
+          "big_text": "13% vs 28%",
+          "big_text_en": "13% vs 28%",
+          "lines": [
+            {
+              "zh": "經濟學家說，公文越多，越容易有人收紅包。",
+              "en": "Many economists say heavy red tape invites bribes."
+            },
+            {
+              "zh": "所以照理，想少公文的人，也常想要公正。",
+              "en": "So people wishing for less red tape should also wish for fairer power."
+            },
+            {
+              "zh": "談政府的訪談中，想少公文的約13%也想公正。",
+              "en": "Among government wishes, 13% of red-tape wishers wanted fairness too."
+            },
+            {
+              "zh": "沒提少公文的，卻有約28%想要公正。",
+              "en": "Among those without one, about 28% did."
+            }
+          ]
+        },
+        {
+          "visual": "spotlight",
+          "heading_zh": "答案",
+          "heading_en": "THE ANSWER",
+          "labels": [
+            "兩種心願",
+            "省麻煩",
+            "要公正"
+          ],
+          "labels_en": [
+            "Two wishes",
+            "Red tape",
+            "Fairness"
+          ],
+          "values": [],
+          "big_text": "很少一起出現",
+          "big_text_en": "Rarely together",
+          "lines": [
+            {
+              "zh": "也就是說，這兩種心願很少一起出現。",
+              "en": "So these two wishes rarely show up together."
+            },
+            {
+              "zh": "這可能有一部分是記錄方式造成的，但不是全部。",
+              "en": "Part of that may come from how answers were tagged, but not all of it."
+            },
+            {
+              "zh": "所以「請AI改政府」，不是同一個需求。",
+              "en": "\"Use AI for government\" is not one single demand."
+            }
+          ]
+        },
+        {
+          "visual": "crowd",
+          "heading_zh": "注意",
+          "heading_en": "CAVEAT",
+          "labels": [
+            "自願用戶"
+          ],
+          "labels_en": [
+            "Volunteer users"
+          ],
+          "values": [],
+          "big_text": "",
+          "big_text_en": "",
+          "lines": [
+            {
+              "zh": "但受訪的是自願的AI用戶，不能代表整個國家。",
+              "en": "But these were volunteer AI users, not whole countries."
+            },
+            {
+              "zh": "而且這是他們自己說的，再由標籤歸類而來。",
+              "en": "Also, it's what they said, sorted into tags by the company."
+            }
+          ]
+        },
+        {
+          "visual": "takeaway",
+          "heading_zh": "帶走",
+          "heading_en": "TAKEAWAY",
+          "labels": [],
+          "labels_en": [],
+          "values": [],
+          "big_text": "先問哪一種",
+          "big_text_en": "First, which kind?",
+          "lines": [
+            {
+              "zh": "談AI改政府，先分清是少公文，還是要公正。",
+              "en": "Fix government with AI? First: less paperwork, or fairer power?"
+            },
+            {
+              "zh": "留言區有一句自問的話，先收藏。",
+              "en": "There's a question to ask yourself in the comments. Save this."
+            }
+          ]
+        }
+      ],
+      "description_zh": "想請AI改政府，你最想改的是公文太多，還是權力不夠公正？有位美國教授分析了十幾萬份公開的AI訪談，發現談到政府時，提到想少點公文的人，比較少同時提到想少點貪污或權力集中。這些是自願的AI用戶說的話，而且由公司貼標籤分類，不代表整個國家。",
+      "description_en": "If AI could fix government, would you want less paperwork or less corruption? A study of over 100,000 AI-led interviews found that, among answers about government, people who wished for less red tape less often also wished for less corruption or less concentrated power. The two wishes rarely come together, though how answers were tagged may explain part of that. The participants were volunteer AI users and the wishes are tag-based, so this is a pattern, not a cause.",
+      "hashtags": [
+        "AI",
+        "政府",
+        "貪污",
+        "行政流程",
+        "行為解碼",
+        "BehaviorDecoded",
+        "RedTape",
+        "Corruption"
+      ],
+      "keep_zh": "自我檢查：下次聽到「用AI改善政府」，先問自己：這是要讓流程更快，還是要讓權力更透明、更公平？這兩件事常常不是同一個問題。",
+      "keep_en": "Self-check: Next time you hear \"use AI to fix government,\" ask: is this about faster paperwork, or about fairer, more transparent power? They're often different asks.",
+      "share_zh": "總愛抱怨辦事流程的朋友",
+      "share_en": "the friend who always complains about paperwork",
+      "method_summary": "The study is a secondary analysis of 187,098 public interviews in which an AI interviewer (run by Anthropic) asked Claude users nine open questions about how they use AI and what they want from it, including what they would like AI to change and what they would not want changed. The release includes country, language, and tags the publisher attached to each answer. The author built two groupings from those tags: friction wishes (less paperwork, faster or cheaper service, modernized systems, clearer rules) and integrity wishes (less corruption or less concentrated power), both among interviews with a wish about government. Country measures (compliance burden, online public services, control of corruption) covered 81 countries. Six tests were specified before any model was run. The headline result for this video: among interviews with a government wish, an integrity wish appeared in 13.0% of those with a friction wish and 28.2% of those without, so the two kinds of wish rarely come together. This contradicts the view that red tape creates openings for bribery, so people who want less of one should want less of the other. The gap was larger than for an unrelated wish (health and science), although tag competition plausibly explains part of the gap. Separately, the share with an integrity wish was lower where control of corruption was higher (5.8 points lower per standard deviation). The paper concludes that AI for government is not one demand.",
+      "limitations": "All results are associations among Claude users who chose to be interviewed and publish, so they do not describe national populations. Wishes are built from tags assigned by the interview publisher, and the tag lists are not linked, so a friction tag may refer to another part of life. Tags in the same list may compete, which could explain part of the gap between friction and integrity wishes, though not all of it. Interviews are self-reports, and the interviewer was made by the company behind the product. No estimate is causal.",
+      "pt": null,
+      "zh_lines": [
+        [
+          "想請AI改政府，你先改什麼？",
+          "十幾萬AI用戶被問過，想少公文的人也想要公正嗎？"
+        ],
+        [
+          "美國一位教授，分析了這批公開訪談。"
+        ],
+        [
+          "這是AI公司請AI，訪問自家用戶的紀錄。",
+          "每場有九個主要問題，其中一題問想改變什麼。",
+          "公司替答案貼標籤，作者再按標籤把心願分組。"
+        ],
+        [
+          "作者把對政府的心願分成兩類。",
+          "少點公文、服務更快這類，叫「省麻煩」心願。",
+          "少點貪污，或少數人獨攬權力，叫「要公正」心願。",
+          "想省麻煩的人，也會想要公正嗎？"
+        ],
+        [
+          "經濟學家說，手續越繁，越容易有人收紅包。",
+          "那想省麻煩的人，照理也會想要公正。",
+          "談到政府的訪談裡，提到省麻煩的，",
+          "約13%也提到公正；沒提到的，約28%。"
+        ],
+        [
+          "所以這兩種心願，很少一起出現。",
+          "部分原因可能是標籤的分法，但不是全部。",
+          "「用AI改政府」，不是同一個需求。"
+        ],
+        [
+          "不過受訪的是自願的AI用戶，不代表整個國家。",
+          "而且這是他們說的，還由公司貼標籤分類。"
+        ],
+        [
+          "想請AI改政府？先問問自己：",
+          "我要的是少點公文，還是更公正？",
+          "自我檢查放在留言，記得存起來。"
+        ]
+      ],
+      "icons": [
+        [],
+        [],
+        [
+          "help-circle",
+          "file-text",
+          "cash"
+        ],
+        [
+          "file-text",
+          "scale"
+        ],
+        [
+          "file-text",
+          "scale"
+        ],
+        [
+          "users",
+          "file-text",
+          "scale"
+        ],
+        [
+          "users"
+        ],
+        []
+      ]
+    },
+    "videos": {
+      "zh": {
+        "file": "video_zh.mp4",
+        "duration": 70.16,
+        "cover_offset_ms": 8120,
+        "tts": "gemini Achird"
+      }
+    },
+    "posts": {
+      "zh": {
+        "youtube": {
+          "id": "1Hrk6qfLHVg",
+          "url": "https://youtube.com/shorts/1Hrk6qfLHVg"
+        }
+      }
+    },
+    "video_base_url": "https://github.com/chunyunglo/paper-shorts/releases/download/ep-20270102-using-ai-to-deal-with-the-state-paperwor",
+    "pick_reason": "A large-scale analysis of 187,098 AI-led interviews across 81 countries shows what people ask AI to do when dealing with government paperwork and what they want kept human, which is relatable and explainable in 3-4 steps. Signals: Notes favor AI-in-daily-life topics that viewers recognize, and the playbook favors daily-life relevance; this paper is a relatable cross-country text analysis and not too close to the recent diplomacy episode."
   }
 ]
