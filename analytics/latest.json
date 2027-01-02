@@ -1,10 +1,10 @@
 {
- "collected_at": "2027-01-01T08:50:33+00:00",
+ "collected_at": "2027-01-02T08:17:08+00:00",
  "channel": {
   "youtube": {
    "subscriberCount": 6,
-   "viewCount": 6763,
-   "videoCount": 101
+   "viewCount": 6806,
+   "videoCount": 102
   }
  },
  "notes": [
@@ -4479,15 +4479,15 @@
    "paper": "AI Negotiators on eBay: Market Data versus General Intelligence",
    "created": "2026-12-21T06:11:58+00:00",
    "metrics": {
-    "views": 33,
+    "views": 34,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M10S",
     "privacy": "public",
     "published": "2026-12-21T11:03:37Z",
     "estimatedMinutesWatched": 6,
-    "averageViewDuration": 24,
-    "averageViewPercentage": 35.53,
+    "averageViewDuration": 23,
+    "averageViewPercentage": 33.86,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4604,7 +4604,7 @@
    "paper": "The Impact of US Age Verification Laws on Adult Content Consumption",
    "created": "2026-12-28T16:07:54+00:00",
    "metrics": {
-    "views": 21,
+    "views": 22,
     "likes": 0,
     "comments": 1,
     "duration": "PT1M16S",
@@ -4629,15 +4629,15 @@
    "paper": "What Happens to Achievement Rates When Games Join PlayStation Plus or Xbox Game Pass?",
    "created": "2026-12-26T06:10:12+00:00",
    "metrics": {
-    "views": 71,
+    "views": 68,
     "likes": 2,
     "comments": 1,
     "duration": "PT1M12S",
     "privacy": "public",
     "published": "2026-12-28T21:22:06Z",
-    "estimatedMinutesWatched": 19,
-    "averageViewDuration": 33,
-    "averageViewPercentage": 45.89,
+    "estimatedMinutesWatched": 16,
+    "averageViewDuration": 29,
+    "averageViewPercentage": 41.14,
     "shares": 1,
     "subscribersGained": 0
    }
@@ -4654,15 +4654,15 @@
    "paper": "Pushes in a Burst Share Their Clicks: Randomized Evidence from a Notification Filter",
    "created": "2026-12-29T16:17:54+00:00",
    "metrics": {
-    "views": 0,
+    "views": 1,
     "likes": 0,
     "comments": 1,
     "duration": "PT58S",
     "privacy": "public",
     "published": "2026-12-29T18:30:21Z",
     "estimatedMinutesWatched": 0,
-    "averageViewDuration": 0,
-    "averageViewPercentage": 0,
+    "averageViewDuration": 5,
+    "averageViewPercentage": 10.05,
     "shares": 0,
     "subscribersGained": 0
    }
@@ -4679,12 +4679,17 @@
    "paper": "Designing Consent: Choice Architecture and Consumer Welfare in Data Sharing",
    "created": "2026-12-30T16:58:37+00:00",
    "metrics": {
-    "views": 11,
+    "views": 9,
     "likes": 0,
     "comments": 1,
     "duration": "PT58S",
     "privacy": "public",
-    "published": "2026-12-30T18:16:31Z"
+    "published": "2026-12-30T18:16:31Z",
+    "estimatedMinutesWatched": 0,
+    "averageViewDuration": 10,
+    "averageViewPercentage": 18.28,
+    "shares": 0,
+    "subscribersGained": 0
    }
   },
   {
@@ -4699,12 +4704,32 @@
    "paper": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
    "created": "2026-12-31T17:07:59+00:00",
    "metrics": {
-    "views": 90,
+    "views": 89,
     "likes": 0,
     "comments": 1,
     "duration": "PT58S",
     "privacy": "public",
     "published": "2026-12-31T18:24:06Z"
+   }
+  },
+  {
+   "kind": "short",
+   "episode": "20270101-praise-is-more-obvious-agreement-is-more",
+   "title": "AI Agreeing With You Hurts More Than Praise",
+   "lang": "zh",
+   "format": "answer_first",
+   "platform": "youtube",
+   "id": "ETrnJXZTQuc",
+   "url": "https://youtube.com/shorts/ETrnJXZTQuc",
+   "paper": "Praise Is More Obvious, Agreement Is More Harmful: Two Forms of AI Sycophancy Have Different Consequences",
+   "created": "2027-01-01T16:29:52+00:00",
+   "metrics": {
+    "views": 24,
+    "likes": 2,
+    "comments": 1,
+    "duration": "PT1M15S",
+    "privacy": "public",
+    "published": "2027-01-01T18:43:55Z"
    }
   },
   {

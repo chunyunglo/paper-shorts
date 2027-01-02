@@ -1,24 +1,24 @@
 # Channel analytics 頻道數據
 
-Updated 2027-01-01T08:50:33+00:00
+Updated 2027-01-02T08:17:08+00:00
 
 ```
-Collected 2027-01-01T08:50:33+00:00
-YouTube channel: 6 subscribers, 6763 total views, 101 videos
+Collected 2027-01-02T08:17:08+00:00
+YouTube channel: 6 subscribers, 6806 total views, 102 videos
 Note: instagram: no insights returned (token may lack the insights permission)
 Note: threads: no insights returned (token may lack the insights permission)
 Note: every short and talk show has one comment from us (the paper citation), and our replies to viewers count too, so comment counts overstate viewer comments; likes may include our own.
 
-short on youtube: 100 posts, average 68 views
-  by language: zh 94, en 17, pt 10
+short on youtube: 101 posts, average 67 views
+  by language: zh 93, en 17, pt 10
   - 824 views, 6 likes, 1 comments, avg watched 91%, +0 subs | zh | I Ask AI First. Do Forums Still Get Questions?
   - 387 views, 0 likes, 1 comments, avg watched 36%, +1 subs | zh | Talking Someone Out of a Conspiracy: Facts or Feelings?
   - 353 views, 3 likes, 1 comments, avg watched 115%, +1 subs | zh | When Reviewers Use AI: More Questions, Less Variety
   - 323 views, 0 likes, 0 comments, avg watched 59%, +0 subs | zh | Higher Speeding Fines: Would You Actually Slow Down?
   - 303 views, 2 likes, 1 comments, avg watched 36%, +0 subs | zh | Same Kinds of Celebrities, Different Names Worldwide
+  - 1 views, 0 likes, 1 comments, avg watched 10%, +0 subs | zh | Back-to-Back Alerts Compete for the Same Taps
   - 0 views, 0 likes, 1 comments | zh | It's Packed. Why Do You Still Take That Train?
   - 0 views, 0 likes, 1 comments, avg watched 0%, +0 subs | zh | ChatGPT-Style Words Rose Unevenly Across Q&A Sites
-  - 0 views, 0 likes, 1 comments, avg watched 0%, +0 subs | zh | Back-to-Back Alerts Compete for the Same Taps
 
 podcast on youtube: 1 posts, average 4 views
   - 4 views, 1 likes, 0 comments, avg watched 10%, +0 subs | en | AI Helped With Homework. Did It Help on the Exam?
@@ -107,14 +107,14 @@ Written 2027-01-01
 | short | youtube | zh | 110 | 0 | 1 | [Can an AI Chat Cool Conspiracy Theories as They Spread?](https://youtube.com/shorts/REVfJB0z25o) |
 | short | youtube | zh | 108 | 0 | 0 | [Chat With AI Before You Argue? The Debate Got Better](https://youtube.com/shorts/LQQu8Wod-wA) |
 | short | youtube | zh | 96 | 0 | 1 | [News Hoppers Narrowed More Than News Returners](https://youtube.com/shorts/dIZEEq7Yxr4) |
-| short | youtube | zh | 90 | 0 | 1 | [When AI Offers Options, Do You Just Pick the First?](https://youtube.com/shorts/ht-1K0VLXEg) |
+| short | youtube | zh | 89 | 0 | 1 | [When AI Offers Options, Do You Just Pick the First?](https://youtube.com/shorts/ht-1K0VLXEg) |
 | short | youtube | en | 88 | 0 | 1 | [Talking Someone Out of a Conspiracy: Facts or Feelings?](https://youtube.com/shorts/dBHNZqPBrDY) |
 | short | youtube | en | 86 | 1 | 1 | [Skating Judges: Taste or Strategy?](https://youtube.com/shorts/K3-GSDT_iFA) |
 | short | youtube | zh | 78 | 0 | 1 | [Do You Trust the CDC? It Tracked Who Wore Masks](https://youtube.com/shorts/RX7_DlP9JNA) |
 | short | youtube | zh | 72 | 0 | 0 | [AI at Work Didn't Isolate People. It Rewired Their Teams](https://youtube.com/shorts/NIgmSuPHtns) |
-| short | youtube | zh | 71 | 2 | 1 | [Why Some Games' Achievement Rates Fell in Subscriptions](https://youtube.com/shorts/Z5bqxqzcZ9Q) |
 | short | youtube | zh | 70 | 0 | 1 | [Nearly Half of UN Speeches Show Signs of AI Writing](https://youtube.com/shorts/0OhRYsog2jo) |
 | short | youtube | zh | 68 | 0 | 1 | [Quit AI for Two Weeks: Less Lonely?](https://youtube.com/shorts/SFR4qSgXa0w) |
+| short | youtube | zh | 68 | 2 | 1 | [Why Some Games' Achievement Rates Fell in Subscriptions](https://youtube.com/shorts/Z5bqxqzcZ9Q) |
 | short | youtube | zh | 60 | 0 | 0 | [Your Favorite Picture: Are You Sure a Human Made It?](https://youtube.com/shorts/YxYLOOt3LPA) |
 | short | youtube | zh | 58 | 0 | 1 | [Did Taylor Swift's Endorsement Move Her Fans?](https://youtube.com/shorts/gv3GDb-S1sI) |
 | short | youtube | zh | 55 | 1 | 0 | [When Politicians Lean on the Fed, Do Markets Listen?](https://youtube.com/shorts/dLVVioAFTVQ) |
@@ -130,10 +130,10 @@ Written 2027-01-01
 | short | youtube | zh | 38 | 0 | 1 | [Likes, Rank or Politics: What Makes You Click the News?](https://youtube.com/shorts/SaCTPTjhoT0) |
 | short | youtube | zh | 37 | 0 | 1 | [Same Groceries, Different Combos: A Health Clue](https://youtube.com/shorts/iKL7Hl23DQg) |
 | short | youtube | zh | 34 | 1 | 0 | [Your Chatbot Questions May Already Pick a Side](https://youtube.com/shorts/Ojva2O77_q0) |
+| short | youtube | zh | 34 | 0 | 1 | [Can AI Haggle Better Than You?](https://youtube.com/shorts/sjs6NgKmgTc) |
 | short | youtube | zh | 33 | 0 | 0 | [AI Wrote the Petitions. Did They Win More?](https://youtube.com/shorts/xnKYllQJ9Ec) |
 | short | youtube | zh | 33 | 1 | 1 | [50,000 Proverbs Analyzed: Advice Leans Careful, Honest](https://youtube.com/shorts/HzKX0d7_aTw) |
 | short | youtube | zh | 33 | 0 | 1 | [Same Transit Share, 12% More Driving in Madrid](https://youtube.com/shorts/lIv2PlUnz4E) |
-| short | youtube | zh | 33 | 0 | 1 | [Can AI Haggle Better Than You?](https://youtube.com/shorts/sjs6NgKmgTc) |
 | short | youtube | zh | 31 | 0 | 1 | [Fox Attacks Most, Yet Praises Its Own Even More](https://youtube.com/shorts/lVgjo-hfeVU) |
 | short | youtube | en | 30 | 0 | 1 | [Do You Trust the CDC? It Tracked Who Wore Masks](https://youtube.com/shorts/HQ2eUSb7yqI) |
 | short | youtube | en | 30 | 0 | 1 | [Opposite Bets, Similar Big Bettors](https://youtube.com/shorts/ZjTGCaua4oc) |
@@ -142,13 +142,14 @@ Written 2027-01-01
 | short | youtube | zh | 25 | 0 | 0 | [You vs. the Algorithm: Who Knows Your Taste Better?](https://youtube.com/shorts/gV6yitxMhIE) |
 | short | youtube | zh | 24 | 0 | 0 | [Strangers Bet on Your Goals, a Bit Too Hopefully](https://youtube.com/shorts/rM83WVFkW5U) |
 | short | youtube | zh | 24 | 0 | 1 | [Grokipedia Doesn't Pick a Party. It Stretches Left and Right](https://youtube.com/shorts/PPZWRUmE-sw) |
+| short | youtube | zh | 24 | 2 | 1 | [AI Agreeing With You Hurts More Than Praise](https://youtube.com/shorts/ETrnJXZTQuc) |
 | short | youtube | zh | 23 | 0 | 0 | [Can a Time-Ordered Feed Break Echo Chambers?](https://youtube.com/shorts/RVl_p7qwrP8) |
 | short | youtube | zh | 23 | 0 | 1 | [Dota 2 Teammates: A Long Wait, Then Chat in Bursts](https://youtube.com/shorts/qbGQAqBG08g) |
 | short | youtube | zh | 22 | 0 | 0 | [Near Cram Schools: Paying for Now or Betting on Later?](https://youtube.com/shorts/2EEhYenOyx4) |
 | short | youtube | zh | 22 | 0 | 1 | [People Prefer AI Advice, But Donations Didn't Change](https://youtube.com/shorts/gDJVKOM4Hkc) |
+| short | youtube | zh | 22 | 0 | 1 | [Age Checks on Adult Sites: Do People Verify or Switch?](https://youtube.com/shorts/pdGQGCrHRQo) |
 | short | youtube | pt | 21 | 0 | 0 | [Jobs Dropped the Degree. So Who Got Hired?](https://youtube.com/shorts/I5rjoNK0K8g) |
 | short | youtube | en | 21 | 0 | 1 | [People Prefer AI Advice, But Donations Didn't Change](https://youtube.com/shorts/wNIXWmVJiuk) |
-| short | youtube | zh | 21 | 0 | 1 | [Age Checks on Adult Sites: Do People Verify or Switch?](https://youtube.com/shorts/pdGQGCrHRQo) |
 | short | youtube | zh | 20 | 0 | 1 | [Do Early Fans Abandon a Band When It Blows Up?](https://youtube.com/shorts/TzB7K2sWbP8) |
 | short | youtube | en | 18 | 0 | 0 | [AI at Work Didn't Isolate People. It Rewired Their Teams](https://youtube.com/shorts/9MExpUEuD7o) |
 | short | youtube | en | 18 | 0 | 0 | [Higher Speeding Fines: Would You Actually Slow Down?](https://youtube.com/shorts/JkrFUJU1lTQ) |
@@ -163,9 +164,9 @@ Written 2027-01-01
 | short | youtube | zh | 13 | 0 | 1 | [Japan: Trusting AI More Linked to Handing It In Unedited](https://youtube.com/shorts/hNr471qvm4s) |
 | short | youtube | en | 12 | 0 | 0 | [Your Favorite Picture: Are You Sure a Human Made It?](https://youtube.com/shorts/Mqje8Ha4bv8) |
 | short | youtube | zh | 12 | 0 | 1 | [On a New Platform, Can a Computer Still Guess Who Reposts?](https://youtube.com/shorts/v33tfEUQYFI) |
-| short | youtube | zh | 11 | 0 | 1 | [Hide the Reject Button and Far Fewer People Reject](https://youtube.com/shorts/tdDxpI9voQ0) |
 | short | youtube | en | 10 | 0 | 0 | [Could a Heat Wave Change Your Vote?](https://youtube.com/shorts/dSoqOfinKmw) |
 | short | youtube | en | 10 | 0 | 1 | [Quit AI for Two Weeks: Less Lonely?](https://youtube.com/shorts/SzaJxq_HGQg) |
+| short | youtube | zh | 9 | 0 | 1 | [Hide the Reject Button and Far Fewer People Reject](https://youtube.com/shorts/tdDxpI9voQ0) |
 | short | youtube | en | 8 | 0 | 0 | [Asking AI Before a Doctor Visit: Does It Help?](https://youtube.com/shorts/QyuzKp_UWgQ) |
 | short | youtube | en | 7 | 0 | 0 | [Near Cram Schools: Paying for Now or Betting on Later?](https://youtube.com/shorts/jUkMRmeQZaQ) |
 | short | youtube | en | 7 | 0 | 1 | [Ask AI Who to Vote For? Helpful, but Biased](https://youtube.com/shorts/FJ8h6qcuHi4) |
@@ -185,6 +186,6 @@ Written 2027-01-01
 | short | youtube | en | 1 | 0 | 0 | [Caught Using Slave Labor: Do Ranches Really Stop?](https://youtube.com/shorts/l6unhYxCxGw) |
 | short | youtube | en | 1 | 0 | 0 | [You vs. the Algorithm: Who Knows Your Taste Better?](https://youtube.com/shorts/3GkKhtr082Q) |
 | short | youtube | en | 1 | 0 | 1 | [Same Groceries, Different Combos: A Health Clue](https://youtube.com/shorts/THHE0wMWU1M) |
+| short | youtube | zh | 1 | 0 | 1 | [Back-to-Back Alerts Compete for the Same Taps](https://youtube.com/shorts/9CuAAvY_HkY) |
 | short | youtube | zh | 0 | 0 | 1 | [It's Packed. Why Do You Still Take That Train?](https://youtube.com/shorts/FzQa6ofOyII) |
 | short | youtube | zh | 0 | 0 | 1 | [ChatGPT-Style Words Rose Unevenly Across Q&A Sites](https://youtube.com/shorts/hdFiqU1_80M) |
-| short | youtube | zh | 0 | 0 | 1 | [Back-to-Back Alerts Compete for the Same Taps](https://youtube.com/shorts/9CuAAvY_HkY) |
